@@ -120,7 +120,8 @@ footer p{max-width:90ch}
 .cur{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;height:40px}
 .cur button{border:0;background:transparent;color:var(--muted);font:600 14px Inter,sans-serif;padding:0 12px;min-width:52px;cursor:pointer}
 .cur button[aria-pressed=true]{background:var(--teal);color:#06201C}
-.money{white-space:nowrap}.money small{display:block;font:500 13px Inter,sans-serif;color:var(--faint);margin-top:4px;letter-spacing:0}
+.money{white-space:nowrap}.money small{display:inline;font:500 .85em Inter,sans-serif;color:var(--faint);margin-left:5px;letter-spacing:0}
+.kpis .money small,.stat .money small{display:block;font-size:13px;margin:4px 0 0}
 /* status quo components */
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:22px;border-top:1px solid var(--line)}
 .kpis>div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
@@ -164,6 +165,11 @@ footer p{max-width:90ch}
 
 .scroll{overflow-x:auto;max-width:100%}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0!important;padding:3px 0!important;width:auto!important}.stack td[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--faint);font-weight:600}}
+.explain{margin-top:16px;padding:20px 22px;border-radius:14px;background:#F3F6FA;border:1px solid var(--line)}
+.explain h3{font-size:18px;margin:0 0 10px}.explain ul{margin:0;padding-left:18px}.explain li{margin-bottom:8px;color:var(--muted);font-size:15.5px}.explain li b{color:var(--ink)}
+.ex2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}.explain h4{font-size:15px;margin:14px 0 4px;color:var(--ink)}.ex2>div>h4:first-child{margin-top:4px}.explain p{margin:0;color:var(--muted);font-size:15.5px}.explain .tl{margin-top:8px}
+@media(max-width:800px){.ex2{grid-template-columns:1fr}}
+.explain .compare{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}.explain .compare b{color:var(--ink)}
 /* white sheets */
 .sheet{--ink:#15233A;--muted:#4D5D75;--faint:#66758C;--card:#F3F6FA;--card2:#E9EEF5;--line:#D9E1EC;--teal2:#1F776D;--gold:#8E6E22;
  background:#fff;color:var(--ink);border-radius:28px;padding:clamp(22px,4vw,52px);box-shadow:0 18px 50px rgba(0,0,0,.28)}
@@ -265,7 +271,7 @@ footer p{max-width:90ch}
       </div>
       <div class="muted" style="font-size:17px">
         <p>In 2026 the Council of Ministers designated the Year of Artificial Intelligence <a class="src" href="#method">[S1]</a>, and SDAIA began moving from voluntary principles toward binding rules: a draft Responsible AI Policy with four risk tiers <a class="src" href="#method">[S7]</a>, a National AI Risk Management Framework <a class="src" href="#method">[S9]</a>, and proposed changes to the personal-data regulations that would cover automated decisions affecting people's rights or interests <a class="src" href="#method">[S10]</a>.</p>
-        <p>Over the same period, the Council of Economic and Development Affairs reviewed the Citizen's Account Program's 2025 annual report <a class="src" href="#method">[S2]</a>, and the program's current extension runs to the end of 2026 <a class="src" href="#method">[S4]</a>. The Kingdom's largest cash-support program already decides eligibility every month by matching a family's data against other agencies' records <a class="src" href="#method">[S5]</a>.</p>
+        <p>Over the same period, the Council of Economic and Development Affairs reviewed the 2025 annual report of the Citizen's Account Program, the monthly cash payment HRSD makes to low- and middle-income Saudi families, <a class="src" href="#method">[S2]</a>, and the program's current extension runs to the end of 2026 <a class="src" href="#method">[S4]</a>. The Kingdom's largest cash-support program already decides eligibility every month by matching a family's data against other agencies' records <a class="src" href="#method">[S5]</a>.</p>
         <p style="color:var(--ink)">This site asks what justice requires of those decisions, and gives HRSD and SDAIA three working tools to meet it.</p>
       </div>
     </div>
@@ -300,7 +306,7 @@ footer p{max-width:90ch}
     <div class="wrap intro-body">
       <div class="kick">The problem today</div>
       <h1>Status Quo</h1>
-      <p>How the Citizen's Account decides who gets support each month, what the public record shows, what it does not show, and what other countries learned when similar systems failed.</p>
+      <p>Saudi Arabia's Citizen's Account sends a monthly cash payment to low- and middle-income Saudi families. This tab explains how it decides who gets paid each month, what the public record shows and does not show, and what other countries learned when similar systems failed.</p>
       <div class="status"><i></i>Facts first, every figure sourced. Our own assessment comes last and is labelled.</div>
       <div class="cue"><span></span>Scroll</div>
     </div>
@@ -310,7 +316,34 @@ footer p{max-width:90ch}
   <div class="sheet reveal">
     <span class="tag b">Part 1 · The facts</span>
     <h2 style="margin-top:14px">The program in numbers</h2>
-    <p class="muted" style="max-width:72ch;margin-top:10px">The Citizen's Account Program has paid support every month since December 2017. It was set up to protect Saudi families from the expected direct and indirect impact of economic reforms <a class="src" href="#sq-sources">[19]</a>. Figures below are the program's own, as announced for the November 2026 payment (cycle 108) unless stated.</p>
+    <div class="explain">
+      <h3>New to the program? The Citizen's Account in brief</h3>
+      <div class="ex2">
+        <div>
+          <h4>What it is</h4>
+          <p>A national cash-transfer program. Each month the government pays eligible low- and middle-income Saudi households directly into their bank accounts <a class="src" href="#sq-sources">[58]</a>. The amount depends on household income, the number of dependents and their ages <a class="src" href="#sq-sources">[58]</a>; in November 2026 the average was <span class="money" data-sar="1469"></span> per family <a class="src" href="#sq-sources">[1]</a>.</p>
+          <h4>Who made it</h4>
+          <p>The Council of Ministers created it on 22 December 2016 as part of the Fiscal Balance Program, one of the executive programs of Saudi Vision 2030 <a class="src" href="#sq-sources">[59]</a><a class="src" href="#sq-sources">[60]</a>. It was first run by the Ministry of Labor and Social Development, which became the Ministry of Human Resources and Social Development (HRSD) in a February 2020 merger <a class="src" href="#sq-sources">[61]</a>. Its program committee sits under the Council of Economic and Development Affairs <a class="src" href="#sq-sources">[26]</a>.</p>
+          <h4>Why it was made</h4>
+          <p>To reduce dependence on oil revenue and balance the budget, the government planned to raise petrol and electricity prices toward market levels and introduce value added tax (VAT), including on food and drink <a class="src" href="#sq-sources">[60]</a><a class="src" href="#sq-sources">[58]</a>. The Citizen's Account was created to offset those higher costs for low- and middle-income families, so the reforms would not fall hardest on them <a class="src" href="#sq-sources">[58]</a><a class="src" href="#sq-sources">[57]</a>.</p>
+        </div>
+        <div>
+          <h4>A short history</h4>
+          <ol class="tl">
+            <li><b>Dec 2016</b><span>Created by the Council of Ministers within the Fiscal Balance Program. <a class="src" href="#sq-sources">[59]</a></span></li>
+            <li><b>Feb 2017</b><span>Registration opens. <a class="src" href="#sq-sources">[58]</a></span></li>
+            <li><b>Dec 2017</b><span>Council of Ministers approves the support rules. First payment on 21 December, about <span class="money" data-sar="2e9"></span> to some 10.6 million people. <a class="src" href="#sq-sources">[25]</a><a class="src" href="#sq-sources">[13]</a></span></li>
+            <li><b>Feb 2020</b><span>Ministry merger creates HRSD, which runs the program today. <a class="src" href="#sq-sources">[61]</a></span></li>
+            <li><b>Jul 2022</b><span>Temporary additional support added by royal directive; later extended in stages. <a class="src" href="#sq-sources">[55]</a></span></li>
+            <li><b>Sep 2023</b><span>Program committee given power to amend eligibility rules. <a class="src" href="#sq-sources">[27]</a></span></li>
+            <li><b>Dec 2025</b><span>Program and additional support extended to the end of 2026. <a class="src" href="#sq-sources">[28]</a></span></li>
+            <li><b>Nov 2026</b><span>Payment 108: more than 9.9 million recipients and dependents. <a class="src" href="#sq-sources">[1]</a></span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="compare"><b>For readers in the United States:</b> there is no exact equivalent. The closest comparison is a monthly, income-based federal cash payment, like the monthly advance Child Tax Credit payments of 2021, but with eligibility rechecked automatically every month by matching records from other agencies. <i>(Our comparison.)</i></p>
+    </div>
+    <p class="muted" style="max-width:72ch;margin-top:18px">Figures below are the program's own, as announced for the November 2026 payment (cycle 108), unless stated.</p>
     <div class="kpis">
       <div><b><span class="money" data-sar="296e9" data-plus="1"></span></b><span>paid since launch, by November 2026 <a class="src" href="#sq-sources">[1]</a></span></div>
       <div><b>9.9M</b><span>recipients and dependents in the November 2026 cycle <a class="src" href="#sq-sources">[1]</a></span></div>
@@ -553,7 +586,12 @@ const SQ_SRC=[
  [53,'DGA Group (Oct 2020). SDAIA National Data Governance Interim Regulations, incl. freedom of information and open data.','https://dgagroup.com/insight/asg-analysis-saudi-arabia-publishes-national-data-governance-interim-regulations/'],
  [54,'Chambers (2026). PDPL issued by Royal Decree M/19 of 16 Sep 2021, amended 2023.','https://chambers.com/practice-guides/guides/data-protection-privacy-2026/saudi-arabia/law-and-practice'],
  [55,'Ajel guide. Additional support began by royal directive in July 2022, then extended in stages.','https://ajel.sa/guide/citizen-account/additional-support'],
- [56,'Regulations.ai. SDAIA established by Royal Order, 30 Aug 2019.','https://regulations.ai/regulations/saudi-arabia-2019-08-sdaia-establishment']];
+ [56,'Regulations.ai. SDAIA established by Royal Order, 30 Aug 2019.','https://regulations.ai/regulations/saudi-arabia-2019-08-sdaia-establishment'],
+ [57,'HRSD (21 Sep 2022). Program purpose: cash allowance to offset energy prices and VAT on food and drink; amount based on income, family size and ages.','https://www.hrsd.gov.sa/en/media-center/news/162020'],
+ [58,'Al Arabiya English (12 Dec 2017). Cabinet approves the Citizen’s Account: announced Dec 2016, registration Feb 2017, eases gasoline, electricity and VAT costs for low- and middle-income households.','https://english.alarabiya.net/News/gulf/2017/12/12/Saudi-Arabia-to-launch-citizen-payment-program'],
+ [59,'Saudipedia. Citizen’s Account: a measure of the Fiscal Balance Program, launched by the Council of Ministers on 22 Dec 2016 under Vision 2030.','https://saudipedia.com/en/citizen%22s-account'],
+ [60,'Saudi Vision 2030. Fiscal Sustainability Program (successor to the Fiscal Balance Program launched end-2016).','https://www.vision2030.gov.sa/v2030/vrps/fsp/'],
+ [61,'Saudipedia. Royal Order A/455 (25 Feb 2020) merges the Ministry of Civil Service into the Ministry of Labor and Social Development, renamed HRSD.','https://saudipedia.com/en/ministry-of-human-resources-and-social-development']];
 const sr=n=>`<a class="src" href="#sq-sources">[${n}]</a>`;
 const SQ_PTS=[['Dec 2017',2017.92,2,13],['Nov 2019',2019.83,58.2,12],['Feb 2020',2020.08,66,11],['Sep 2020',2020.67,80.5,10],['Jan 2021',2021.0,88,9],['Jul 2023',2023.5,167,8],['Oct 2024',2024.75,219,7],['Sep 2025',2025.67,253,6],['Jul 2026',2026.5,283,5],['Sep 2026',2026.67,290,4],['Oct 2026',2026.75,293,2],['Nov 2026',2026.83,296,1]];
 const PIPE=[
