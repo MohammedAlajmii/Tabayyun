@@ -170,6 +170,98 @@ footer p{max-width:90ch}
 .ex2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(18px,3vw,36px)}.explain h4{font-size:15px;margin:14px 0 4px;color:var(--ink)}.ex2>div>h4:first-child{margin-top:4px}.explain p{margin:0;color:var(--muted);font-size:15.5px}.explain .tl{margin-top:8px}
 @media(max-width:800px){.ex2{grid-template-columns:1fr}}
 .explain .compare{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}.explain .compare b{color:var(--ink)}
+
+/* ---- status quo: dark parallax bands ---- */
+.cur .rs{font-size:21px;line-height:1;position:relative;top:1px}
+.pband{position:relative;overflow:hidden;isolation:isolate;padding-block:clamp(80px,11vw,150px)}
+.pband .px{position:absolute;inset:-40% 0;pointer-events:none;z-index:-1;will-change:transform}
+.pband .px svg{width:100%;height:100%;display:block}
+.pband .kick{font-size:15px;font-weight:600;color:var(--teal2);letter-spacing:.02em}
+.pband .bh{font-size:clamp(30px,4.6vw,56px);line-height:1.08;margin:12px 0 0;max-width:20ch}
+.pband .blead{color:var(--muted);font-size:clamp(16px,1.4vw,19px);max-width:66ch;margin:16px 0 0}
+.pband .src{color:var(--faint);border-color:var(--faint)}
+.bigstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(26px,4vw,48px) clamp(20px,3vw,44px);margin-top:clamp(36px,5vw,64px)}
+.bigstats>div{border-top:1px solid var(--line);padding-top:16px}
+.bigstats b{display:block;font:700 clamp(32px,4.4vw,54px)/1.05 "Inter Tight",Inter,sans-serif;color:var(--ink);letter-spacing:-.01em}
+.bigstats b .money small{display:block;font-size:14px;font-weight:500;margin:6px 0 0;color:var(--muted)}
+.bigstats>div>span{display:block;margin-top:8px;color:var(--muted);font-size:15px}
+.bigstats .bar{display:block;height:8px;border-radius:99px;background:rgba(224,106,94,.35);margin-top:12px;overflow:hidden}
+.bigstats .bar em{display:block;height:100%;background:var(--teal);border-radius:99px 0 0 99px}
+.ctx{margin-top:clamp(28px,4vw,44px);max-width:74ch;padding:16px 20px;border-radius:14px;background:rgba(59,166,154,.10);border:1px solid rgba(59,166,154,.35);color:var(--muted)}
+.ctx b{color:var(--ink)}.ctx.warn{background:rgba(210,178,106,.10);border-color:rgba(210,178,106,.4)}
+.seg{display:inline-flex;margin-top:18px;border:1px solid var(--line);border-radius:12px;padding:3px;background:var(--card)}
+.seg button{border:0;background:transparent;font:600 14px Inter,sans-serif;color:var(--muted);padding:0 16px;min-height:40px;border-radius:9px;cursor:pointer}
+.seg button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(21,35,58,.15)}
+/* flow */
+.flow{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:clamp(32px,4vw,52px)}
+.flow::before{content:"";position:absolute;left:8%;right:8%;top:27px;height:2px;background:linear-gradient(90deg,var(--teal),var(--blue));opacity:.5}
+.flow button{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;background:none;border:0;color:var(--muted);font:600 15px Inter,sans-serif;cursor:pointer;padding:0 4px 10px;min-height:44px;text-align:center}
+.flow .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--bg2);border:2px solid var(--line);color:var(--ink);font:700 19px "Inter Tight",Inter;transition:transform .2s,background .2s,border-color .2s}
+.flow button:hover .n{border-color:var(--teal)}
+.flow button[aria-selected=true]{color:var(--ink)}
+.flow button[aria-selected=true] .n{background:var(--teal);border-color:var(--teal);color:#06201C;transform:scale(1.08)}
+.flowpane{margin-top:20px;padding:22px 24px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line);max-width:820px}
+.flowpane .pn{font-size:13px;color:var(--teal2);font-weight:600}.flowpane h3{margin:4px 0 8px;font-size:21px}.flowpane p{margin:0;color:var(--muted)}
+.rhythm{margin-top:22px;color:var(--muted);max-width:74ch;font-size:15px}.rhythm b{color:var(--ink)}
+/* hub */
+.hub{position:relative;height:min(560px,70vw);margin-top:clamp(28px,4vw,48px)}
+.hub svg{position:absolute;inset:0;width:100%;height:100%}
+.hub line{stroke-width:.3;vector-effect:non-scaling-stroke}
+.hub line.named{stroke:var(--teal);stroke-width:2}.hub line.unnamed{stroke:var(--faint);stroke-width:1.5;stroke-dasharray:5 6}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:190px;height:190px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle,#1E3A52,#15283F);border:2px solid var(--teal);box-shadow:0 0 0 12px rgba(59,166,154,.08),0 0 60px rgba(59,166,154,.25);padding:18px}
+.hub .core b{font-size:18px;line-height:1.2}.hub .core span{font-size:13px;color:var(--muted);margin-top:6px}
+.hub .sat{position:absolute;transform:translate(-50%,-50%);width:clamp(150px,17vw,196px);padding:12px 14px;border-radius:14px;background:var(--bg2);text-align:center}
+.hub .sat.named{border:1.5px solid var(--teal)}.hub .sat.unnamed{border:1.5px dashed var(--faint)}
+.hub .sat b{display:block;font-size:15px}.hub .sat span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.hub .sat em{display:block;font-style:normal;font-size:12px;margin-top:6px;color:var(--faint)}.hub .sat.named em{color:var(--teal2)}
+.darktable{margin-top:18px}.darktable summary{cursor:pointer;color:var(--teal2);font-weight:600;min-height:44px;display:flex;align-items:center}
+.mini-sheet{padding:clamp(14px,2vw,24px)!important;margin-top:10px}
+/* appeal clock */
+.clock{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:c}
+.clock li{position:relative;padding:16px 18px 16px 18px;background:#EEF6F5;border-right:3px solid #fff}
+.clock li:first-child{border-radius:14px 0 0 14px;background:#FBE7E4}.clock li:last-child{border-radius:0 14px 14px 0;border-right:0;background:#E2F4EC}
+.clock li:nth-child(2){background:#FCF0DB}.clock li:nth-child(3){background:#E7F0FA}
+.clock b{display:block;font:700 18px "Inter Tight",Inter;color:var(--ink)}.clock span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+/* joint timeline */
+.jt-head{display:grid;grid-template-columns:1fr 40px 1fr;margin-top:clamp(32px,4vw,52px);font-weight:600;font-size:14px}
+.jt-head .h{text-align:right;color:var(--teal2)}.jt-head .s{color:var(--blue)}
+.jt{list-style:none;padding:0;margin:10px 0 0;position:relative}
+.jt::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--line)}
+.jt li{display:grid;grid-template-columns:1fr 40px 1fr;position:relative;margin-bottom:14px}
+.jt li.h .it{grid-column:1;text-align:right}.jt li.s .it{grid-column:3}
+.jt li.h::after,.jt li.s::after{content:"";position:absolute;left:50%;top:14px;width:12px;height:12px;margin-left:-6px;border-radius:50%;border:2px solid var(--bg)}
+.jt li.h::after{background:var(--teal)}.jt li.s::after{background:var(--blue)}
+.jt .it{padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.jt .it b{display:block;font-size:15px}.jt .it p{margin:2px 0 0;color:var(--muted);font-size:14.5px}
+.jt .ag{display:none;font-size:11.5px;font-weight:700;letter-spacing:.04em}
+.jt li.x{display:block;margin:22px 0}
+.jt .xn{position:relative;max-width:640px;margin:0 auto;padding:14px 18px;border-radius:14px;background:#1D2A3B;border:1.5px solid var(--gold);color:var(--ink);font-size:15px;text-align:center}
+.jt .xn span{display:block;font-size:12.5px;font-weight:700;color:var(--gold);letter-spacing:.03em;margin-bottom:4px}
+/* waffle */
+.waffle{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:6px;margin:0 0 14px}
+.waffle .w{aspect-ratio:1;border-radius:8px;display:grid;place-items:center;font:600 12px Inter;color:rgba(21,35,58,.7)}
+.waffle .ok{background:#9FD9BD}.waffle .part{background:#A9CBEB}.waffle .draft{background:#F2CF8C}.waffle .none{background:#F1B3AB}
+.wn{display:inline-block;min-width:22px;font-size:12px;font-weight:700;color:var(--faint)}
+/* abroad */
+.abroad2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:clamp(32px,4vw,52px)}
+.abroad2 article{border-top:2px solid var(--gold);padding-top:18px}
+.abroad2 .yr{font-size:14px;color:var(--faint)}.abroad2 h3{font-size:clamp(20px,2vw,26px);margin:4px 0 18px}
+.abroad2 .nums{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.abroad2 .nums b{display:block;font:700 clamp(26px,3vw,38px)/1.05 "Inter Tight",Inter;color:var(--gold)}
+.abroad2 .nums span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.abroad2 .what{color:var(--muted);margin:20px 0 0}.abroad2 .lesson{margin:12px 0 0;font-weight:600}
+@media(max-width:900px){.bigstats{grid-template-columns:1fr 1fr}.clock{grid-template-columns:1fr 1fr}.clock li{border-right:0;border-bottom:3px solid #fff}.clock li:first-child{border-radius:14px 0 0 0}.clock li:nth-child(2){border-radius:0 14px 0 0}.clock li:nth-child(3){border-radius:0 0 0 14px}.clock li:last-child{border-radius:0 0 14px 0}.abroad2{grid-template-columns:1fr}.waffle{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:760px){
+ .flow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.flow::before{display:none}.flow .n{width:48px;height:48px}.flow button{font-size:14px}
+ .hub{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}.hub svg{display:none}
+ .hub .core{position:static;transform:none;grid-column:1/-1;width:auto;height:auto;border-radius:16px;margin-bottom:6px;box-shadow:none}
+ .hub .sat{position:static;transform:none;width:auto;text-align:left}
+ .jt-head{display:none}.jt::before{left:7px}
+ .jt li{grid-template-columns:1fr;padding-left:28px}.jt li.h .it,.jt li.s .it{grid-column:1;text-align:left}
+ .jt li.h::after,.jt li.s::after{left:7px}.jt .ag{display:block}.jt li.h .ag{color:var(--teal2)}.jt li.s .ag{color:var(--blue)}
+ .jt li.x{padding-left:28px}.jt .xn{text-align:left}
+}
+@media(max-width:600px){.bigstats{grid-template-columns:1fr 1fr;gap:24px 16px}.bigstats b{font-size:28px}.clock{grid-template-columns:1fr}.clock li{border-radius:0!important}.clock li:first-child{border-radius:14px 14px 0 0!important}.clock li:last-child{border-radius:0 0 14px 14px!important}.waffle{grid-template-columns:repeat(5,minmax(0,1fr))}.abroad2 .nums{gap:14px}.seg button{padding:0 12px}}
 /* white sheets */
 .sheet{--ink:#15233A;--muted:#4D5D75;--faint:#66758C;--card:#F3F6FA;--card2:#E9EEF5;--line:#D9E1EC;--teal2:#1F776D;--gold:#8E6E22;
  background:#fff;color:var(--ink);border-radius:28px;padding:clamp(22px,4vw,52px);box-shadow:0 18px 50px rgba(0,0,0,.28)}
@@ -315,7 +407,7 @@ footer p{max-width:90ch}
   <div class="wrap rise">
   <div class="sheet reveal">
     <span class="tag b">Part 1 · The facts</span>
-    <h2 style="margin-top:14px">The program in numbers</h2>
+    <h2 style="margin-top:14px">The program, in brief</h2>
     <div class="explain">
       <h3>New to the program? The Citizen's Account in brief</h3>
       <div class="ex2">
@@ -341,79 +433,117 @@ footer p{max-width:90ch}
           </ol>
         </div>
       </div>
-      <p class="compare"><b>For readers in the United States:</b> there is no exact equivalent. The closest comparison is a monthly, income-based federal cash payment, like the monthly advance Child Tax Credit payments of 2021, but with eligibility rechecked automatically every month by matching records from other agencies. <i>(Our comparison.)</i></p>
     </div>
-    <p class="muted" style="max-width:72ch;margin-top:18px">Figures below are the program's own, as announced for the November 2026 payment (cycle 108), unless stated.</p>
-    <div class="kpis">
-      <div><b><span class="money" data-sar="296e9" data-plus="1"></span></b><span>paid since launch, by November 2026 <a class="src" href="#sq-sources">[1]</a></span></div>
-      <div><b>9.9M</b><span>recipients and dependents in the November 2026 cycle <a class="src" href="#sq-sources">[1]</a></span></div>
-      <div><b>72%</b><span>of registered beneficiaries received a payment that cycle <a class="src" href="#sq-sources">[1]</a></span></div>
-      <div><b><span class="money" data-sar="1469"></span></b><span>average monthly support per family <a class="src" href="#sq-sources">[1]</a></span></div>
-      <div><b><span class="money" data-sar="2.9e9"></span></b><span>paid later as back pay for earlier cycles, since launch <a class="src" href="#sq-sources">[1]</a></span></div>
-      <div><b>2M+ · 7.4M+</b><span>heads of household · dependents in the cycle <a class="src" href="#sq-sources">[1]</a></span></div>
-    </div>
+  </div>
+  </div>
 
-    <h3 style="margin-top:34px">Total paid since launch, <span class="curname">riyals</span> (billions)</h3>
-    <p class="muted" style="font-size:15px;margin:6px 0 10px">Cumulative totals as announced at each payment. Points are the cycles where the program published a running total; lines join them.</p>
-    <div class="chartbox"><div class="fig2" id="sqChart" role="img" aria-label="Line chart: cumulative Citizen's Account payments rose from SAR 2 billion in December 2017 to SAR 296 billion in November 2026."></div><div class="tip" id="sqTip" hidden></div></div>
+  <section class="pband" id="sq-numbers"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">The program in numbers</div>
+      <h2 class="bh reveal">One payment a month, to nearly ten million people</h2>
+      <p class="blead reveal">As announced for the November 2026 payment (payment 108), unless stated.</p>
+      <div class="bigstats reveal">
+        <div><b><span class="money" data-sar="296e9"></span></b><span>paid since launch <a class="src" href="#sq-sources">[1]</a></span></div>
+        <div><b>9.9M</b><span>recipients and dependents this payment <a class="src" href="#sq-sources">[1]</a></span></div>
+        <div><b>2M+ · 7.4M+</b><span>heads of household · dependents <a class="src" href="#sq-sources">[1]</a></span></div>
+        <div><b><span class="money" data-sar="1469"></span></b><span>average per family, per month <a class="src" href="#sq-sources">[1]</a></span></div>
+        <div><b><span class="money" data-sar="2.9e9"></span></b><span>paid later as back pay since launch <a class="src" href="#sq-sources">[1]</a></span></div>
+        <div class="share"><b>72%</b><span>of registered beneficiaries were paid; 28% received nothing this cycle <a class="src" href="#sq-sources">[1]</a></span><i class="bar" aria-hidden="true"><em style="width:72%"></em></i></div>
+      </div>
+      <div class="ctx reveal"><b>Reading the average.</b> The payment was designed to offset higher petrol and electricity prices and VAT on food, not to cover a household's living costs <a class="src" href="#sq-sources">[58]</a><a class="src" href="#sq-sources">[57]</a>. It is paid on top of any other government support the family already receives <a class="src" href="#sq-sources">[58]</a>.</div>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="sq-money">
+    <h2>Where the money went</h2>
+    <p class="muted" style="max-width:70ch;margin-top:10px">Spending rose sharply from July 2022, when additional support was added by royal directive <a class="src" href="#sq-sources">[55]</a>.</p>
+    <div class="seg" role="tablist" aria-label="Chart view"><button type="button" role="tab" aria-selected="true" data-mode="year">Per year</button><button type="button" role="tab" aria-selected="false" data-mode="total">Running total</button></div>
+    <h3 id="chartTitle" style="margin-top:18px;font-size:17px"></h3>
+    <div class="chartbox"><div class="fig2" id="sqChart" role="img" aria-label="Chart of Citizen's Account payments"></div><div class="tip" id="sqTip" hidden></div></div>
+    <p class="faint" id="chartNote" style="font-size:14px;margin-top:8px"></p>
     <details class="tableview"><summary>Show the data as a table</summary><div class="scroll"><table id="sqTable"></table></div></details>
-    <p class="faint" style="font-size:14px;margin-top:10px">Compiled by Tabayyun from 16 official monthly announcements, 2017–2026. <a href="citizen-account-data.csv" download>Download the dataset (CSV)</a>, with a source link on every row.</p>
+    <p class="faint" style="font-size:14px;margin-top:10px"><b>Where these numbers come from.</b> The program's communications office announces the running total with every monthly payment, and Saudi newspapers publish it; each figure links to that report. The program also sends an annual report to the Council of Economic and Development Affairs, but only its headline figures are made public <a class="src" href="#sq-sources">[3]</a>. <a href="citizen-account-data.csv" download>Download the dataset (CSV)</a>.</p>
+  </div>
   </div>
 
-  <div class="sheet reveal" id="sq-pipeline">
-    <span class="tag b">Backbone 1 of 5</span>
-    <h2 style="margin-top:14px">How a monthly decision is made</h2>
-    <p class="muted" style="max-width:72ch;margin-top:10px">Six steps, taken from the program's published rules and its answers to beneficiaries. Tap a step for detail; each carries its source.</p>
-    <div class="pipe" id="pipe"></div>
-    <div class="callout"><b>The monthly rhythm.</b> Payments are made around the 10th of each month <a class="src" href="#sq-sources">[1]</a><a class="src" href="#sq-sources">[16]</a>. Eligibility is studied every month after each payment, and an application must be complete before the payment date to enter the next cycle <a class="src" href="#sq-sources">[49]</a>. Results appear in the beneficiary's “Eligibility study” page <a class="src" href="#sq-sources">[52]</a>.</div>
-  </div>
+  <section class="pband" id="sq-pipeline"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Backbone 1 of 5</div>
+      <h2 class="bh reveal">How a monthly decision is made</h2>
+      <p class="blead reveal">Six steps, from the program's published rules and its answers to beneficiaries. Select a step.</p>
+      <div class="flow reveal" id="flow" role="tablist" aria-label="Decision steps"></div>
+      <div class="flowpane reveal" id="flowPane" role="tabpanel" aria-live="polite"></div>
+      <p class="rhythm reveal"><b>The monthly rhythm.</b> Payments land around the 10th of each month <a class="src" href="#sq-sources">[1]</a><a class="src" href="#sq-sources">[16]</a>. Eligibility is studied every month after each payment, and an application must be complete before the payment date to enter the next cycle <a class="src" href="#sq-sources">[49]</a>.</p>
+    </div>
+  </section>
 
-  <div class="sheet reveal" id="sq-data">
-    <span class="tag b">Backbone 2 of 5</span>
-    <h2 style="margin-top:14px">The data it checks, and where that data lives</h2>
-    <p class="muted" style="max-width:72ch;margin-top:10px">At launch the ministry linked the program electronically with 17 bodies, including banks; registering gives legal consent for those checks <a class="src" href="#sq-sources">[46]</a>. The current list of connected bodies is not published, so each row below names a holder only where an official statement does.</p>
-    <div class="scroll"><table class="gap stack" style="margin-top:14px"><thead><tr><th>What is checked</th><th>Records used</th><th>Held by (as publicly stated)</th><th>Evidence</th></tr></thead><tbody id="dataRows"></tbody></table></div>
-    <div class="callout warn"><b>When records disagree.</b> If what a family declares differs from an official record, the official record is used <a class="src" href="#sq-sources">[22]</a>.</div>
-  </div>
+  <section class="pband" id="sq-data"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Backbone 2 of 5</div>
+      <h2 class="bh reveal">The data it checks, and who holds it</h2>
+      <p class="blead reveal">At launch the program was linked electronically with 17 bodies, including banks, and registering gives consent to these checks <a class="src" href="#sq-sources">[46]</a>. The current list is not published. Solid boxes name a holder that an official statement names; dashed boxes are checks whose holder has not been named.</p>
+      <div class="hub reveal" id="hub"></div>
+      <div class="ctx warn reveal"><b>When records disagree,</b> the official record is used, not the family's declaration <a class="src" href="#sq-sources">[22]</a>.</div>
+      <details class="darktable reveal"><summary>Show the evidence table</summary>
+        <div class="sheet mini-sheet"><div class="scroll"><table class="gap stack"><thead><tr><th>What is checked</th><th>Records used</th><th>Held by (as publicly stated)</th><th>Evidence</th></tr></thead><tbody id="dataRows"></tbody></table></div></div>
+      </details>
+    </div>
+  </section>
 
+  <div class="wrap">
   <div class="sheet reveal" id="sq-appeal">
     <span class="tag b">Backbone 3 of 5</span>
     <h2 style="margin-top:14px">How a family can challenge a decision</h2>
-    <p class="muted" style="max-width:72ch;margin-top:10px">Two kinds of objection exist inside the program, with a court route beyond it.</p>
-    <div class="scroll"><table class="gap stack appeal" style="margin-top:14px"><thead><tr><th></th><th>Eligibility objection</th><th>Financial objection</th></tr></thead><tbody id="appealRows"></tbody></table></div>
+    <p class="muted" style="max-width:72ch;margin-top:10px">Support stops first; the family then has to act. This is the clock a family faces after an eligibility decision goes against it.</p>
+    <ol class="clock">
+      <li><b>Day 0</b><span>Result shows “ineligible”, or the payment is missing or reduced</span></li>
+      <li><b>Up to 90 days</b><span>Family corrects its data, then objects online <a class="src" href="#sq-sources">[21]</a><a class="src" href="#sq-sources">[48]</a></span></li>
+      <li><b>10–60 working days</b><span>Program reviews the objection <a class="src" href="#sq-sources">[23]</a></span></li>
+      <li><b>If accepted</b><span>Support from the next cycle; financial back pay capped at 5 months <a class="src" href="#sq-sources">[23]</a><a class="src" href="#sq-sources">[24]</a></span></li>
+    </ol>
+    <div class="scroll"><table class="gap stack appeal" style="margin-top:22px"><thead><tr><th></th><th>Eligibility objection</th><th>Financial objection</th></tr></thead><tbody id="appealRows"></tbody></table></div>
     <div class="grid g2" style="margin-top:18px">
-      <div class="card"><h3>If a government record is wrong</h3><p class="muted" style="margin:8px 0 0">The family fixes it first. For example, if marital status or a death is recorded wrongly, the program directs the family to Civil Affairs to update the record, and only then to object <a class="src" href="#sq-sources">[48]</a>.</p></div>
+      <div class="card"><h3>If a government record is wrong</h3><p class="muted" style="margin:8px 0 0">The family fixes it first. If marital status or a death is recorded wrongly, the program directs the family to Civil Affairs to update the record, and only then to object <a class="src" href="#sq-sources">[48]</a>.</p></div>
       <div class="card"><h3>Beyond the program</h3><p class="muted" style="margin:8px 0 0">The administrative courts of the Board of Grievances hear cases to revoke final administrative decisions, including for error in applying the regulations <a class="src" href="#sq-sources">[35]</a>.</p></div>
     </div>
   </div>
-
-  <div class="sheet reveal" id="sq-law">
-    <span class="tag b">Backbone 4 of 5</span>
-    <h2 style="margin-top:14px">The rules over time: HRSD and SDAIA</h2>
-    <p class="muted" style="max-width:72ch;margin-top:10px">Two tracks moved at the same time: the program's own rules, and the national data and AI rules SDAIA is building.</p>
-    <div class="lanes">
-      <div><h3><span class="tag t">HRSD · Citizen's Account</span></h3><ol class="tl" id="tlHRSD"></ol></div>
-      <div><h3><span class="tag b">SDAIA · data and AI rules</span></h3><ol class="tl" id="tlSDAIA"></ol></div>
-    </div>
   </div>
 
+  <section class="pband" id="sq-law"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Backbone 4 of 5</div>
+      <h2 class="bh reveal">The rules over time: HRSD and SDAIA</h2>
+      <p class="blead reveal"><b>Why read these together:</b> HRSD runs a system that decides the monthly support of nearly ten million people by matching their data <a class="src" href="#sq-sources">[1]</a>, and SDAIA writes the national rules on data and AI that such a system has to meet. The gold notes mark where the two tracks meet; they are our reading, not official statements.</p>
+      <div class="jt-head reveal" aria-hidden="true"><span class="h">HRSD · Citizen's Account</span><span></span><span class="s">SDAIA · data and AI rules</span></div>
+      <ol class="jt reveal" id="jt"></ol>
+    </div>
+  </section>
+
+  <div class="wrap">
   <div class="sheet reveal" id="sq-gaps">
     <span class="tag b">Backbone 5 of 5</span>
     <h2 style="margin-top:14px">What exists, what is in draft, what is not public</h2>
-    <p class="muted" style="max-width:72ch;margin:10px 0 16px">“Not publicly documented” means we found no public source. It does not mean the practice is absent inside HRSD or SDAIA. Tell us if you know of one: the table will be corrected.</p>
+    <p class="muted" style="max-width:72ch;margin:10px 0 18px">Fifteen safeguards a fair automated benefit system would need, checked against public sources. “Not public” means we found no public source; it does not mean the practice is absent inside HRSD or SDAIA. We will correct the table if one is shown to us.</p>
+    <div class="waffle" id="waffle"></div>
     <div class="gapsum" id="gapSum"></div>
     <div class="scroll"><table class="gap stack"><thead><tr><th>Safeguard</th><th>Status</th><th>Evidence</th></tr></thead><tbody id="gapRows"></tbody></table></div>
     <h3 style="margin-top:28px">Where an error can enter</h3>
-    <p class="muted" style="max-width:72ch;margin:8px 0 14px">Points in the published process where wrong or outdated data can change a decision. These describe how the system works; they do not claim any error rate.</p>
+    <p class="muted" style="max-width:72ch;margin:8px 0 14px">Points in the published process where wrong or outdated data can change a decision. They describe how the system works; they do not claim any error rate.</p>
     <div class="grid g2" id="fails"></div>
   </div>
-
-  <div class="sheet reveal">
-    <h2>What happened elsewhere</h2>
-    <p class="muted" style="max-width:72ch;margin:10px 0 18px">Two government benefit systems that relied on automated data checks, and what independent inquiries found.</p>
-    <div class="grid g2" id="abroad"></div>
   </div>
 
+  <section class="pband" id="sq-abroad"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">What happened elsewhere</div>
+      <h2 class="bh reveal">Two countries that let a data flag decide</h2>
+      <p class="blead reveal">Government benefit systems that relied on automated data checks, and what independent inquiries found.</p>
+      <div class="abroad2" id="abroad"></div>
+    </div>
+  </section>
+
+  <div class="wrap">
   <div class="sheet reveal opinion">
     <span class="tag g">Part 2 · Tabayyun's assessment</span>
     <p class="faint" style="font-size:14px;margin:10px 0 0">Opinion, not fact: this is how our justice framework (harm-limited Islamic communitarianism with al-Farabi's scholarly approach) and our values of peace, security and authenticity judge the facts above.</p>
@@ -591,31 +721,38 @@ const SQ_SRC=[
  [58,'Al Arabiya English (12 Dec 2017). Cabinet approves the Citizen’s Account: announced Dec 2016, registration Feb 2017, eases gasoline, electricity and VAT costs for low- and middle-income households.','https://english.alarabiya.net/News/gulf/2017/12/12/Saudi-Arabia-to-launch-citizen-payment-program'],
  [59,'Saudipedia. Citizen’s Account: a measure of the Fiscal Balance Program, launched by the Council of Ministers on 22 Dec 2016 under Vision 2030.','https://saudipedia.com/en/citizen%22s-account'],
  [60,'Saudi Vision 2030. Fiscal Sustainability Program (successor to the Fiscal Balance Program launched end-2016).','https://www.vision2030.gov.sa/v2030/vrps/fsp/'],
- [61,'Saudipedia. Royal Order A/455 (25 Feb 2020) merges the Ministry of Civil Service into the Ministry of Labor and Social Development, renamed HRSD.','https://saudipedia.com/en/ministry-of-human-resources-and-social-development']];
+ [61,'Saudipedia. Royal Order A/455 (25 Feb 2020) merges the Ministry of Civil Service into the Ministry of Labor and Social Development, renamed HRSD.','https://saudipedia.com/en/ministry-of-human-resources-and-social-development'],
+ [62,'Al-Khafji News (10 Dec 2019). Payment 25: total paid since launch SAR 60.8bn.','https://alkhafji.news/2019/12/10/480219.html'],
+ [63,'Ajel (Dec 2020). Payment 37: total paid since launch more than SAR 86bn.','https://ajel.sa/k4yNXB/'],
+ [64,'Okaz (Dec 2021). Payment 49: total paid since launch more than SAR 109bn.','https://www.okaz.com.sa/ampArticle/2090506'],
+ [65,'Okaz (Dec 2022). Payment 61: total paid since launch more than SAR 141bn.','https://www.okaz.com.sa/ampArticle/2121449'],
+ [66,'Okaz (Dec 2023). Payment 73: total paid since launch SAR 185bn.','https://www.okaz.com.sa/ampArticle/2150257'],
+ [67,'Ajel (10 Dec 2024). Payment 85: total paid since launch SAR 226bn.','https://ajel.sa/thehour/q115nuz0eu'],
+ [68,'Okaz (Dec 2025). Payment 97: total paid since launch more than SAR 262bn; average SAR 1,474 per family.','https://www.okaz.com.sa/local/na/2226095']];
 const sr=n=>`<a class="src" href="#sq-sources">[${n}]</a>`;
-const SQ_PTS=[['Dec 2017',2017.92,2,13],['Nov 2019',2019.83,58.2,12],['Feb 2020',2020.08,66,11],['Sep 2020',2020.67,80.5,10],['Jan 2021',2021.0,88,9],['Jul 2023',2023.5,167,8],['Oct 2024',2024.75,219,7],['Sep 2025',2025.67,253,6],['Jul 2026',2026.5,283,5],['Sep 2026',2026.67,290,4],['Oct 2026',2026.75,293,2],['Nov 2026',2026.83,296,1]];
+const SQ_PTS=[['Dec 2017',2017.92,2,13],['Nov 2019',2019.83,58.2,12],['Dec 2019',2019.92,60.8,62],['Feb 2020',2020.08,66,11],['Sep 2020',2020.67,80.5,10],['Dec 2020',2020.92,86,63],['Dec 2021',2021.92,109,64],['Dec 2022',2022.92,141,65],['Jul 2023',2023.5,167,8],['Dec 2023',2023.92,185,66],['Oct 2024',2024.75,219,7],['Dec 2024',2024.92,226,67],['Sep 2025',2025.67,253,6],['Dec 2025',2025.92,262,68],['Jul 2026',2026.5,283,5],['Sep 2026',2026.67,290,4],['Oct 2026',2026.75,293,2],['Nov 2026',2026.83,296,1]];
+const YE=[[2019,60.8,62],[2020,86,63],[2021,109,64],[2022,141,65],[2023,185,66],[2024,226,67],[2025,262,68],[2026,296,1]];
+const YEARS=YE.slice(1).map((y,i)=>({y:y[0],v:+(y[1]-YE[i][1]).toFixed(1),src:[YE[i][2],y[2]],part:y[0]===2026}));
 const PIPE=[
  ['Register','The head of household registers online and declares income (full salary including allowances, retirement or social-insurance income), dependents and property. Registering gives consent for the data to be verified with other bodies.',[52,46]],
- ['Data matching','Declared data is checked against records held by other bodies. Assets (real estate, vehicles, cash, investment portfolios, domestic workers) are valued through official authorities. Where declared and official data differ, the official record is used.',[21,22]],
- ['Eligibility (four conditions)','Saudi nationality of the main applicant (with listed exceptions); residency, meaning not outside the Kingdom more than 90 days in the past 12 months and not in a prison or government shelter; consistency of declared data with the relevant authorities; and financial capacity within the program’s limits.',[20,51]],
- ['Entitlement (the amount)','Calculated from total household income, household size and the ages of its members. A family can be eligible yet receive zero if income exceeds the limit for its size.',[20]],
- ['Result and payment','Eligibility results are announced monthly and shown in the “Eligibility study” page, with any reasons for ineligibility. Support counts from the date of the result; earlier months are not paid. In November 2026, 72% of registered beneficiaries received a payment.',[52,21,50,1]],
- ['Objection','Through the online portal only. Eligibility: update the data behind the reason, then object within 90 days. Financial: object to a missing or reduced payment within 3 months. Details in the appeal section below.',[49,21,24]]];
+ ['Match the data','Declared data is checked against records held by other bodies. Assets (real estate, vehicles, cash, investment portfolios, domestic workers) are valued through official authorities. Where declared and official data differ, the official record is used.',[21,22]],
+ ['Check eligibility','Four conditions: Saudi nationality of the main applicant (with listed exceptions); residency, meaning not outside the Kingdom more than 90 days in the past 12 months and not in a prison or government shelter; consistency of declared data with the relevant authorities; and financial capacity within the program’s limits.',[20,51]],
+ ['Set the amount','Calculated from total household income, household size and the ages of its members. A family can be eligible yet receive zero if income exceeds the limit for its size.',[20]],
+ ['Publish and pay','Results are announced monthly in the “Eligibility study” page, with any reasons for ineligibility. Support counts from the date of the result; earlier months are not paid. In November 2026, 72% of registered beneficiaries received a payment.',[52,21,50,1]],
+ ['Object','Through the online portal only. Eligibility: update the data behind the reason, then object within 90 days. Financial: object to a missing or reduced payment within 3 months. See Backbone 3.',[49,21,24]]];
 const FAILS=[
  ['Outdated records','Monthly matching relies on other bodies’ records. A sold vehicle, an ended job or a changed marital status can still appear on a record when the cycle runs.',[21,48]],
  ['Declared vs official data','When the family’s declaration and an official record disagree, the official record is used, so the family must prove the record wrong.',[22]],
  ['Asset values','Asset values come from official authorities, not from the family, and feed the financial-capacity condition.',[21]],
  ['Cycle timing','Changes are reviewed in monthly cycles, and support counts only from the result date. A dependent added after the 10th is reviewed in a later cycle.',[18,50]]];
-const TL_H=[['Feb 2017','Registration opens.',25],['Dec 2017','Council of Ministers approves the support controls; first payment on 21 December.',25],['2017','Electronic links with 17 bodies, including banks; Ejar rental link announced.',46],['Jul 2022','Temporary additional support begins by royal directive; later extended in stages.',55],['Sep 2023','Council of Ministers Resolution 220 lets the program committee amend eligibility controls; new limits from October 2023.',27],['Dec 2025','Program and additional support extended to the end of 2026.',28],['2026','Council of Economic and Development Affairs reviews the 2025 annual report.',3]];
-const TL_S=[['Aug 2019','SDAIA established by Royal Order.',56],['Oct 2020','National Data Governance Interim Regulations, including freedom of information and open data.',53],['Sep 2021','Personal Data Protection Law issued (Royal Decree M/19); amended 2023.',54],['Sep 2023','AI Ethics Principles issued; not legally binding. PDPL in force 14 Sep 2023.',30],['Sep 2024','PDPL fully enforceable. Solely automated decisions require explicit consent.',29],['Mar 2026','Council of Ministers names 2026 the Year of AI.',31],['Apr–May 2026','Draft Responsible AI Policy consultation: four risk tiers.',32],['Jul 2026','National AI Risk Management Framework adopted.',33],['Oct–Nov 2026','Consultation on PDPL regulation amendments covering automated decisions that affect rights or interests.',34]];
 const DATA=[
- ['Identity, marital status, deaths, dependents','Civil status records','Civil Affairs',[48]],
- ['Income: salary, pensions','Payroll, retirement and social-insurance records','Not named; disclosure guidance refers to retirement and social-insurance income',[52]],
- ['Assets: real estate, vehicles, cash, investment portfolios, domestic workers','Asset and valuation records','“Official and accredited authorities” (not named)',[21]],
- ['Bank information','Bank records','Banks (linked at launch)',[46]],
- ['Rent','Rental contracts','Ejar platform (link announced 2017)',[47]],
- ['Residency: days outside the Kingdom','Travel records','Not named',[51]],
- ['Prison or government shelter','Status records','Not named',[51]]];
+ ['Identity, marital status, deaths, dependents','Civil status records','Civil Affairs',[48],1,'Civil Affairs','identity · marital status · dependents'],
+ ['Income: salary, pensions','Payroll, retirement and social-insurance records','Not named; disclosure guidance refers to retirement and social-insurance income',[52],0,'Income records','salary · pensions'],
+ ['Assets: real estate, vehicles, cash, investment portfolios, domestic workers','Asset and valuation records','“Official and accredited authorities” (not named)',[21],0,'Asset valuers','property · vehicles · investments'],
+ ['Bank information','Bank records','Banks (linked at launch)',[46],1,'Banks','accounts · consent at registration'],
+ ['Rent','Rental contracts','Ejar platform (link announced 2017)',[47],1,'Ejar','rental contracts'],
+ ['Residency: days outside the Kingdom','Travel records','Not named',[51],0,'Travel records','max 90 days abroad a year'],
+ ['Prison or government shelter','Status records','Not named',[51],0,'Prison & shelter status','residency condition']];
 const APPEAL=[
  ['Used when','The status says “ineligible”','A payment is missing, reduced or zero'],
  ['Deadline','90 days from the eligibility result; data must be updated first','3 months from the payment date; wait 5 working days after payment'],
@@ -624,6 +761,28 @@ const APPEAL=[
  ['If accepted','Support resumes from the next cycle; back pay decided case by case','Back pay, limited to five months'],
  ['If refused','Re-apply within 3 months; after that, monthly cycles continue on updated data','—']];
 const APPEAL_SRC=[[],[21,48,24,16],[48,24],[23],[23,24],[48]];
+// joint timeline: side h=HRSD, s=SDAIA, x=connection
+const JT=[
+ ['h','Dec 2016','Council of Ministers creates the program within the Fiscal Balance Program.',[59]],
+ ['h','Feb 2017','Registration opens.',[25]],
+ ['h','2017','Electronic links with 17 bodies, including banks; Ejar rental link announced.',[46,47]],
+ ['h','Dec 2017','Council of Ministers approves the support rules; first payment on 21 December.',[25]],
+ ['s','Aug 2019','SDAIA established by Royal Order.',[56]],
+ ['x','2017–2019','The program had been matching personal records from 17 bodies for about two years before the national data and AI authority existed.',[]],
+ ['s','Oct 2020','National Data Governance Interim Regulations, including freedom of information and open data.',[53]],
+ ['s','Sep 2021','Personal Data Protection Law (PDPL) issued by Royal Decree M/19.',[54]],
+ ['h','Jul 2022','Additional support added by royal directive; later extended in stages.',[55]],
+ ['h','Sep 2023','Council of Ministers Resolution 220 lets the program committee amend eligibility rules; new limits from October 2023.',[27]],
+ ['s','Sep 2023','AI Ethics Principles issued, not legally binding. PDPL comes into force on 14 September.',[30]],
+ ['x','September 2023','In the same month, the program gained a faster way to change who qualifies, while the national AI principles stayed voluntary.',[]],
+ ['s','Sep 2024','PDPL fully enforceable; solely automated decisions require explicit consent.',[29]],
+ ['h','Dec 2025','Program and additional support extended to the end of 2026.',[28]],
+ ['s','Mar 2026','Council of Ministers names 2026 the Year of AI.',[31]],
+ ['h','2026','Council of Economic and Development Affairs reviews the program’s 2025 annual report.',[3]],
+ ['s','Apr–May 2026','Draft Responsible AI Policy consultation: four risk tiers.',[32]],
+ ['s','Jul 2026','National AI Risk Management Framework adopted.',[33]],
+ ['s','Oct–Nov 2026','Consultation on PDPL regulation amendments covering automated decisions that affect people’s rights or interests.',[34]],
+ ['x','Now','The tracks meet: a rule on automated decisions that affect rights or interests would reach monthly eligibility decisions like the Citizen’s Account’s. This is where Tabayyun’s recommendations start.',[]]];
 const GAP=[['Published eligibility conditions and entitlement factors','ok','Exists',[20]],['Reasons shown for ineligibility','ok','Exists',[21]],['Objection channel with deadlines and review times','ok','Exists',[21,23,24]],['Court challenge of final decisions (Board of Grievances)','ok','Exists',[35]],['Freedom-of-information and open-data rules for government bodies','ok','Exists (2020 interim regulations)',[53]],['Back pay after a successful objection','part','Partial: financial up to 5 months; eligibility case by case',[23,24]],['Data-protection safeguard for automated decisions','part','Exists for solely automated decisions; wider rule in draft',[29,34]],['Binding rules for AI systems','draft','Draft',[32]],['Published list of the bodies whose data is matched','none','Not publicly documented (17 at launch)',[46]],['Published risk tier or impact assessment of the eligibility system','none','Not publicly documented',[]],['Public transparency record for the system','none','Not publicly documented',[]],['Human review before a cut takes effect','none','Not publicly documented',[]],['Support continues while an objection is reviewed','none','Not publicly documented',[23,50]],['Errors sent back to correct the source record by the government','none','Not publicly documented; the family corrects it',[48]],['Public statistics on objections, outcomes and time to fix','none','Not publicly reported',[]]];
 const ABROAD=[
  ['Australia · “Robodebt”','2015–2019',[['794,000','debts raised against about 526,000 people',[37,38]],['A$1.76bn','in alleged debts, later found unlawful',[37]],['0.05%','of debts ever reached the review tribunal',[38]],['A$2.4bn+','in total redress after settlements',[39]]],'An automated scheme averaged tax-office income to raise welfare debts. A Royal Commission (2023) called it “a crude and cruel mechanism, neither fair nor legal” and made 57 recommendations.',[36,40],'Lesson: checking real cases early would have exposed the method; the burden of proof sat with the people least able to carry it.'],
@@ -635,37 +794,68 @@ const CONCERNS=[
  ['Cases are fixed, causes are not.','SAR 2.9bn in back pay shows errors are corrected, but after the harm. We found no public mechanism that sends errors back to fix the source agency’s record.',[1],'Peace value (positive peace): remove the cause, not only the symptom.'],
  ['AI rules arrive after the AI push.','Binding AI rules are still in draft in the Year of AI. Adding AI to a process that already acts before verifying would make decisions harder to explain.',[32,31],'Authenticity value: learn from Australia and the Netherlands, then adapt the fixes to Saudi institutions rather than repeat their mistakes.']];
 const refs=a=>a.length?' '+a.map(sr).join(''):'';
-document.getElementById('pipe').innerHTML=PIPE.map((p,i)=>`<details class="step"${i===1?' open':''}><summary><span class="n">${i+1}</span>${p[0]}</summary><p>${p[1]}${refs(p[2])}</p></details>`).join('');
-document.getElementById('fails').innerHTML=FAILS.map(f=>`<div class="card fail"><h3>${f[0]}</h3><p class="muted" style="margin:8px 0 0">${f[1]}${refs(f[2])}</p></div>`).join('');
-const tlr=a=>a.map(t=>`<li><b>${t[0]}</b><span>${t[1]} ${sr(t[2])}</span></li>`).join('');
-document.getElementById('tlHRSD').innerHTML=tlr(TL_H);document.getElementById('tlSDAIA').innerHTML=tlr(TL_S);
-document.getElementById('dataRows').innerHTML=DATA.map(d=>`<tr><td data-l="What is checked"><b>${d[0]}</b></td><td data-l="Records used">${d[1]}</td><td data-l="Held by">${d[2]}</td><td data-l="Evidence">${refs(d[3])}</td></tr>`).join('');
-document.getElementById('appealRows').innerHTML=APPEAL.map((r,i)=>`<tr><td data-l=""><b>${r[0]}</b></td><td data-l="Eligibility objection">${r[1]}</td><td data-l="Financial objection">${r[2]}${i&&APPEAL_SRC[i].length?refs(APPEAL_SRC[i]):''}</td></tr>`).join('');
-{const c={ok:0,part:0,draft:0,none:0};GAP.forEach(g=>c[g[1]]++);document.getElementById('gapSum').innerHTML=[['ok','Exist'],['part','Partial'],['draft','In draft'],['none','Not public']].map(k=>`<div><b>${c[k[0]]}</b><span class="pill2 ${k[0]}">${k[1]}</span></div>`).join('');}
+const $id=x=>document.getElementById(x);
+// pipeline flow
+{const flow=$id('flow'),pane=$id('flowPane');
+ flow.innerHTML=PIPE.map((p,i)=>`<button type="button" role="tab" id="fl${i}" aria-selected="${i===1}" aria-controls="flowPane"><span class="n">${i+1}</span><span class="t">${p[0]}</span></button>`).join('');
+ const sel=i=>{flow.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));pane.innerHTML=`<div class="pn">Step ${i+1} of 6</div><h3>${PIPE[i][0]}</h3><p>${PIPE[i][1]}${refs(PIPE[i][2])}</p>`};
+ flow.addEventListener('click',e=>{const b=e.target.closest('button');if(b)sel([...flow.children].indexOf(b))});
+ flow.addEventListener('keydown',e=>{const bs=[...flow.children];let i=bs.indexOf(document.activeElement);if(i<0)return;if(e.key==='ArrowRight'||e.key==='ArrowDown'){i=(i+1)%6}else if(e.key==='ArrowLeft'||e.key==='ArrowUp'){i=(i+5)%6}else return;e.preventDefault();bs[i].focus();sel(i)});
+ sel(1);}
+// data hub
+{const hub=$id('hub');const n=DATA.length;
+ let sv='',sats='';DATA.forEach((d,i)=>{const ang=-Math.PI/2+i*2*Math.PI/n,x=50+38*Math.cos(ang),y=50+40*Math.sin(ang);
+  sv+=`<line x1="50" y1="50" x2="${x}" y2="${y}" class="${d[4]?'named':'unnamed'}"/>`;
+  sats+=`<div class="sat ${d[4]?'named':'unnamed'}" style="left:${x}%;top:${y}%"><b>${d[5]}</b><span>${d[6]}</span><em>${d[4]?'named holder':'holder not named'} ${refs(d[3])}</em></div>`});
+ hub.innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${sv}</svg><div class="core"><b>Monthly eligibility check</b><span>HRSD · Citizen’s Account</span></div>${sats}`;}
+$id('dataRows').innerHTML=DATA.map(d=>`<tr><td data-l="What is checked"><b>${d[0]}</b></td><td data-l="Records used">${d[1]}</td><td data-l="Held by">${d[2]}</td><td data-l="Evidence">${refs(d[3])}</td></tr>`).join('');
+$id('appealRows').innerHTML=APPEAL.map((r,i)=>`<tr><td data-l=""><b>${r[0]}</b></td><td data-l="Eligibility objection">${r[1]}</td><td data-l="Financial objection">${r[2]}${i&&APPEAL_SRC[i].length?refs(APPEAL_SRC[i]):''}</td></tr>`).join('');
+$id('jt').innerHTML=JT.map(t=>t[0]==='x'?`<li class="x"><div class="xn"><span>Where the tracks meet · ${t[1]}</span>${t[2]}</div></li>`:`<li class="${t[0]}"><div class="it"><span class="ag">${t[0]==='h'?'HRSD':'SDAIA'}</span><b>${t[1]}</b><p>${t[2]}${refs(t[3])}</p></div></li>`).join('');
+$id('fails').innerHTML=FAILS.map(f=>`<div class="card fail"><h3>${f[0]}</h3><p class="muted" style="margin:8px 0 0">${f[1]}${refs(f[2])}</p></div>`).join('');
 const pill={ok:['ok','Exists'],part:['part','Partial'],draft:['draft','Draft'],none:['none','Not public']};
-document.getElementById('gapRows').innerHTML=GAP.map(g=>`<tr><td data-l="Safeguard">${g[0]}</td><td data-l="Status"><span class="pill2 ${g[1]}">${pill[g[1]][1]}</span></td><td data-l="Evidence">${g[2]}${refs(g[3])}</td></tr>`).join('');
-document.getElementById('abroad').innerHTML=ABROAD.map(a=>`<div class="card abroad"><div class="faint" style="font-size:14px">${a[1]}</div><h3 style="margin:4px 0 14px">${a[0]}</h3><div class="mini">${a[2].map(m=>`<div><b>${m[0]}</b><span>${m[1]}${refs(m[2])}</span></div>`).join('')}</div><p class="muted" style="margin:16px 0 0">${a[3]}${refs(a[4])}</p><p style="margin:12px 0 0;font-weight:600">${a[5]}</p></div>`).join('');
-document.getElementById('concerns').innerHTML=CONCERNS.map(c=>`<li><b>${c[0]}</b> ${c[1]}${refs(c[2])}<span class="lens">${c[3]}</span></li>`).join('');
-document.getElementById('sqSources').innerHTML=SQ_SRC.map(s=>`<li value="${s[0]}">${s[1]} <a href="${s[2]}">Link</a></li>`).join('');
-document.getElementById('sqTable').innerHTML='<thead><tr><th>Payment</th><th class="r">Total paid since launch (SAR bn)</th><th>Source</th></tr></thead><tbody>'+SQ_PTS.map(p=>`<tr><td>${p[0]}</td><td class="r">${p[2]}</td><td>${sr(p[3])}</td></tr>`).join('')+'</tbody>';
-// chart
-{const box=document.getElementById('sqChart'),tip=document.getElementById('sqTip');
- function draw(){const W=box.clientWidth,H=box.clientHeight;if(!W)return;const usd=window.CUR==='USD',k=usd?1/3.75:1;const m={l:W<520?34:48,r:16,t:16,b:30};const x0=2017.8,x1=2027.0,yMax=usd?90:320;
-  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-v/yMax*(H-m.t-m.b);
-  let g='';for(const t of (usd?[0,30,60,90]:[0,100,200,300])){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E3E8EF"/><text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="12" fill="#66758C">${t}</text>`}
+{const c={ok:0,part:0,draft:0,none:0};GAP.forEach(g=>c[g[1]]++);$id('gapSum').innerHTML=[['ok','Exist'],['part','Partial'],['draft','In draft'],['none','Not public']].map(k=>`<div><b>${c[k[0]]}</b><span class="pill2 ${k[0]}">${k[1]}</span></div>`).join('');
+ $id('waffle').innerHTML=GAP.map((g,i)=>`<div class="w ${g[1]}" title="${g[0]}: ${pill[g[1]][1]}"><span>${i+1}</span></div>`).join('');
+ $id('waffle').setAttribute('role','img');$id('waffle').setAttribute('aria-label',`${c.ok} safeguards exist, ${c.part} partial, ${c.draft} in draft, ${c.none} not publicly documented`);}
+$id('gapRows').innerHTML=GAP.map((g,i)=>`<tr><td data-l="Safeguard"><span class="wn">${i+1}</span> ${g[0]}</td><td data-l="Status"><span class="pill2 ${g[1]}">${pill[g[1]][1]}</span></td><td data-l="Evidence">${g[2]}${refs(g[3])}</td></tr>`).join('');
+$id('abroad').innerHTML=ABROAD.map(a=>`<article><div class="yr">${a[1]}</div><h3>${a[0]}</h3><div class="nums">${a[2].map(m=>`<div><b>${m[0]}</b><span>${m[1]}${refs(m[2])}</span></div>`).join('')}</div><p class="what">${a[3]}${refs(a[4])}</p><p class="lesson">${a[5]}</p></article>`).join('');
+$id('concerns').innerHTML=CONCERNS.map(c=>`<li><b>${c[0]}</b> ${c[1]}${refs(c[2])}<span class="lens">${c[3]}</span></li>`).join('');
+$id('sqSources').innerHTML=SQ_SRC.map(s=>`<li value="${s[0]}">${s[1]} <a href="${s[2]}">Link</a></li>`).join('');
+// charts
+{const box=$id('sqChart'),tip=$id('sqTip'),title=$id('chartTitle'),note=$id('chartNote'),tbl=$id('sqTable');let mode='year';
+ const fmt=v=>window.CUR==='USD'?'US$'+(v/3.75).toFixed(1)+'bn':'SAR '+v+'bn';
+ function table(){const usd=window.CUR==='USD';
+  if(mode==='year'){tbl.innerHTML=`<thead><tr><th>Year</th><th class="r">Paid in the year (${usd?'US$':'SAR'} bn)</th><th>Sources (year-end totals)</th></tr></thead><tbody>`+YEARS.map(y=>`<tr><td>${y.y}${y.part?' (Jan–Nov)':''}</td><td class="r">${usd?(y.v/3.75).toFixed(1):y.v}</td><td>${refs(y.src)}</td></tr>`).join('')+'</tbody>'}
+  else{tbl.innerHTML=`<thead><tr><th>Payment</th><th class="r">Total paid since launch (${usd?'US$':'SAR'} bn)</th><th>Source</th></tr></thead><tbody>`+SQ_PTS.map(p=>`<tr><td>${p[0]}</td><td class="r">${usd?(p[2]/3.75).toFixed(1):p[2]}</td><td>${sr(p[3])}</td></tr>`).join('')+'</tbody>'}}
+ function frame(W,H,yMax,ticks,m){const Y=v=>H-m.b-v/yMax*(H-m.t-m.b);let g='';for(const t of ticks){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E3E8EF"/><text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="12" fill="#66758C">${t}</text>`}return [g,Y]}
+ function place(x,y,W){tip.hidden=false;tip.style.left=Math.min(Math.max(x-75,4),W-160)+'px';tip.style.top=Math.max(y-72,0)+'px'}
+ function bars(){const W=box.clientWidth,H=box.clientHeight;if(!W)return;const usd=window.CUR==='USD',k=usd?1/3.75:1;const m={l:W<520?30:44,r:8,t:28,b:30};
+  const yMax=usd?14:50,ticks=usd?[0,5,10]:[0,10,20,30,40,50];const[g0,Y]=frame(W,H,yMax,ticks,m);let g=g0;const n=YEARS.length,slot=(W-m.l-m.r)/n,bw=Math.min(56,slot*.58);
+  YEARS.forEach((y,i)=>{const cx=m.l+slot*(i+.5),v=y.v*k,top=Y(v),h=H-m.b-top;
+   g+=`<path d="M${cx-bw/2} ${H-m.b} V${top+4} Q${cx-bw/2} ${top} ${cx-bw/2+4} ${top} H${cx+bw/2-4} Q${cx+bw/2} ${top} ${cx+bw/2} ${top+4} V${H-m.b} Z" fill="#00917F" ${y.part?'fill-opacity=".45" stroke="#00917F" stroke-width="1.5" stroke-dasharray="4 3"':''}/>`;
+   g+=`<text x="${cx}" y="${top-7}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#15233A">${usd?v.toFixed(1):y.v}</text>`;
+   g+=`<text x="${cx}" y="${H-10}" text-anchor="middle" font-size="12" fill="#66758C">${W<420?"'"+String(y.y).slice(2):y.y}${y.part&&W>=520?' *':''}</text>`;
+   g+=`<rect class="hb" data-i="${i}" x="${cx-slot/2}" y="${m.t}" width="${slot}" height="${H-m.t-m.b}" fill="transparent"/>`});
+  const xa=m.l+slot*2.0;g+=`<line x1="${xa}" x2="${xa}" y1="${m.t-14}" y2="${H-m.b}" stroke="#B07F12" stroke-width="1.5" stroke-dasharray="3 3"/><text x="${xa+6}" y="${m.t-4}" font-size="12" fill="#5B4A1C">${W<520?'Extra support':'Additional support from Jul 2022'}</text>`;
+  box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${g}</svg>`;
+  box.querySelectorAll('.hb').forEach(r=>{const f=()=>{const y=YEARS[+r.dataset.i];const cx=m.l+slot*(+r.dataset.i+.5);tip.innerHTML=`<b>${y.y}${y.part?' (Jan–Nov)':''}</b><br>${window.moneyHTML(y.v*1e9,true)} paid in the year`;place(cx,Y(y.v*k),W)};r.addEventListener('mouseenter',f);r.addEventListener('touchstart',f,{passive:true});r.addEventListener('mouseleave',()=>tip.hidden=true)})}
+ function line(){const W=box.clientWidth,H=box.clientHeight;if(!W)return;const usd=window.CUR==='USD',k=usd?1/3.75:1;const m={l:W<520?34:48,r:16,t:16,b:30};const x0=2017.8,x1=2027.0,yMax=usd?90:320;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r);const[g0,Y]=frame(W,H,yMax,usd?[0,30,60,90]:[0,100,200,300],m);let g=g0;
   const yrs=W<520?[2018,2020,2022,2024,2026]:[2018,2019,2020,2021,2022,2023,2024,2025,2026];for(const yv of yrs){g+=`<text x="${X(yv)}" y="${H-8}" text-anchor="middle" font-size="12" fill="#66758C">${W<520?"'"+String(yv).slice(2):yv}</text>`}
-  const d=SQ_PTS.map((p,i)=>(i?'L':'M')+X(p[1]).toFixed(1)+' '+Y(p[2]*k).toFixed(1)).join(' ');
-  g+=`<path d="${d}" fill="none" stroke="#00917F" stroke-width="2" stroke-linejoin="round"/>`;
+  g+=`<path d="${SQ_PTS.map((p,i)=>(i?'L':'M')+X(p[1]).toFixed(1)+' '+Y(p[2]*k).toFixed(1)).join(' ')}" fill="none" stroke="#00917F" stroke-width="2" stroke-linejoin="round"/>`;
   g+=SQ_PTS.map(p=>`<circle cx="${X(p[1])}" cy="${Y(p[2]*k)}" r="4" fill="#00917F" stroke="#fff" stroke-width="2"/>`).join('');
-  const L=SQ_PTS[SQ_PTS.length-1];g+=`<text x="${X(L[1])-8}" y="${Y(L[2]*k)-12}" text-anchor="end" font-size="13" font-weight="600" fill="#15233A">${usd?"US$"+(L[2]*k).toFixed(1):"SAR "+L[2]}bn · Nov 2026</text>`;
+  const L=SQ_PTS[SQ_PTS.length-1];g+=`<text x="${X(L[1])-8}" y="${Y(L[2]*k)-12}" text-anchor="end" font-size="13" font-weight="600" fill="#15233A">${fmt(L[2])} · Nov 2026</text>`;
   g+=`<line id="xh" x1="0" x2="0" y1="${m.t}" y2="${H-m.b}" stroke="#9AA8BC" stroke-dasharray="3 3" visibility="hidden"/>`;
   box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${g}<rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent" id="hit"/></svg>`;
   const hit=box.querySelector('#hit'),xh=box.querySelector('#xh');
   function show(ev){const r=box.getBoundingClientRect();const px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;let best=SQ_PTS[0],bd=1e9;for(const p of SQ_PTS){const dd=Math.abs(X(p[1])-px);if(dd<bd){bd=dd;best=p}}
-   xh.setAttribute('x1',X(best[1]));xh.setAttribute('x2',X(best[1]));xh.setAttribute('visibility','visible');tip.hidden=false;tip.innerHTML=`<b>${best[0]}</b><br>${window.moneyHTML(best[2]*1e9,true)} paid since launch`;
-   const tx=Math.min(Math.max(X(best[1])-70,4),W-150);tip.style.left=tx+'px';tip.style.top=Math.max(Y(best[2]*k)-68,0)+'px'}
+   xh.setAttribute('x1',X(best[1]));xh.setAttribute('x2',X(best[1]));xh.setAttribute('visibility','visible');tip.innerHTML=`<b>${best[0]}</b><br>${window.moneyHTML(best[2]*1e9,true)} paid since launch`;place(X(best[1]),Y(best[2]*k),W)}
   hit.addEventListener('mousemove',show);hit.addEventListener('touchstart',show,{passive:true});hit.addEventListener('mouseleave',()=>{tip.hidden=true;xh.setAttribute('visibility','hidden')})}
- const sqRO=new ResizeObserver(draw);sqRO.observe(box);document.addEventListener('currency',draw);}
+ function draw(){tip.hidden=true;const cur=window.CUR==='USD'?'US dollars':'riyals';
+  if(mode==='year'){title.textContent=`Paid each year, ${cur} (billions)`;note.innerHTML=`Each bar is the difference between two year-end running totals announced by the program, so figures are approximate (totals are often announced as “more than”). The first two years, Dec 2017 to Dec 2019, paid <span class="money" data-sar="60.8e9"></span> in 25 payments ${refs([62])}. * 2026 covers January to November.`;box.setAttribute('aria-label','Bar chart: payments per year rose from about 25 billion riyals in 2020 to 44 billion in 2023, then eased to 36 billion in 2025; 34 billion in January to November 2026.');bars()}
+  else{title.textContent=`Total paid since launch, ${cur} (billions)`;note.innerHTML='Points are payments where the program published its running total; lines join them.';box.setAttribute('aria-label','Line chart: cumulative payments rose from 2 billion riyals in December 2017 to 296 billion in November 2026.');line()}
+  note.querySelectorAll('.money[data-sar]').forEach(el=>el.innerHTML=window.moneyHTML(parseFloat(el.dataset.sar)));table()}
+ document.querySelectorAll('#sq-money .seg button').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.mode;document.querySelectorAll('#sq-money .seg button').forEach(x=>x.setAttribute('aria-selected',x===b));draw()}));
+ new ResizeObserver(draw).observe(box);document.addEventListener('currency',draw);}
 
 paintMoney();
 // parallax layers
@@ -678,12 +868,14 @@ function layerSVG(kind,acc,seed){const r=rnd(seed);let g='';
  if(kind===2){for(let i=0;i<26;i++){const x=r()*100,y=r()*100,s=1.5+r()*3;g+=`<circle cx="${x}%" cy="${y}%" r="${s}" fill="${i%3?'#EEF2F6':acc}" opacity="${.25+r()*.4}"/>`}
    for(let i=0;i<3;i++){const y=15+r()*70;g+=`<line x1="${r()*30}%" y1="${y}%" x2="${60+r()*40}%" y2="${y}%" stroke="${acc}" stroke-opacity=".22" stroke-dasharray="4 10"/>`}}
  return `<svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">${g}</svg>`}
+document.querySelectorAll('.pband').forEach((b,k)=>{const L=b.querySelector('.layers');if(!L)return;const acc=k%2?'#4A9FD8':'#3BA69A';L.outerHTML=[0.12,0.25,0.45].map((sp,i)=>`<div class="px" data-speed="${sp}">${layerSVG(i,acc,(k+11)*131+i*17)}</div>`).join('')});
 document.querySelectorAll('.view').forEach((sec,k)=>{const id=sec.id.slice(2),acc=accents[id]||'#3BA69A';const L=sec.querySelector('.layers');if(!L)return;
  const speeds=[0.15,0.35,0.6];L.outerHTML=speeds.map((sp,i)=>`<div class="px" data-speed="${sp}">${layerSVG(i,acc,(k+1)*97+i*13)}</div>`).join('')});
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let ticking=false;
 function paint(){ticking=false;const y=window.scrollY;const v=document.querySelector('.view.on');if(!v)return;
- v.querySelectorAll('.px').forEach(el=>{el.style.transform=`translate3d(0,${y*parseFloat(el.dataset.speed)}px,0)`});
+ v.querySelectorAll('.intro .px').forEach(el=>{el.style.transform=`translate3d(0,${y*parseFloat(el.dataset.speed)}px,0)`});
+ v.querySelectorAll('.pband').forEach(b=>{const r=b.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;const c=(r.top+r.height/2-innerHeight/2);b.querySelectorAll('.px').forEach(el=>{el.style.transform=`translate3d(0,${(-c*parseFloat(el.dataset.speed)).toFixed(1)}px,0)`})});
  const body=v.querySelector('.intro-body,.hero');if(body){const f=Math.max(0,1-y/(innerHeight*.75));body.style.opacity=f.toFixed(3);body.style.transform=`translate3d(0,${y*0.12}px,0)`}}
 if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(paint)}},{passive:true});}
 const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08}):null;
