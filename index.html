@@ -204,7 +204,7 @@ footer p{max-width:90ch}
 .flowpane .pn{font-size:13px;color:var(--teal2);font-weight:600}.flowpane h3{margin:4px 0 8px;font-size:21px}.flowpane p{margin:0;color:var(--muted)}
 .rhythm{margin-top:22px;color:var(--muted);max-width:74ch;font-size:15px}.rhythm b{color:var(--ink)}
 /* hub */
-.hub{position:relative;height:min(560px,70vw);margin-top:clamp(28px,4vw,48px)}
+.hub{position:relative;height:min(720px,62vw);margin-top:clamp(28px,4vw,48px)}
 .hub svg{position:absolute;inset:0;width:100%;height:100%}
 .hub line{stroke-width:.3;vector-effect:non-scaling-stroke}
 .hub line.named{stroke:var(--teal);stroke-width:2}.hub line.unnamed{stroke:var(--faint);stroke-width:1.5;stroke-dasharray:5 6}
@@ -262,6 +262,10 @@ footer p{max-width:90ch}
  .jt li.x{padding-left:28px}.jt .xn{text-align:left}
 }
 @media(max-width:600px){.bigstats{grid-template-columns:1fr 1fr;gap:24px 16px}.bigstats b{font-size:28px}.clock{grid-template-columns:1fr}.clock li{border-radius:0!important}.clock li:first-child{border-radius:14px 14px 0 0!important}.clock li:last-child{border-radius:0 0 14px 14px!important}.waffle{grid-template-columns:repeat(5,minmax(0,1fr))}.abroad2 .nums{gap:14px}.seg button{padding:0 12px}}
+.hub .sat .lab{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}.hub{margin-block:70px 40px}@media(max-width:760px){.hub{margin-block:28px 0}}
+.why{margin-top:22px;padding:20px 22px;border-radius:14px;background:#F3F6FA;border:1px solid var(--line)}
+.why h3{font-size:18px;margin:0 0 8px}.why p{margin:10px 0 0;color:var(--muted);font-size:15.5px}.why table{font-size:14px;margin-top:10px}
+.flag{display:inline-block;width:42px;height:21px;vertical-align:-2px;margin-right:10px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
 /* white sheets */
 .sheet{--ink:#15233A;--muted:#4D5D75;--faint:#66758C;--card:#F3F6FA;--card2:#E9EEF5;--line:#D9E1EC;--teal2:#1F776D;--gold:#8E6E22;
  background:#fff;color:var(--ink);border-radius:28px;padding:clamp(22px,4vw,52px);box-shadow:0 18px 50px rgba(0,0,0,.28)}
@@ -379,7 +383,7 @@ footer p{max-width:90ch}
   <div class="wrap band">
     <div class="card namecard" style="margin-bottom:clamp(28px,4vw,48px);border-color:var(--teal)"><div class="ar" lang="ar" dir="rtl" aria-label="Tabayyun in Arabic">تبيّن</div><div><h3>Why “Tabayyun”</h3><p class="muted" style="margin:10px 0 0;max-width:80ch">Tabayyun is an everyday Arabic word for seeking clarity before acting: making sure the facts are right before you decide. It comes from the root <i>b-y-n</i>, which carries the idea of something becoming clear and evident. The same root gives <i>bayān</i>, a clear explanation. The word also appears in the Quran, and verifying before acting is a long-standing value in Islamic ethics. Both meanings fit this project: before a data match cuts a family's support, the facts should be verified, and the family should receive a clear explanation of what was decided and why.</p><p class="muted" style="margin:10px 0 0;max-width:80ch">It names a standard of good administration that any government can meet. It is not a promise that one rule fixes every problem.</p></div></div>
     <h2>Built on values, not only rules</h2>
-    <p class="muted" style="margin:12px 0 18px;max-width:72ch">A harm-limited Islamic communitarian framework with al-Farabi's scholarly approach, shaped by three personal values. Each value asks a question; the framework answers it; the toolkit turns the answer into a rule.</p>
+    <p class="muted" style="margin:12px 0 18px;max-width:72ch">A harm-limited Islamic communitarian framework, shaped by three personal values. Each value asks a question; the framework answers it; the toolkit turns the answer into a rule.</p>
     <div class="card" style="padding:6px 18px"><table class="values"><thead><tr><th>Value</th><th>The question it asks</th><th>Where it shows up</th></tr></thead><tbody id="valuesRows"></tbody></table></div>
   </div>
   <div class="wrap"><div class="sheet reveal">
@@ -398,7 +402,7 @@ footer p{max-width:90ch}
     <div class="wrap intro-body">
       <div class="kick">The problem today</div>
       <h1>Status Quo</h1>
-      <p>Saudi Arabia's Citizen's Account sends a monthly cash payment to low- and middle-income Saudi families. This tab explains how it decides who gets paid each month, what the public record shows and does not show, and what other countries learned when similar systems failed.</p>
+      <p>Saudi Arabia's Citizen's Account is a <b>national cash-transfer program</b> run by the Ministry of Human Resources and Social Development (HRSD). It sends a monthly cash payment to low- and middle-income Saudi families. This tab explains how it decides who gets paid each month, what the public record shows and does not show, and what other countries learned when similar systems failed.</p>
       <div class="status"><i></i>Facts first, every figure sourced. Our own assessment comes last and is labelled.</div>
       <div class="cue"><span></span>Scroll</div>
     </div>
@@ -462,6 +466,8 @@ footer p{max-width:90ch}
     <h3 id="chartTitle" style="margin-top:18px;font-size:17px"></h3>
     <div class="chartbox"><div class="fig2" id="sqChart" role="img" aria-label="Chart of Citizen's Account payments"></div><div class="tip" id="sqTip" hidden></div></div>
     <p class="faint" id="chartNote" style="font-size:14px;margin-top:8px"></p>
+    
+    
     <details class="tableview"><summary>Show the data as a table</summary><div class="scroll"><table id="sqTable"></table></div></details>
     <p class="faint" style="font-size:14px;margin-top:10px"><b>Where these numbers come from.</b> The program's communications office announces the running total with every monthly payment, and Saudi newspapers publish it; each figure links to that report. The program also sends an annual report to the Council of Economic and Development Affairs, but only its headline figures are made public <a class="src" href="#sq-sources">[3]</a>. <a href="citizen-account-data.csv" download>Download the dataset (CSV)</a>.</p>
   </div>
@@ -482,11 +488,11 @@ footer p{max-width:90ch}
     <div class="wrap">
       <div class="kick reveal">Backbone 2 of 5</div>
       <h2 class="bh reveal">The data it checks, and who holds it</h2>
-      <p class="blead reveal">At launch the program was linked electronically with 17 bodies, including banks, and registering gives consent to these checks <a class="src" href="#sq-sources">[46]</a>. The current list is not published. Solid boxes name a holder that an official statement names; dashed boxes are checks whose holder has not been named.</p>
+      <p class="blead reveal">At launch the program was linked electronically with 17 bodies, including banks, and registering gives consent to these checks <a class="src" href="#sq-sources">[46]</a>. It says assets are valued with “official and accredited authorities” but does not publish the current list <a class="src" href="#sq-sources">[21]</a>. <b>Solid</b> boxes: the program has named the holder. <b>Dashed</b> boxes: the agency that keeps that record, identified by us. Some checks draw on more than one agency.</p>
       <div class="hub reveal" id="hub"></div>
       <div class="ctx warn reveal"><b>When records disagree,</b> the official record is used, not the family's declaration <a class="src" href="#sq-sources">[22]</a>.</div>
       <details class="darktable reveal"><summary>Show the evidence table</summary>
-        <div class="sheet mini-sheet"><div class="scroll"><table class="gap stack"><thead><tr><th>What is checked</th><th>Records used</th><th>Held by (as publicly stated)</th><th>Evidence</th></tr></thead><tbody id="dataRows"></tbody></table></div></div>
+        <div class="sheet mini-sheet"><div class="scroll"><table class="gap stack"><thead><tr><th>What is checked</th><th>Records used</th><th>Held by</th><th>Evidence</th></tr></thead><tbody id="dataRows"></tbody></table></div></div>
       </details>
     </div>
   </section>
@@ -546,7 +552,7 @@ footer p{max-width:90ch}
   <div class="wrap">
   <div class="sheet reveal opinion">
     <span class="tag g">Part 2 · Tabayyun's assessment</span>
-    <p class="faint" style="font-size:14px;margin:10px 0 0">Opinion, not fact: this is how our justice framework (harm-limited Islamic communitarianism with al-Farabi's scholarly approach) and our values of peace, security and authenticity judge the facts above.</p>
+    <p class="faint" style="font-size:14px;margin:10px 0 0">Opinion, not fact: this is how our justice framework (harm-limited Islamic communitarianism) and our values of peace, security and authenticity judge the facts above.</p>
     <h2 style="margin-top:14px">Strong foundations, decided too fast, corrected too late</h2>
     <div class="grid g2" style="margin-top:20px;gap:clamp(18px,3vw,40px)">
       <div>
@@ -606,7 +612,7 @@ const views=[
   ready:'Wed 2 Dec',plan:['Quick start in three steps','Paths by role: data office, caseworker, manager, reviewer of the proposal','Worked example: one fictional household through all three tools','Glossary · FAQ · User Manual (PDF)']},
  {kick:'Framework, values and sources',id:'method',name:'Method & Course',group:'Proposal',sub:'Framework, values, sources',title:'Method & Course',
   lead:'The justice framework behind every rule, the strongest counterarguments and the frameworks they come from, my responses, how my values shape the project, and every source.',
-  ready:'Wed 2 Dec',plan:['Harm-limited Islamic communitarianism with al-Farabi’s scholarly approach','Counterarguments: utilitarian efficiency · libertarian limited state · desert and merit (Sandel)','Values → framework → project: peace, security, authenticity','What is sourced and what is assumed · limitations · AI-assistance disclosure']}
+  ready:'Wed 2 Dec',plan:['Harm-limited Islamic communitarianism','Counterarguments: utilitarian efficiency · libertarian limited state · desert and merit (Sandel)','Values → framework → project: peace, security, authenticity','What is sourced and what is assumed · limitations · AI-assistance disclosure']}
 ];
 
 const stats=[['<span class="money" data-sar="296e9"></span>','paid since launch, by November 2026','1'],['9.9M','recipients and dependents, November 2026','1'],['Monthly','eligibility is re-checked after every payment','49'],['90 days','for a family to object and correct its data','21']];
@@ -728,7 +734,16 @@ const SQ_SRC=[
  [65,'Okaz (Dec 2022). Payment 61: total paid since launch more than SAR 141bn.','https://www.okaz.com.sa/ampArticle/2121449'],
  [66,'Okaz (Dec 2023). Payment 73: total paid since launch SAR 185bn.','https://www.okaz.com.sa/ampArticle/2150257'],
  [67,'Ajel (10 Dec 2024). Payment 85: total paid since launch SAR 226bn.','https://ajel.sa/thehour/q115nuz0eu'],
- [68,'Okaz (Dec 2025). Payment 97: total paid since launch more than SAR 262bn; average SAR 1,474 per family.','https://www.okaz.com.sa/local/na/2226095']];
+ [68,'Okaz (Dec 2025). Payment 97: total paid since launch more than SAR 262bn; average SAR 1,474 per family.','https://www.okaz.com.sa/local/na/2226095'],
+ [69,'Sayidaty. GOSI absorbed the Public Pension Agency (Council of Ministers Resolution 657, 1442 AH), unifying civil, military and social-insurance pensions.','https://www.sayidaty.net/node/1340276'],
+ [70,'Okaz. Ministry of Civil Service linked central HR databases with 90 government bodies (over 86% of public employees); the ministry is now part of HRSD.','https://www.okaz.com.sa/ampArticle/1760247'],
+ [71,'Real Estate General Authority. Central regulator responsible for real estate registration (Real Estate Registry).','https://www.rega.gov.sa/Aboutus/Index'],
+ [72,'Al-Watan. Absher: Public Security services include vehicle registration and transfers.','https://www.alwatan.com.sa/ampArticle/1156432'],
+ [73,'Al-Mowaten (Dec 2024). Program: an IBAN is invalid if it does not match the ID when checked with the Saudi Central Bank.','https://www.almowaten.net/?p=5797707'],
+ [74,'Capital Market Authority. Capital Market Law, Art. 27: ownership of listed securities is registered with the Depository Center.','https://cma.gov.sa/RulesRegulations/CMALaw/CH3/Pages/Ch3Article27.aspx'],
+ [75,'HRSD. Domestic-worker contracts are documented on the Musaned platform.','https://www.hrsd.gov.sa/ministry-services/services/833342'],
+ [76,'Sayidaty. General Directorate of Passports: travel-record enquiries through Absher.','https://www.sayidaty.net/node/1404451'],
+ [77,'HRSD. Social protection: the ministry supervises social-care homes.','https://www.hrsd.gov.sa/ar/social-protection']];
 const sr=n=>`<a class="src" href="#sq-sources">[${n}]</a>`;
 const SQ_PTS=[['Dec 2017',2017.92,2,13],['Nov 2019',2019.83,58.2,12],['Dec 2019',2019.92,60.8,62],['Feb 2020',2020.08,66,11],['Sep 2020',2020.67,80.5,10],['Dec 2020',2020.92,86,63],['Dec 2021',2021.92,109,64],['Dec 2022',2022.92,141,65],['Jul 2023',2023.5,167,8],['Dec 2023',2023.92,185,66],['Oct 2024',2024.75,219,7],['Dec 2024',2024.92,226,67],['Sep 2025',2025.67,253,6],['Dec 2025',2025.92,262,68],['Jul 2026',2026.5,283,5],['Sep 2026',2026.67,290,4],['Oct 2026',2026.75,293,2],['Nov 2026',2026.83,296,1]];
 const YE=[[2019,60.8,62],[2020,86,63],[2021,109,64],[2022,141,65],[2023,185,66],[2024,226,67],[2025,262,68],[2026,296,1]];
@@ -746,13 +761,16 @@ const FAILS=[
  ['Asset values','Asset values come from official authorities, not from the family, and feed the financial-capacity condition.',[21]],
  ['Cycle timing','Changes are reviewed in monthly cycles, and support counts only from the result date. A dependent added after the 10th is reviewed in a later cycle.',[18,50]]];
 const DATA=[
- ['Identity, marital status, deaths, dependents','Civil status records','Civil Affairs',[48],1,'Civil Affairs','identity · marital status · dependents'],
- ['Income: salary, pensions','Payroll, retirement and social-insurance records','Not named; disclosure guidance refers to retirement and social-insurance income',[52],0,'Income records','salary · pensions'],
- ['Assets: real estate, vehicles, cash, investment portfolios, domestic workers','Asset and valuation records','“Official and accredited authorities” (not named)',[21],0,'Asset valuers','property · vehicles · investments'],
- ['Bank information','Bank records','Banks (linked at launch)',[46],1,'Banks','accounts · consent at registration'],
- ['Rent','Rental contracts','Ejar platform (link announced 2017)',[47],1,'Ejar','rental contracts'],
- ['Residency: days outside the Kingdom','Travel records','Not named',[51],0,'Travel records','max 90 days abroad a year'],
- ['Prison or government shelter','Status records','Not named',[51],0,'Prison & shelter status','residency condition']];
+ ['Identity, marital status, deaths, dependents','Civil status records','Civil Affairs (Ministry of Interior)',[48],1,'Identity and family','Civil Affairs',''],
+ ['Income: salaries and pensions','Payroll, pension and social-insurance records','Multiple: GOSI, which holds private-sector wages and, since 2021, civil and military pensions; and HRSD’s government-employee records (formerly the Ministry of Civil Service)',[52,69,70],0,'Income','GOSI and HRSD government HR records',''],
+ ['Real estate','Property title records','Real Estate General Authority (national Real Estate Registry)',[21,71],0,'Real estate','Real Estate General Authority',''],
+ ['Vehicles','Vehicle registration records','General Department of Traffic (Public Security, Ministry of Interior)',[21,72],0,'Vehicles','General Department of Traffic',''],
+ ['Cash and bank accounts','Bank records; IBAN checked with the Saudi Central Bank','Multiple: commercial banks (linked at launch) and the Saudi Central Bank',[46,73],1,'Cash and bank accounts','Banks and the Saudi Central Bank',''],
+ ['Investment portfolios','Securities ownership records','Securities Depository Center (Edaa), which by law registers ownership of listed securities',[21,74],0,'Investment portfolios','Edaa (Securities Depository Center)',''],
+ ['Domestic workers','Domestic-worker contracts','Musaned platform (HRSD)',[21,75],0,'Domestic workers','Musaned (HRSD)',''],
+ ['Rent','Rental contracts','Ejar platform (link announced 2017)',[47],1,'Rent','Ejar',''],
+ ['Residency: days outside the Kingdom','Travel records','General Directorate of Passports (Ministry of Interior)',[51,76],0,'Days outside the Kingdom','General Directorate of Passports',''],
+ ['Prison or government shelter','Status records','Multiple: prison records (Ministry of Interior) and social-care homes (HRSD)',[51,77],0,'Prison or shelter','Ministry of Interior and HRSD','']];
 const APPEAL=[
  ['Used when','The status says “ineligible”','A payment is missing, reduced or zero'],
  ['Deadline','90 days from the eligibility result; data must be updated first','3 months from the payment date; wait 5 working days after payment'],
@@ -783,12 +801,12 @@ const JT=[
  ['s','Jul 2026','National AI Risk Management Framework adopted.',[33]],
  ['s','Oct–Nov 2026','Consultation on PDPL regulation amendments covering automated decisions that affect people’s rights or interests.',[34]],
  ['x','Now','The tracks meet: a rule on automated decisions that affect rights or interests would reach monthly eligibility decisions like the Citizen’s Account’s. This is where Tabayyun’s recommendations start.',[]]];
-const GAP=[['Published eligibility conditions and entitlement factors','ok','Exists',[20]],['Reasons shown for ineligibility','ok','Exists',[21]],['Objection channel with deadlines and review times','ok','Exists',[21,23,24]],['Court challenge of final decisions (Board of Grievances)','ok','Exists',[35]],['Freedom-of-information and open-data rules for government bodies','ok','Exists (2020 interim regulations)',[53]],['Back pay after a successful objection','part','Partial: financial up to 5 months; eligibility case by case',[23,24]],['Data-protection safeguard for automated decisions','part','Exists for solely automated decisions; wider rule in draft',[29,34]],['Binding rules for AI systems','draft','Draft',[32]],['Published list of the bodies whose data is matched','none','Not publicly documented (17 at launch)',[46]],['Published risk tier or impact assessment of the eligibility system','none','Not publicly documented',[]],['Public transparency record for the system','none','Not publicly documented',[]],['Human review before a cut takes effect','none','Not publicly documented',[]],['Support continues while an objection is reviewed','none','Not publicly documented',[23,50]],['Errors sent back to correct the source record by the government','none','Not publicly documented; the family corrects it',[48]],['Public statistics on objections, outcomes and time to fix','none','Not publicly reported',[]]];
+const GAP=[['Published eligibility conditions and entitlement factors','ok','Exists',[20]],['Reasons shown for ineligibility','ok','Exists',[21]],['Objection channel with deadlines and review times','ok','Exists',[21,23,24]],['Court challenge of final decisions (Board of Grievances)','ok','Exists',[35]],['Freedom-of-information and open-data rules for government bodies','ok','Exists (2020 interim regulations)',[53]],['Back pay after a successful objection','part','Partial: financial up to 5 months; eligibility case by case',[23,24]],['Data-protection safeguard for automated decisions','part','Exists for solely automated decisions; wider rule in draft',[29,34]],['Binding rules for AI systems','draft','Draft',[32]],['Published list of the bodies whose data is matched','none','Not published; 17 bodies at launch, holders identifiable only by type of record',[46]],['Published risk tier or impact assessment of the eligibility system','none','Not publicly documented',[]],['Public transparency record for the system','none','Not publicly documented',[]],['Human review before a cut takes effect','none','Not publicly documented',[]],['Support continues while an objection is reviewed','none','Not publicly documented',[23,50]],['Errors sent back to correct the source record by the government','none','Not publicly documented; the family corrects it',[48]],['Public statistics on objections, outcomes and time to fix','none','Not publicly reported',[]]];
 const ABROAD=[
  ['Australia · “Robodebt”','2015–2019',[['794,000','debts raised against about 526,000 people',[37,38]],['A$1.76bn','in alleged debts, later found unlawful',[37]],['0.05%','of debts ever reached the review tribunal',[38]],['A$2.4bn+','in total redress after settlements',[39]]],'An automated scheme averaged tax-office income to raise welfare debts. A Royal Commission (2023) called it “a crude and cruel mechanism, neither fair nor legal” and made 57 recommendations.',[36,40],'Lesson: checking real cases early would have exposed the method; the burden of proof sat with the people least able to carry it.'],
  ['Netherlands · childcare benefits','2004–2019',[['~25,000','parents identified as victims by 2022',[42]],['€30,000','standard compensation per family',[41]],['3,532','children removed from their families',[45]],['Jan 2021','the cabinet resigned',[44]]],'A risk-classification algorithm flagged claims, with nationality used as a risk factor. Overwhelmed staff treated risk flags as proof of fraud. A parliamentary inquiry found an “unprecedented injustice.”',[43,44,41],'Lesson: human review only protects people if it is staffed and independent, and the data must not encode discrimination.']];
 const CONCERNS=[
- ['The record wins.','When an official record and a family’s declaration disagree, the record is used and the family must prove it wrong.',[22],'Al-Farabi asks rulers to govern with knowledge; an unverified record is not yet knowledge.'],
+ ['The record wins.','When an official record and a family’s declaration disagree, the record is used and the family must prove it wrong.',[22],'Harm-limited principle: a decision that can harm a family should rest on verified facts, not on an unchecked record.'],
  ['Support stops first, then is checked.','An accepted eligibility objection restores support from the next cycle, and back pay is decided case by case.',[23,24],'Harm-limited principle: preventing harm comes before securing benefit, so verify before cutting.'],
  ['The error rate is invisible.','No public figures show how many objections are filed, upheld or how long they take. In November 2026, 28% of registered beneficiaries received no payment; we cannot tell how many of those decisions were wrong.',[1],'Security value: a system cannot be called safe until its failures are defined and measured.'],
  ['Cases are fixed, causes are not.','SAR 2.9bn in back pay shows errors are corrected, but after the harm. We found no public mechanism that sends errors back to fix the source agency’s record.',[1],'Peace value (positive peace): remove the cause, not only the symptom.'],
@@ -804,11 +822,11 @@ const $id=x=>document.getElementById(x);
  sel(1);}
 // data hub
 {const hub=$id('hub');const n=DATA.length;
- let sv='',sats='';DATA.forEach((d,i)=>{const ang=-Math.PI/2+i*2*Math.PI/n,x=50+38*Math.cos(ang),y=50+40*Math.sin(ang);
+ let sv='',sats='';DATA.forEach((d,i)=>{const ang=-Math.PI/2+i*2*Math.PI/n,x=50+40*Math.cos(ang),y=50+42*Math.sin(ang);
   sv+=`<line x1="50" y1="50" x2="${x}" y2="${y}" class="${d[4]?'named':'unnamed'}"/>`;
-  sats+=`<div class="sat ${d[4]?'named':'unnamed'}" style="left:${x}%;top:${y}%"><b>${d[5]}</b><span>${d[6]}</span><em>${d[4]?'named holder':'holder not named'} ${refs(d[3])}</em></div>`});
+  sats+=`<div class="sat ${d[4]?'named':'unnamed'}" style="left:${x}%;top:${y}%"><span class="lab">${d[5]}</span><b>${d[6]}</b><em>${d[4]?'named by the program':'our identification'} ${refs(d[3])}</em></div>`});
  hub.innerHTML=`<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${sv}</svg><div class="core"><b>Monthly eligibility check</b><span>HRSD · Citizen’s Account</span></div>${sats}`;}
-$id('dataRows').innerHTML=DATA.map(d=>`<tr><td data-l="What is checked"><b>${d[0]}</b></td><td data-l="Records used">${d[1]}</td><td data-l="Held by">${d[2]}</td><td data-l="Evidence">${refs(d[3])}</td></tr>`).join('');
+$id('dataRows').innerHTML=DATA.map(d=>`<tr><td data-l="What is checked"><b>${d[0]}</b></td><td data-l="Records used">${d[1]}</td><td data-l="Held by">${d[2]}<br><small class="faint">${d[4]?'Named by the program':'Identified by Tabayyun'}</small></td><td data-l="Evidence">${refs(d[3])}</td></tr>`).join('');
 $id('appealRows').innerHTML=APPEAL.map((r,i)=>`<tr><td data-l=""><b>${r[0]}</b></td><td data-l="Eligibility objection">${r[1]}</td><td data-l="Financial objection">${r[2]}${i&&APPEAL_SRC[i].length?refs(APPEAL_SRC[i]):''}</td></tr>`).join('');
 $id('jt').innerHTML=JT.map(t=>t[0]==='x'?`<li class="x"><div class="xn"><span>Where the tracks meet · ${t[1]}</span>${t[2]}</div></li>`:`<li class="${t[0]}"><div class="it"><span class="ag">${t[0]==='h'?'HRSD':'SDAIA'}</span><b>${t[1]}</b><p>${t[2]}${refs(t[3])}</p></div></li>`).join('');
 $id('fails').innerHTML=FAILS.map(f=>`<div class="card fail"><h3>${f[0]}</h3><p class="muted" style="margin:8px 0 0">${f[1]}${refs(f[2])}</p></div>`).join('');
@@ -817,7 +835,13 @@ const pill={ok:['ok','Exists'],part:['part','Partial'],draft:['draft','Draft'],n
  $id('waffle').innerHTML=GAP.map((g,i)=>`<div class="w ${g[1]}" title="${g[0]}: ${pill[g[1]][1]}"><span>${i+1}</span></div>`).join('');
  $id('waffle').setAttribute('role','img');$id('waffle').setAttribute('aria-label',`${c.ok} safeguards exist, ${c.part} partial, ${c.draft} in draft, ${c.none} not publicly documented`);}
 $id('gapRows').innerHTML=GAP.map((g,i)=>`<tr><td data-l="Safeguard"><span class="wn">${i+1}</span> ${g[0]}</td><td data-l="Status"><span class="pill2 ${g[1]}">${pill[g[1]][1]}</span></td><td data-l="Evidence">${g[2]}${refs(g[3])}</td></tr>`).join('');
-$id('abroad').innerHTML=ABROAD.map(a=>`<article><div class="yr">${a[1]}</div><h3>${a[0]}</h3><div class="nums">${a[2].map(m=>`<div><b>${m[0]}</b><span>${m[1]}${refs(m[2])}</span></div>`).join('')}</div><p class="what">${a[3]}${refs(a[4])}</p><p class="lesson">${a[5]}</p></article>`).join('');
+
+const starP=(cx,cy,r,n,k)=>{let d='';for(let i=0;i<2*n;i++){const a=-Math.PI/2+i*Math.PI/n,rr=i%2?r*k:r;d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(2)+' '+(cy+rr*Math.sin(a)).toFixed(2)}return d+'Z'};
+const UJ=`<clipPath id="ujs"><rect width="60" height="30"/></clipPath><clipPath id="ujt"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><g clip-path="url(#ujs)"><rect width="60" height="30" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#ujt)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g>`;
+const FLAGS={
+ au:`<svg class="flag" viewBox="0 0 120 60" role="img" aria-label="Flag of Australia"><rect width="120" height="60" fill="#012169"/>${UJ}<g fill="#fff"><path d="${starP(30,45,9,7,.44)}"/><path d="${starP(90,50.5,3.6,7,.44)}"/><path d="${starP(75,29.5,3.6,7,.44)}"/><path d="${starP(90,9.5,3.6,7,.44)}"/><path d="${starP(103.5,24.5,3.6,7,.44)}"/><path d="${starP(96.5,33,2.1,5,.4)}"/></g></svg>`,
+ nl:`<svg class="flag" viewBox="0 0 9 6" role="img" aria-label="Flag of the Netherlands"><rect width="9" height="2" fill="#AE1C28"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#21468B"/></svg>`};
+$id('abroad').innerHTML=ABROAD.map((a,i)=>`<article><div class="yr">${a[1]}</div><h3>${[FLAGS.au,FLAGS.nl][i]}${a[0]}</h3><div class="nums">${a[2].map(m=>`<div><b>${m[0]}</b><span>${m[1]}${refs(m[2])}</span></div>`).join('')}</div><p class="what">${a[3]}${refs(a[4])}</p><p class="lesson">${a[5]}</p></article>`).join('');
 $id('concerns').innerHTML=CONCERNS.map(c=>`<li><b>${c[0]}</b> ${c[1]}${refs(c[2])}<span class="lens">${c[3]}</span></li>`).join('');
 $id('sqSources').innerHTML=SQ_SRC.map(s=>`<li value="${s[0]}">${s[1]} <a href="${s[2]}">Link</a></li>`).join('');
 // charts
