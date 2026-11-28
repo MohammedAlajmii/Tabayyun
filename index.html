@@ -68,7 +68,7 @@ body.open .menu{transform:none}body.open .scrim{opacity:1;pointer-events:auto}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .stat{padding:20px 18px;border-left:1px solid var(--line)}.stat:first-child{border-left:0;padding-left:0}
 .stat b{display:block;font:700 clamp(24px,2.6vw,32px) "Inter Tight",Inter;color:var(--gold);white-space:nowrap}
-.stat span{font-size:14px;color:var(--muted)}
+.stat>span{font-size:14px;color:var(--muted)}
 .chain{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr);align-items:stretch}
 .arrow{display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:22px}
 .tool{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink)}
@@ -111,6 +111,59 @@ footer p{max-width:90ch}
 .namecard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
 .ar{font-family:Amiri,"Noto Naskh Arabic","Geeza Pro","Arabic Typesetting",serif;font-weight:700;font-size:clamp(64px,9vw,112px);line-height:1.2;color:var(--gold);padding:0 clamp(16px,3vw,40px) 0 clamp(4px,1vw,12px);border-right:1px solid var(--line)}
 @media(max-width:600px){.namecard{grid-template-columns:1fr}.ar{border:0;padding:0;text-align:left}}
+
+/* riyal sign + currency */
+@font-face{font-family:"saudi_riyal";src:url("https://cdn.jsdelivr.net/npm/@emran-alhaddad/saudi-riyal-font@1.1.0/fonts/regular/saudi_riyal.woff2") format("woff2"),url("https://cdn.jsdelivr.net/npm/@emran-alhaddad/saudi-riyal-font@1.1.0/fonts/regular/saudi_riyal.woff") format("woff");unicode-range:U+20C1,U+E900;font-display:swap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rs{font-family:"saudi_riyal";font-weight:400;margin-inline-end:.12em}.rsfb{display:none}
+.no-rs .rs,.no-rs .sr-only{display:none}.no-rs .rsfb{display:inline}
+.cur{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;height:40px}
+.cur button{border:0;background:transparent;color:var(--muted);font:600 14px Inter,sans-serif;padding:0 12px;min-width:52px;cursor:pointer}
+.cur button[aria-pressed=true]{background:var(--teal);color:#06201C}
+.money{white-space:nowrap}.money small{display:block;font:500 13px Inter,sans-serif;color:var(--faint);margin-top:4px;letter-spacing:0}
+/* status quo components */
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:22px;border-top:1px solid var(--line)}
+.kpis>div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
+.kpis b{display:block;font:700 clamp(24px,2.6vw,32px)/1.1 "Inter Tight",Inter;color:#1F776D}
+.kpis>div>span{font-size:14px;color:var(--muted)}
+.chartbox{position:relative}.fig2{position:relative;height:320px}
+.tip{position:absolute;pointer-events:none;background:#15233A;color:#EEF2F6;font-size:13px;line-height:1.4;padding:8px 10px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.2);min-width:140px}
+.tip .money small{color:#A9B6C8;display:inline;margin-left:6px}
+.tableview{margin-top:12px}.tableview summary{cursor:pointer;color:#1F776D;font-weight:600;min-height:44px;display:flex;align-items:center}
+.tableview table{font-size:14px}.tableview th,.tableview td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}.r{text-align:right!important}
+.pipe{display:grid;gap:10px;margin-top:18px;counter-reset:st}
+.step{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:0 18px}
+.step summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:56px;font-weight:600;font-size:17px}
+.step summary::-webkit-details-marker{display:none}
+.step summary::after{content:"+";margin-left:auto;color:var(--faint);font-size:22px}.step[open] summary::after{content:"–"}
+.step .n{width:30px;height:30px;border-radius:50%;background:#E3F3F0;color:#1F776D;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:none}
+.step p{margin:0 0 16px 44px;color:var(--muted)}
+.callout{margin-top:18px;padding:14px 18px;border-radius:12px;background:#EEF6F5;border-left:3px solid #00917F;font-size:15px}
+.callout.warn{background:#FBF3E4;border-left-color:#B07F12}
+.lanes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);margin-top:20px}
+.tl{list-style:none;padding:0;margin:14px 0 0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 16px 18px;font-size:15px}
+.tl li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:#00917F;border:2px solid #fff}
+.tl b{display:block;color:var(--ink)}.tl span{color:var(--muted)}
+.gap{width:100%;font-size:15px}.gap th{font-size:13px;color:var(--faint);font-weight:600;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+.gap td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.appeal td:first-child{width:8.5em}
+.pill2{display:inline-block;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.pill2.ok{background:#E2F4EC;color:#16704A}.pill2.part{background:#E7F0FA;color:#2A6C9F}.pill2.draft{background:#FCF0DB;color:#8A5B07}.pill2.none{background:#FBE7E4;color:#A8382E}
+.gapsum{display:flex;flex-wrap:wrap;gap:12px 28px;margin:0 0 14px}.gapsum div{display:flex;align-items:center;gap:8px}.gapsum b{font:700 26px "Inter Tight",Inter}
+.fail h3{font-size:17px}
+.abroad .mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.abroad .mini b{display:block;font:700 22px "Inter Tight",Inter;color:var(--ink)}.abroad .mini>div>span{font-size:14px;color:var(--muted)}
+.opinion{border:2px solid #D9C188;background:#FFFDF7}
+.facts{padding-left:18px;margin:10px 0 0}.facts li{margin-bottom:12px;color:var(--muted)}.facts li b{color:var(--ink)}
+.lens{display:block;margin-top:4px;font-size:14px;color:#8A6A1E;font-style:italic}
+.bottomline{margin-top:22px;padding:18px 20px;border-radius:14px;background:#15233A;color:#EEF2F6;font-size:16px}
+.srcs{columns:2;column-gap:32px;font-size:13.5px;color:var(--muted);padding-left:28px}.srcs li{break-inside:avoid;margin-bottom:6px}
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.lanes{grid-template-columns:1fr}.srcs{columns:1}}
+@media(max-width:600px){.kpis{grid-template-columns:1fr 1fr}.fig2{height:260px}.step p{margin-left:0}.abroad .mini{grid-template-columns:1fr 1fr}.cur button{min-width:44px;padding:0 8px}}
+
+.scroll{overflow-x:auto;max-width:100%}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0!important;padding:3px 0!important;width:auto!important}.stack td[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--faint);font-weight:600}}
 /* white sheets */
 .sheet{--ink:#15233A;--muted:#4D5D75;--faint:#66758C;--card:#F3F6FA;--card2:#E9EEF5;--line:#D9E1EC;--teal2:#1F776D;--gold:#8E6E22;
  background:#fff;color:var(--ink);border-radius:28px;padding:clamp(22px,4vw,52px);box-shadow:0 18px 50px rgba(0,0,0,.28)}
@@ -137,6 +190,7 @@ footer p{max-width:90ch}
     <a class="brand" href="#home">Tabayyun</a>
     <span class="crumb" id="crumb">/ Home</span>
     <span class="spacer"></span>
+    <div class="cur" role="group" aria-label="Currency"><button type="button" data-cur="SAR" aria-pressed="true"><span class="rs" aria-hidden="true">⃁</span><span class="rsfb">SAR</span></button><button type="button" data-cur="USD" aria-pressed="false">US$</button></div>
     <a class="btn ghost dl-top" href="#how-to-use">How to use</a>
   </div>
 </header>
@@ -240,6 +294,122 @@ footer p{max-width:90ch}
   </div></div>
 </section>
 
+<!-- STATUS QUO -->
+<section class="view" id="v-status-quo">
+  <div class="intro"><div class="layers"></div>
+    <div class="wrap intro-body">
+      <div class="kick">The problem today</div>
+      <h1>Status Quo</h1>
+      <p>How the Citizen's Account decides who gets support each month, what the public record shows, what it does not show, and what other countries learned when similar systems failed.</p>
+      <div class="status"><i></i>Facts first, every figure sourced. Our own assessment comes last and is labelled.</div>
+      <div class="cue"><span></span>Scroll</div>
+    </div>
+  </div>
+
+  <div class="wrap rise">
+  <div class="sheet reveal">
+    <span class="tag b">Part 1 · The facts</span>
+    <h2 style="margin-top:14px">The program in numbers</h2>
+    <p class="muted" style="max-width:72ch;margin-top:10px">The Citizen's Account Program has paid support every month since December 2017. It was set up to protect Saudi families from the expected direct and indirect impact of economic reforms <a class="src" href="#sq-sources">[19]</a>. Figures below are the program's own, as announced for the November 2026 payment (cycle 108) unless stated.</p>
+    <div class="kpis">
+      <div><b><span class="money" data-sar="296e9" data-plus="1"></span></b><span>paid since launch, by November 2026 <a class="src" href="#sq-sources">[1]</a></span></div>
+      <div><b>9.9M</b><span>recipients and dependents in the November 2026 cycle <a class="src" href="#sq-sources">[1]</a></span></div>
+      <div><b>72%</b><span>of registered beneficiaries received a payment that cycle <a class="src" href="#sq-sources">[1]</a></span></div>
+      <div><b><span class="money" data-sar="1469"></span></b><span>average monthly support per family <a class="src" href="#sq-sources">[1]</a></span></div>
+      <div><b><span class="money" data-sar="2.9e9"></span></b><span>paid later as back pay for earlier cycles, since launch <a class="src" href="#sq-sources">[1]</a></span></div>
+      <div><b>2M+ · 7.4M+</b><span>heads of household · dependents in the cycle <a class="src" href="#sq-sources">[1]</a></span></div>
+    </div>
+
+    <h3 style="margin-top:34px">Total paid since launch, <span class="curname">riyals</span> (billions)</h3>
+    <p class="muted" style="font-size:15px;margin:6px 0 10px">Cumulative totals as announced at each payment. Points are the cycles where the program published a running total; lines join them.</p>
+    <div class="chartbox"><div class="fig2" id="sqChart" role="img" aria-label="Line chart: cumulative Citizen's Account payments rose from SAR 2 billion in December 2017 to SAR 296 billion in November 2026."></div><div class="tip" id="sqTip" hidden></div></div>
+    <details class="tableview"><summary>Show the data as a table</summary><div class="scroll"><table id="sqTable"></table></div></details>
+    <p class="faint" style="font-size:14px;margin-top:10px">Compiled by Tabayyun from 16 official monthly announcements, 2017–2026. <a href="citizen-account-data.csv" download>Download the dataset (CSV)</a>, with a source link on every row.</p>
+  </div>
+
+  <div class="sheet reveal" id="sq-pipeline">
+    <span class="tag b">Backbone 1 of 5</span>
+    <h2 style="margin-top:14px">How a monthly decision is made</h2>
+    <p class="muted" style="max-width:72ch;margin-top:10px">Six steps, taken from the program's published rules and its answers to beneficiaries. Tap a step for detail; each carries its source.</p>
+    <div class="pipe" id="pipe"></div>
+    <div class="callout"><b>The monthly rhythm.</b> Payments are made around the 10th of each month <a class="src" href="#sq-sources">[1]</a><a class="src" href="#sq-sources">[16]</a>. Eligibility is studied every month after each payment, and an application must be complete before the payment date to enter the next cycle <a class="src" href="#sq-sources">[49]</a>. Results appear in the beneficiary's “Eligibility study” page <a class="src" href="#sq-sources">[52]</a>.</div>
+  </div>
+
+  <div class="sheet reveal" id="sq-data">
+    <span class="tag b">Backbone 2 of 5</span>
+    <h2 style="margin-top:14px">The data it checks, and where that data lives</h2>
+    <p class="muted" style="max-width:72ch;margin-top:10px">At launch the ministry linked the program electronically with 17 bodies, including banks; registering gives legal consent for those checks <a class="src" href="#sq-sources">[46]</a>. The current list of connected bodies is not published, so each row below names a holder only where an official statement does.</p>
+    <div class="scroll"><table class="gap stack" style="margin-top:14px"><thead><tr><th>What is checked</th><th>Records used</th><th>Held by (as publicly stated)</th><th>Evidence</th></tr></thead><tbody id="dataRows"></tbody></table></div>
+    <div class="callout warn"><b>When records disagree.</b> If what a family declares differs from an official record, the official record is used <a class="src" href="#sq-sources">[22]</a>.</div>
+  </div>
+
+  <div class="sheet reveal" id="sq-appeal">
+    <span class="tag b">Backbone 3 of 5</span>
+    <h2 style="margin-top:14px">How a family can challenge a decision</h2>
+    <p class="muted" style="max-width:72ch;margin-top:10px">Two kinds of objection exist inside the program, with a court route beyond it.</p>
+    <div class="scroll"><table class="gap stack appeal" style="margin-top:14px"><thead><tr><th></th><th>Eligibility objection</th><th>Financial objection</th></tr></thead><tbody id="appealRows"></tbody></table></div>
+    <div class="grid g2" style="margin-top:18px">
+      <div class="card"><h3>If a government record is wrong</h3><p class="muted" style="margin:8px 0 0">The family fixes it first. For example, if marital status or a death is recorded wrongly, the program directs the family to Civil Affairs to update the record, and only then to object <a class="src" href="#sq-sources">[48]</a>.</p></div>
+      <div class="card"><h3>Beyond the program</h3><p class="muted" style="margin:8px 0 0">The administrative courts of the Board of Grievances hear cases to revoke final administrative decisions, including for error in applying the regulations <a class="src" href="#sq-sources">[35]</a>.</p></div>
+    </div>
+  </div>
+
+  <div class="sheet reveal" id="sq-law">
+    <span class="tag b">Backbone 4 of 5</span>
+    <h2 style="margin-top:14px">The rules over time: HRSD and SDAIA</h2>
+    <p class="muted" style="max-width:72ch;margin-top:10px">Two tracks moved at the same time: the program's own rules, and the national data and AI rules SDAIA is building.</p>
+    <div class="lanes">
+      <div><h3><span class="tag t">HRSD · Citizen's Account</span></h3><ol class="tl" id="tlHRSD"></ol></div>
+      <div><h3><span class="tag b">SDAIA · data and AI rules</span></h3><ol class="tl" id="tlSDAIA"></ol></div>
+    </div>
+  </div>
+
+  <div class="sheet reveal" id="sq-gaps">
+    <span class="tag b">Backbone 5 of 5</span>
+    <h2 style="margin-top:14px">What exists, what is in draft, what is not public</h2>
+    <p class="muted" style="max-width:72ch;margin:10px 0 16px">“Not publicly documented” means we found no public source. It does not mean the practice is absent inside HRSD or SDAIA. Tell us if you know of one: the table will be corrected.</p>
+    <div class="gapsum" id="gapSum"></div>
+    <div class="scroll"><table class="gap stack"><thead><tr><th>Safeguard</th><th>Status</th><th>Evidence</th></tr></thead><tbody id="gapRows"></tbody></table></div>
+    <h3 style="margin-top:28px">Where an error can enter</h3>
+    <p class="muted" style="max-width:72ch;margin:8px 0 14px">Points in the published process where wrong or outdated data can change a decision. These describe how the system works; they do not claim any error rate.</p>
+    <div class="grid g2" id="fails"></div>
+  </div>
+
+  <div class="sheet reveal">
+    <h2>What happened elsewhere</h2>
+    <p class="muted" style="max-width:72ch;margin:10px 0 18px">Two government benefit systems that relied on automated data checks, and what independent inquiries found.</p>
+    <div class="grid g2" id="abroad"></div>
+  </div>
+
+  <div class="sheet reveal opinion">
+    <span class="tag g">Part 2 · Tabayyun's assessment</span>
+    <p class="faint" style="font-size:14px;margin:10px 0 0">Opinion, not fact: this is how our justice framework (harm-limited Islamic communitarianism with al-Farabi's scholarly approach) and our values of peace, security and authenticity judge the facts above.</p>
+    <h2 style="margin-top:14px">Strong foundations, decided too fast, corrected too late</h2>
+    <div class="grid g2" style="margin-top:20px;gap:clamp(18px,3vw,40px)">
+      <div>
+        <h3>What works</h3>
+        <ul class="facts">
+          <li><b>Scale and reach.</b> Nearly ten million people are supported every month, at national scale.</li>
+          <li><b>Published rules.</b> Eligibility conditions, entitlement factors and an estimate calculator are public, and reasons for ineligibility are shown in the beneficiary's account.</li>
+          <li><b>A real appeal channel.</b> Objections are open for 90 days, with a stated review time of 10 working days, and approved financial objections are paid back.</li>
+          <li><b>Strong data infrastructure.</b> Linking records across agencies is what makes monthly targeting possible. The issue is governance, not technology.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What concerns us</h3>
+        <ul class="facts" id="concerns"></ul>
+      </div>
+    </div>
+    <div class="bottomline"><b>Bottom line.</b> The status quo is efficient and largely transparent about its rules, but it acts first and verifies later, and it does not publish how often it is wrong. Tabayyun's three tools are designed to close exactly those gaps, without slowing the program for the families whose data is right.</div>
+  </div>
+
+  <div class="sheet reveal" id="sq-sources">
+    <h3>Sources for this tab</h3>
+    <ol class="srcs" id="sqSources"></ol>
+  </div>
+  </div>
+</section>
+
 <!-- OTHER TABS: filled from the plan below -->
 <div id="otherViews"></div>
 </main>
@@ -247,7 +417,7 @@ footer p{max-width:90ch}
 <footer>
   <div class="wrap">
     <p><b style="color:var(--muted)">Tabayyun</b> is an independent academic project by Mohammed Alajmi for PUBPOL 302, Justice and Fairness in Public Policy (Prof. David Hoffman), Duke University. It is not affiliated with or endorsed by the Ministry of Human Resources and Social Development, SDAIA or any government entity. Tool thresholds are proposed policy settings, not official rules. No personal data is collected.</p>
-    <p>Version 1 · 27 November 2026 · Sources: <a href="#method">Method &amp; Course</a></p>
+    <p><a href="https://tabayyun.org">tabayyun.org</a> · Version 1 · 28 November 2026 · Sources: <a href="#method">Method &amp; Course</a></p>
   </div>
 </footer>
 
@@ -275,9 +445,8 @@ const views=[
   lead:'The justice framework behind every rule, the strongest counterarguments and the frameworks they come from, my responses, how my values shape the project, and every source.',
   ready:'Wed 2 Dec',plan:['Harm-limited Islamic communitarianism with al-Farabi’s scholarly approach','Counterarguments: utilitarian efficiency · libertarian limited state · desert and merit (Sandel)','Values → framework → project: peace, security, authenticity','What is sourced and what is assumed · limitations · AI-assistance disclosure']}
 ];
-const statusView={kick:'The problem today',id:'status-quo',title:'Status Quo',lead:'How the Citizen’s Account decides eligibility today, where a family can be wrongly cut off, what Saudi rules already exist and what is missing, and what Australia and the Netherlands learned the hard way.',
-  ready:'Sat 28 Nov',plan:['The program: scale, cost and who runs it','The decision pipeline, step by step, with its failure points','Legal landscape timeline, 2023 to 2026','Gap table: exists · draft · not publicly documented','Lessons from Robodebt and the Dutch childcare-benefits case · Status Quo Brief (PDF)']};
-const stats=[['SAR 262bn','paid since launch, about 2.4M beneficiaries','S2'],['9.9M','recipients and dependents, August 2026','S3'],['Monthly','eligibility is re-checked after every payment','S5'],['90 days','for a family to object and correct its data','S6']];
+
+const stats=[['<span class="money" data-sar="296e9"></span>','paid since launch, by November 2026','1'],['9.9M','recipients and dependents, November 2026','1'],['Monthly','eligibility is re-checked after every payment','49'],['90 days','for a family to object and correct its data','21']];
 const chain=[['assess','Tool 1 · Assess','t','Rate the automated system before it is used or changed, mapped to SDAIA’s draft risk tiers.','Passes on its impact level, which sets the review rules.'],
  ['review','Tool 2 · Review','b','Route each flagged case, with a checklist and a ready notice; send data errors back through SDAIA’s infrastructure.','Passes on how many cases need a person, and how long each takes.'],
  ['resource','Tool 3 · Resource','g','Size the review team and its budget, month by month.','Passes on staffing and cost to the Recommendation.']];
@@ -298,10 +467,10 @@ const $=s=>document.querySelector(s);
 const unitHTML=a=>a.map(u=>`<div class="unit"><b>${u[0]}</b><span>${u[1]}</span></div>`).join('');
 $('#sdaiaUnits').innerHTML=unitHTML(sdaia);$('#hrsdUnits').innerHTML=unitHTML(hrsd);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-$('#stats').innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]} <a class="src" href="#method">[${s[2]}]</a></span></div>`).join('');
+$('#stats').innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]} <a class="src" href="#status-quo">[${s[2]}]</a></span></div>`).join('');
 $('#chain').innerHTML=chain.map((c,i)=>`${i?'<div class="arrow" aria-hidden="true">→</div>':''}<a class="card tool" href="#${c[0]}"><span class="tag ${c[2]}">${c[1]}</span><span>${c[3]}</span><span class="pass">${c[4]}</span></a>`).join('');
 $('#valuesRows').innerHTML=values.map(v=>`<tr><td data-l="Value"><b>${v[0]}</b></td><td data-l="The question it asks">${v[1]}</td><td data-l="Where it shows up">${v[2]}</td></tr>`).join('');
-const pages=[statusView,...views.filter(v=>v.plan)];
+const pages=views.filter(v=>v.plan);
 $('#otherViews').innerHTML=pages.map(v=>`<section class="view" id="v-${v.id}"><div class="intro"><div class="layers"></div><div class="wrap intro-body"><div class="kick">${esc(v.kick||'Tabayyun')}</div><h1>${esc(v.title)}</h1><p>${esc(v.lead)}</p><div class="status"><i></i>In build · ready ${esc(v.ready)}</div><div class="cue"><span></span>Scroll</div></div></div>
  <div class="wrap rise"><div class="sheet reveal"><h3>What this page will contain</h3><ul class="plan">${v.plan.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
  ${v.id==='method'?sourcesHTML():''}</div></div></section>`).join('');
@@ -316,6 +485,151 @@ function sourcesHTML(){const S=[
  ['S9','Gowling WLG (2026). Saudi Arabia’s National AI Risk Management Framework.','https://gowlingwlg.com/insights-resources/articles/2026/what-saudi-arabias-ai-risk-management-framework-means-for-organisations'],
  ['S10','Al Tamimi (Oct 2026). SDAIA consultation on PDPL Implementing Regulation amendments.','https://www.tamimi.com/news/sdaia-opens-public-consultation-on-proposed-amendments-to-the-pdpl-implementing-regulation/']];
  return `<div style="margin-top:28px;padding-top:20px;border-top:1px solid var(--line)"><h3>Sources cited so far</h3><ol style="padding-left:0;list-style:none;margin:12px 0 0">${S.map(s=>`<li style="margin-bottom:8px"><b>[${s[0]}]</b> ${esc(s[1])} <a href="${s[2]}">Link</a></li>`).join('')}</ol><p class="faint" style="margin-top:8px;font-size:14px">The full numbered list (25+ sources) is added as each tab is built.</p></div>`;}
+// currency
+window.CUR='SAR';try{const c=localStorage.getItem('tab-cur');if(c==='USD')window.CUR='USD'}catch(e){}
+const nf=(v)=>{const a=Math.abs(v);if(a>=1e9){const x=v/1e9;return (x>=100?x.toFixed(0):x.toFixed(1)).replace(/\.0$/,'')+' bn'}if(a>=1e6){const x=v/1e6;return (x>=100?x.toFixed(0):x.toFixed(1)).replace(/\.0$/,'')+' M'}return Math.round(v).toLocaleString('en-US')};
+const sarTxt=v=>`<span class="rs" aria-hidden="true">⃁</span><span class="rsfb">SAR </span><span class="sr-only">SAR </span>${nf(v)}`,usdTxt=v=>`US$${nf(v/3.75)}`;
+window.moneyHTML=(v,inline)=>{const usd=window.CUR==='USD';const p=usd?usdTxt(v):sarTxt(v),q=usd?sarTxt(v):usdTxt(v);return inline?`<span class="money">${p}<small>≈ ${q}</small></span>`:`${p}<small>≈ ${q}</small>`};
+function paintMoney(){document.querySelectorAll('.money[data-sar]').forEach(el=>{el.innerHTML=window.moneyHTML(parseFloat(el.dataset.sar))+(el.dataset.plus?'':'');if(el.dataset.plus){const f=el.firstChild;}});
+ document.querySelectorAll('.curname').forEach(el=>el.textContent=window.CUR==='USD'?'US dollars':'riyals');
+ document.querySelectorAll('.cur button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cur===window.CUR));
+ document.dispatchEvent(new Event('currency'))}
+document.querySelectorAll('.cur button').forEach(b=>b.addEventListener('click',()=>{window.CUR=b.dataset.cur;try{localStorage.setItem('tab-cur',window.CUR)}catch(e){}paintMoney()}));
+if(document.fonts&&document.fonts.load){document.fonts.load('16px saudi_riyal','⃁').then(f=>{if(!f.length)document.body.classList.add('no-rs')}).catch(()=>document.body.classList.add('no-rs'))}else{document.body.classList.add('no-rs')}
+// ---- Status Quo data ----
+const SQ_SRC=[
+ [1,'Al-Jazirah Online (10 Nov 2026). Citizen’s Account deposits SAR 3bn for November; cycle 108 figures.','https://www.al-jazirahonline.com/2026/11/10/549938/'],
+ [2,'Al-Jazirah Online (11 Oct 2026). SAR 3.1bn for October; cycle 107; SAR 293bn total.','https://www.al-jazirahonline.com/2026/10/11/542094/'],
+ [3,'Okaz (2026). Council of Economic and Development Affairs reviews the program’s 2025 annual report.','https://www.okaz.com.sa/economy/na/2269925'],
+ [4,'Ajel News (10 Sep 2026). Cycle 106; total paid exceeds SAR 290bn.','https://english.ajel.sa/saudi-arabia/wm7l3pauj'],
+ [5,'Okaz (Jul 2026). Cycle 104; total paid exceeds SAR 283bn; average family support SAR 1,470.','https://www.okaz.com.sa/local/na/2256240'],
+ [6,'Okaz (11 Sep 2025). September payment; total paid exceeds SAR 253bn.','https://www.okaz.com.sa/news/local/2212868'],
+ [7,'Al-Mowaten (Oct 2024). Cycle 83; total paid SAR 219bn.','https://www.almowaten.net/?p=5819417'],
+ [8,'Ajel (Jul 2023). Cycle 68; total paid over SAR 167bn; 76% received support.','https://ajel.sa/thehour/3rhpx7ah1f'],
+ [9,'Gulf News (2021). 38th installment; total disbursed over SAR 88bn.','https://gulfnews.com/amp/world/gulf/saudi/saudi-citizens-account-programme-kingdom-makes-sr19b-payment-1.76419970'],
+ [10,'Al-Mowaten (Sep 2020). Cycle 34; total paid over SAR 80.5bn.','https://www.almowaten.net/2020/09/%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D9%8A%D9%88%D8%B6%D8%AD-%D8%A2%D9%84%D9%8A%D8%A9-%D9%82%D8%A8%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6/'],
+ [11,'Ajel (Feb 2020). Cycle 27; total paid over SAR 66bn.','https://ajel.sa/vSrwtW'],
+ [12,'Al-Mowaten (Nov 2019). November payment; total paid SAR 58.2bn.','https://www.almowaten.net/2019/11/%D9%87%D9%84-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D8%A8%D9%85%D8%AB%D8%A7%D8%A8%D8%A9-%D8%B4%D9%83%D9%88%D9%89%D8%9F/'],
+ [13,'Asharq Al-Awsat (Dec 2017). First installment: SAR 2bn to about 10.6M beneficiaries.','https://english.aawsat.com/node/1120791'],
+ [14,'Okaz (Dec 2025). Cycle 97; 9.8M beneficiaries and dependents; average SAR 1,474.','https://www.okaz.com.sa/local/na/2225998'],
+ [15,'Ajel News (Aug 2026). Cycle 105; SAR 3bn to 9.9M.','https://english.ajel.sa/saudi-arabia/z5rh9e6hl'],
+ [16,'Akhbarak 24 (10 Jun 2026). Cycle 103; SAR 3bn to 9.8M.','https://akhbarak24.com/92755/'],
+ [17,'Tech-Mag (May 2026). Cycle 102; SAR 3bn to 9.8M.','https://www.tech-mag.net/%D8%A5%D9%8A%D8%AF%D8%A7%D8%B9-%D8%AF%D8%B9%D9%85-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D9%84%D8%B4%D9%87%D8%B1-%D9%85%D8%A7%D9%8A%D9%88-3-%D9%85%D9%84/'],
+ [18,'Ajel News (Aug 2026). Timing of eligibility review for newly added dependents.','https://english.ajel.sa/news/nkv0z1ljn'],
+ [19,'HRSD. Citizen Account: program purpose.','https://www.hrsd.gov.sa/en/ministry-services/services/1154073'],
+ [20,'Ajel guide. Citizen’s Account eligibility conditions and entitlement criteria.','https://ajel.sa/guide/citizen-account/eligibility'],
+ [21,'Al-Mowaten. Assets valued through official authorities; reasons for ineligibility; 90 days to update.','https://www.almowaten.net/?p=5939069'],
+ [22,'Al-Mowaten. Where declared income differs from official records, the official record is used.','https://www.almowaten.net/?p=2229693'],
+ [23,'Sabq. Objections handled within 10 working days, at most 60; eligibility objections and back pay.','https://sabq.org/article/rQIV7S3'],
+ [24,'Ajel. Financial objections within 3 months; back pay limited to five months.','https://ajel.sa/thehour/dmk52x674o'],
+ [25,'Al Jazeera Net (12 Dec 2017). Council of Ministers approves the program’s support controls.','https://www.ajnet.me/ebusiness/2017/12/12/%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9-%d8%aa%d8%b1%d9%81%d8%b9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d9%88%d9%82%d9%88%d8%af'],
+ [26,'Qanoniah. Text of the support controls; program committee under the Council of Economic and Development Affairs.','https://qanoniah.com/File/PgYyjd2K6oxp9EwoZzae0qlND'],
+ [27,'Ajel. Council of Ministers Resolution 220 (1445 AH) delegates amendments to the program committee.','https://ajel.sa/thehour/0zqmy05ez2'],
+ [28,'Saudi Gazette (2 Dec 2025). Program and additional support extended to end-2026.','https://saudigazette.com.sa/article/657061'],
+ [29,'Securiti. Saudi PDPL: in force 14 Sep 2023, fully enforceable 14 Sep 2024; consent for solely automated decisions.','https://securiti.ai/saudi-arabia-personal-data-protection-law'],
+ [30,'Latham & Watkins. SDAIA AI Ethics Principles (Sep 2023) are not legally binding.','https://www.lw.com/admin/upload/SiteAttachments/Lexology-In-Depth-Artificial-Intelligence-Law-Saudi-Arabia.pdf'],
+ [31,'Argaam (10 Mar 2026). Saudi Cabinet names 2026 “Year of AI.”','https://www.argaam.com/en/article/articledetail/id/1886856'],
+ [32,'Digital Policy Alert. SDAIA draft Responsible AI Policy: consultation 3 Apr–3 May 2026; four risk tiers.','https://digitalpolicyalert.org/event/39095-saudi-data-and-artificial-intelligence-authority-closes-consultation-on-draft-responsible-ai-policy-including-artificial-intelligence-authority-governance'],
+ [33,'Digital Policy Alert. National AI Risk Management Framework adopted 14 Jul 2026.','https://digitalpolicyalert.org/event/41793-saudi-data-and-artificial-intelligence-authority-adopted-national-framework-for-artificial-intelligence-risk-management'],
+ [34,'Al Tamimi (Oct 2026). SDAIA consultation on PDPL Implementing Regulation amendments.','https://www.tamimi.com/news/sdaia-opens-public-consultation-on-proposed-amendments-to-the-pdpl-implementing-regulation/'],
+ [35,'WIPO Lex. Law of the Board of Grievances (1428 AH), Article 13.','https://www.wipo.int/wipolex/en/text/498397'],
+ [36,'Prime Minister of Australia (7 Jul 2023). Final report of the Royal Commission into the Robodebt Scheme.','https://www.pm.gov.au/media/final-report-royal-commission-robodebt-scheme'],
+ [37,'Australian Government, DSS (Jul 2023). Press conference: A$1.76bn raised against some 526,000 people.','https://ministers.dss.gov.au/transcripts/11726'],
+ [38,'University of Sydney (Dec 2023). 794,000 unlawful debts; 0.05% reached the tribunal.','https://www.sydney.edu.au/law/news-and-events/news/2023/12/13/unraveling-robodebt-legal-failures-impacts.html'],
+ [39,'SBS News (2025). Robodebt settlements: A$1.8bn, then total redress above A$2.4bn.','https://www.sbs.com.au/news/article/robodebt-class-action-compensation-whats-next-for-victims/yturl57q3'],
+ [40,'Victoria Legal Aid. Royal Commission made 57 recommendations.','https://www.legalaid.vic.gov.au/challenging-centrelinks-robo-debt-system'],
+ [41,'DutchNews (Dec 2020). Victims to get €30,000 after inquiry finds unparalleled wrong.','https://www.dutchnews.nl/news/2020/12/childcare-benefit-scandal-victims-to-get-e30000-compensation/'],
+ [42,'DutchNews (Apr 2022). Almost 25,000 parents identified as victims.','https://www.dutchnews.nl/news/2022/04/ombudsmen-help-benefits-scandal-victims-children-and-partners/'],
+ [43,'Amnesty International (2021). Xenophobic Machines: nationality used as a risk factor.','https://www.amnesty.org/en/latest/news/2021/10/xenophobic-machines-dutch-child-benefit-scandal/'],
+ [44,'IEEE Spectrum. Flags rubber-stamped by overwhelmed staff; cabinet resigned January 2021.','https://spectrum.ieee.org/artificial-intelligence-in-government'],
+ [45,'NL Times. At least 3,532 children removed from their families.','https://nltimes.nl/node/79346'],
+ [46,'Al-Jazirah (27 Jan 2017). Minister: electronic links completed with 17 bodies, including banks; registration consent permits verification.','https://www.al-jazirah.com/2017/20170127/ec8.htm'],
+ [47,'Argaam (2017). Program to be linked with the Ejar rental platform; 16 government bodies linked.','https://www.argaam.com/ar/article/articledetail/id/462934'],
+ [48,'Ajel guide. Eligibility objections: 3 months; fix Civil Affairs records first; re-applying.','https://ajel.sa/guide/citizen-account/objection'],
+ [49,'Ajel guide. Eligibility studied monthly after each payment; objections through the online portal only.','https://ajel.sa/guide/citizen-account'],
+ [50,'Al-Mowaten. Support is calculated from the date of the eligibility result, without earlier payments.','https://www.almowaten.net/?p=5954599'],
+ [51,'Slaati (Aug 2022). Residency: not outside the Kingdom more than 90 days in 12 months; prisons and government shelters.','https://slaati.com/2022/08/02/p2084022.html'],
+ [52,'Okaz. Declare full salary including retirement or social insurance; eligibility results announced monthly.','https://www.okaz.com.sa/ampArticle/2110299'],
+ [53,'DGA Group (Oct 2020). SDAIA National Data Governance Interim Regulations, incl. freedom of information and open data.','https://dgagroup.com/insight/asg-analysis-saudi-arabia-publishes-national-data-governance-interim-regulations/'],
+ [54,'Chambers (2026). PDPL issued by Royal Decree M/19 of 16 Sep 2021, amended 2023.','https://chambers.com/practice-guides/guides/data-protection-privacy-2026/saudi-arabia/law-and-practice'],
+ [55,'Ajel guide. Additional support began by royal directive in July 2022, then extended in stages.','https://ajel.sa/guide/citizen-account/additional-support'],
+ [56,'Regulations.ai. SDAIA established by Royal Order, 30 Aug 2019.','https://regulations.ai/regulations/saudi-arabia-2019-08-sdaia-establishment']];
+const sr=n=>`<a class="src" href="#sq-sources">[${n}]</a>`;
+const SQ_PTS=[['Dec 2017',2017.92,2,13],['Nov 2019',2019.83,58.2,12],['Feb 2020',2020.08,66,11],['Sep 2020',2020.67,80.5,10],['Jan 2021',2021.0,88,9],['Jul 2023',2023.5,167,8],['Oct 2024',2024.75,219,7],['Sep 2025',2025.67,253,6],['Jul 2026',2026.5,283,5],['Sep 2026',2026.67,290,4],['Oct 2026',2026.75,293,2],['Nov 2026',2026.83,296,1]];
+const PIPE=[
+ ['Register','The head of household registers online and declares income (full salary including allowances, retirement or social-insurance income), dependents and property. Registering gives consent for the data to be verified with other bodies.',[52,46]],
+ ['Data matching','Declared data is checked against records held by other bodies. Assets (real estate, vehicles, cash, investment portfolios, domestic workers) are valued through official authorities. Where declared and official data differ, the official record is used.',[21,22]],
+ ['Eligibility (four conditions)','Saudi nationality of the main applicant (with listed exceptions); residency, meaning not outside the Kingdom more than 90 days in the past 12 months and not in a prison or government shelter; consistency of declared data with the relevant authorities; and financial capacity within the program’s limits.',[20,51]],
+ ['Entitlement (the amount)','Calculated from total household income, household size and the ages of its members. A family can be eligible yet receive zero if income exceeds the limit for its size.',[20]],
+ ['Result and payment','Eligibility results are announced monthly and shown in the “Eligibility study” page, with any reasons for ineligibility. Support counts from the date of the result; earlier months are not paid. In November 2026, 72% of registered beneficiaries received a payment.',[52,21,50,1]],
+ ['Objection','Through the online portal only. Eligibility: update the data behind the reason, then object within 90 days. Financial: object to a missing or reduced payment within 3 months. Details in the appeal section below.',[49,21,24]]];
+const FAILS=[
+ ['Outdated records','Monthly matching relies on other bodies’ records. A sold vehicle, an ended job or a changed marital status can still appear on a record when the cycle runs.',[21,48]],
+ ['Declared vs official data','When the family’s declaration and an official record disagree, the official record is used, so the family must prove the record wrong.',[22]],
+ ['Asset values','Asset values come from official authorities, not from the family, and feed the financial-capacity condition.',[21]],
+ ['Cycle timing','Changes are reviewed in monthly cycles, and support counts only from the result date. A dependent added after the 10th is reviewed in a later cycle.',[18,50]]];
+const TL_H=[['Feb 2017','Registration opens.',25],['Dec 2017','Council of Ministers approves the support controls; first payment on 21 December.',25],['2017','Electronic links with 17 bodies, including banks; Ejar rental link announced.',46],['Jul 2022','Temporary additional support begins by royal directive; later extended in stages.',55],['Sep 2023','Council of Ministers Resolution 220 lets the program committee amend eligibility controls; new limits from October 2023.',27],['Dec 2025','Program and additional support extended to the end of 2026.',28],['2026','Council of Economic and Development Affairs reviews the 2025 annual report.',3]];
+const TL_S=[['Aug 2019','SDAIA established by Royal Order.',56],['Oct 2020','National Data Governance Interim Regulations, including freedom of information and open data.',53],['Sep 2021','Personal Data Protection Law issued (Royal Decree M/19); amended 2023.',54],['Sep 2023','AI Ethics Principles issued; not legally binding. PDPL in force 14 Sep 2023.',30],['Sep 2024','PDPL fully enforceable. Solely automated decisions require explicit consent.',29],['Mar 2026','Council of Ministers names 2026 the Year of AI.',31],['Apr–May 2026','Draft Responsible AI Policy consultation: four risk tiers.',32],['Jul 2026','National AI Risk Management Framework adopted.',33],['Oct–Nov 2026','Consultation on PDPL regulation amendments covering automated decisions that affect rights or interests.',34]];
+const DATA=[
+ ['Identity, marital status, deaths, dependents','Civil status records','Civil Affairs',[48]],
+ ['Income: salary, pensions','Payroll, retirement and social-insurance records','Not named; disclosure guidance refers to retirement and social-insurance income',[52]],
+ ['Assets: real estate, vehicles, cash, investment portfolios, domestic workers','Asset and valuation records','“Official and accredited authorities” (not named)',[21]],
+ ['Bank information','Bank records','Banks (linked at launch)',[46]],
+ ['Rent','Rental contracts','Ejar platform (link announced 2017)',[47]],
+ ['Residency: days outside the Kingdom','Travel records','Not named',[51]],
+ ['Prison or government shelter','Status records','Not named',[51]]];
+const APPEAL=[
+ ['Used when','The status says “ineligible”','A payment is missing, reduced or zero'],
+ ['Deadline','90 days from the eligibility result; data must be updated first','3 months from the payment date; wait 5 working days after payment'],
+ ['Where','Online portal: Eligibility study → submit objection','Online portal: payments → objections (twice per payment)'],
+ ['Review time','Within 10 working days, at most 60','Within 10 working days, at most 60'],
+ ['If accepted','Support resumes from the next cycle; back pay decided case by case','Back pay, limited to five months'],
+ ['If refused','Re-apply within 3 months; after that, monthly cycles continue on updated data','—']];
+const APPEAL_SRC=[[],[21,48,24,16],[48,24],[23],[23,24],[48]];
+const GAP=[['Published eligibility conditions and entitlement factors','ok','Exists',[20]],['Reasons shown for ineligibility','ok','Exists',[21]],['Objection channel with deadlines and review times','ok','Exists',[21,23,24]],['Court challenge of final decisions (Board of Grievances)','ok','Exists',[35]],['Freedom-of-information and open-data rules for government bodies','ok','Exists (2020 interim regulations)',[53]],['Back pay after a successful objection','part','Partial: financial up to 5 months; eligibility case by case',[23,24]],['Data-protection safeguard for automated decisions','part','Exists for solely automated decisions; wider rule in draft',[29,34]],['Binding rules for AI systems','draft','Draft',[32]],['Published list of the bodies whose data is matched','none','Not publicly documented (17 at launch)',[46]],['Published risk tier or impact assessment of the eligibility system','none','Not publicly documented',[]],['Public transparency record for the system','none','Not publicly documented',[]],['Human review before a cut takes effect','none','Not publicly documented',[]],['Support continues while an objection is reviewed','none','Not publicly documented',[23,50]],['Errors sent back to correct the source record by the government','none','Not publicly documented; the family corrects it',[48]],['Public statistics on objections, outcomes and time to fix','none','Not publicly reported',[]]];
+const ABROAD=[
+ ['Australia · “Robodebt”','2015–2019',[['794,000','debts raised against about 526,000 people',[37,38]],['A$1.76bn','in alleged debts, later found unlawful',[37]],['0.05%','of debts ever reached the review tribunal',[38]],['A$2.4bn+','in total redress after settlements',[39]]],'An automated scheme averaged tax-office income to raise welfare debts. A Royal Commission (2023) called it “a crude and cruel mechanism, neither fair nor legal” and made 57 recommendations.',[36,40],'Lesson: checking real cases early would have exposed the method; the burden of proof sat with the people least able to carry it.'],
+ ['Netherlands · childcare benefits','2004–2019',[['~25,000','parents identified as victims by 2022',[42]],['€30,000','standard compensation per family',[41]],['3,532','children removed from their families',[45]],['Jan 2021','the cabinet resigned',[44]]],'A risk-classification algorithm flagged claims, with nationality used as a risk factor. Overwhelmed staff treated risk flags as proof of fraud. A parliamentary inquiry found an “unprecedented injustice.”',[43,44,41],'Lesson: human review only protects people if it is staffed and independent, and the data must not encode discrimination.']];
+const CONCERNS=[
+ ['The record wins.','When an official record and a family’s declaration disagree, the record is used and the family must prove it wrong.',[22],'Al-Farabi asks rulers to govern with knowledge; an unverified record is not yet knowledge.'],
+ ['Support stops first, then is checked.','An accepted eligibility objection restores support from the next cycle, and back pay is decided case by case.',[23,24],'Harm-limited principle: preventing harm comes before securing benefit, so verify before cutting.'],
+ ['The error rate is invisible.','No public figures show how many objections are filed, upheld or how long they take. In November 2026, 28% of registered beneficiaries received no payment; we cannot tell how many of those decisions were wrong.',[1],'Security value: a system cannot be called safe until its failures are defined and measured.'],
+ ['Cases are fixed, causes are not.','SAR 2.9bn in back pay shows errors are corrected, but after the harm. We found no public mechanism that sends errors back to fix the source agency’s record.',[1],'Peace value (positive peace): remove the cause, not only the symptom.'],
+ ['AI rules arrive after the AI push.','Binding AI rules are still in draft in the Year of AI. Adding AI to a process that already acts before verifying would make decisions harder to explain.',[32,31],'Authenticity value: learn from Australia and the Netherlands, then adapt the fixes to Saudi institutions rather than repeat their mistakes.']];
+const refs=a=>a.length?' '+a.map(sr).join(''):'';
+document.getElementById('pipe').innerHTML=PIPE.map((p,i)=>`<details class="step"${i===1?' open':''}><summary><span class="n">${i+1}</span>${p[0]}</summary><p>${p[1]}${refs(p[2])}</p></details>`).join('');
+document.getElementById('fails').innerHTML=FAILS.map(f=>`<div class="card fail"><h3>${f[0]}</h3><p class="muted" style="margin:8px 0 0">${f[1]}${refs(f[2])}</p></div>`).join('');
+const tlr=a=>a.map(t=>`<li><b>${t[0]}</b><span>${t[1]} ${sr(t[2])}</span></li>`).join('');
+document.getElementById('tlHRSD').innerHTML=tlr(TL_H);document.getElementById('tlSDAIA').innerHTML=tlr(TL_S);
+document.getElementById('dataRows').innerHTML=DATA.map(d=>`<tr><td data-l="What is checked"><b>${d[0]}</b></td><td data-l="Records used">${d[1]}</td><td data-l="Held by">${d[2]}</td><td data-l="Evidence">${refs(d[3])}</td></tr>`).join('');
+document.getElementById('appealRows').innerHTML=APPEAL.map((r,i)=>`<tr><td data-l=""><b>${r[0]}</b></td><td data-l="Eligibility objection">${r[1]}</td><td data-l="Financial objection">${r[2]}${i&&APPEAL_SRC[i].length?refs(APPEAL_SRC[i]):''}</td></tr>`).join('');
+{const c={ok:0,part:0,draft:0,none:0};GAP.forEach(g=>c[g[1]]++);document.getElementById('gapSum').innerHTML=[['ok','Exist'],['part','Partial'],['draft','In draft'],['none','Not public']].map(k=>`<div><b>${c[k[0]]}</b><span class="pill2 ${k[0]}">${k[1]}</span></div>`).join('');}
+const pill={ok:['ok','Exists'],part:['part','Partial'],draft:['draft','Draft'],none:['none','Not public']};
+document.getElementById('gapRows').innerHTML=GAP.map(g=>`<tr><td data-l="Safeguard">${g[0]}</td><td data-l="Status"><span class="pill2 ${g[1]}">${pill[g[1]][1]}</span></td><td data-l="Evidence">${g[2]}${refs(g[3])}</td></tr>`).join('');
+document.getElementById('abroad').innerHTML=ABROAD.map(a=>`<div class="card abroad"><div class="faint" style="font-size:14px">${a[1]}</div><h3 style="margin:4px 0 14px">${a[0]}</h3><div class="mini">${a[2].map(m=>`<div><b>${m[0]}</b><span>${m[1]}${refs(m[2])}</span></div>`).join('')}</div><p class="muted" style="margin:16px 0 0">${a[3]}${refs(a[4])}</p><p style="margin:12px 0 0;font-weight:600">${a[5]}</p></div>`).join('');
+document.getElementById('concerns').innerHTML=CONCERNS.map(c=>`<li><b>${c[0]}</b> ${c[1]}${refs(c[2])}<span class="lens">${c[3]}</span></li>`).join('');
+document.getElementById('sqSources').innerHTML=SQ_SRC.map(s=>`<li value="${s[0]}">${s[1]} <a href="${s[2]}">Link</a></li>`).join('');
+document.getElementById('sqTable').innerHTML='<thead><tr><th>Payment</th><th class="r">Total paid since launch (SAR bn)</th><th>Source</th></tr></thead><tbody>'+SQ_PTS.map(p=>`<tr><td>${p[0]}</td><td class="r">${p[2]}</td><td>${sr(p[3])}</td></tr>`).join('')+'</tbody>';
+// chart
+{const box=document.getElementById('sqChart'),tip=document.getElementById('sqTip');
+ function draw(){const W=box.clientWidth,H=box.clientHeight;if(!W)return;const usd=window.CUR==='USD',k=usd?1/3.75:1;const m={l:W<520?34:48,r:16,t:16,b:30};const x0=2017.8,x1=2027.0,yMax=usd?90:320;
+  const X=v=>m.l+(v-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-v/yMax*(H-m.t-m.b);
+  let g='';for(const t of (usd?[0,30,60,90]:[0,100,200,300])){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#E3E8EF"/><text x="${m.l-8}" y="${Y(t)+4}" text-anchor="end" font-size="12" fill="#66758C">${t}</text>`}
+  const yrs=W<520?[2018,2020,2022,2024,2026]:[2018,2019,2020,2021,2022,2023,2024,2025,2026];for(const yv of yrs){g+=`<text x="${X(yv)}" y="${H-8}" text-anchor="middle" font-size="12" fill="#66758C">${W<520?"'"+String(yv).slice(2):yv}</text>`}
+  const d=SQ_PTS.map((p,i)=>(i?'L':'M')+X(p[1]).toFixed(1)+' '+Y(p[2]*k).toFixed(1)).join(' ');
+  g+=`<path d="${d}" fill="none" stroke="#00917F" stroke-width="2" stroke-linejoin="round"/>`;
+  g+=SQ_PTS.map(p=>`<circle cx="${X(p[1])}" cy="${Y(p[2]*k)}" r="4" fill="#00917F" stroke="#fff" stroke-width="2"/>`).join('');
+  const L=SQ_PTS[SQ_PTS.length-1];g+=`<text x="${X(L[1])-8}" y="${Y(L[2]*k)-12}" text-anchor="end" font-size="13" font-weight="600" fill="#15233A">${usd?"US$"+(L[2]*k).toFixed(1):"SAR "+L[2]}bn · Nov 2026</text>`;
+  g+=`<line id="xh" x1="0" x2="0" y1="${m.t}" y2="${H-m.b}" stroke="#9AA8BC" stroke-dasharray="3 3" visibility="hidden"/>`;
+  box.innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${g}<rect x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent" id="hit"/></svg>`;
+  const hit=box.querySelector('#hit'),xh=box.querySelector('#xh');
+  function show(ev){const r=box.getBoundingClientRect();const px=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;let best=SQ_PTS[0],bd=1e9;for(const p of SQ_PTS){const dd=Math.abs(X(p[1])-px);if(dd<bd){bd=dd;best=p}}
+   xh.setAttribute('x1',X(best[1]));xh.setAttribute('x2',X(best[1]));xh.setAttribute('visibility','visible');tip.hidden=false;tip.innerHTML=`<b>${best[0]}</b><br>${window.moneyHTML(best[2]*1e9,true)} paid since launch`;
+   const tx=Math.min(Math.max(X(best[1])-70,4),W-150);tip.style.left=tx+'px';tip.style.top=Math.max(Y(best[2]*k)-68,0)+'px'}
+  hit.addEventListener('mousemove',show);hit.addEventListener('touchstart',show,{passive:true});hit.addEventListener('mouseleave',()=>{tip.hidden=true;xh.setAttribute('visibility','hidden')})}
+ const sqRO=new ResizeObserver(draw);sqRO.observe(box);document.addEventListener('currency',draw);}
+
+paintMoney();
 // parallax layers
 const accents={home:'#3BA69A','status-quo':'#E0A43A',assess:'#3BA69A',review:'#4A9FD8',resource:'#D2B26A',recommendation:'#3BA69A','how-to-use':'#4A9FD8',method:'#D2B26A'};
 function rnd(seed){return()=>{seed=(seed*9301+49297)%233280;return seed/233280}}
