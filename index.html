@@ -263,8 +263,6 @@ footer p{max-width:90ch}
 }
 @media(max-width:600px){.bigstats{grid-template-columns:1fr 1fr;gap:24px 16px}.bigstats b{font-size:28px}.clock{grid-template-columns:1fr}.clock li{border-radius:0!important}.clock li:first-child{border-radius:14px 14px 0 0!important}.clock li:last-child{border-radius:0 0 14px 14px!important}.waffle{grid-template-columns:repeat(5,minmax(0,1fr))}.abroad2 .nums{gap:14px}.seg button{padding:0 12px}}
 .hub .sat .lab{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}.hub{margin-block:70px 40px}@media(max-width:760px){.hub{margin-block:28px 0}}
-.why{margin-top:22px;padding:20px 22px;border-radius:14px;background:#F3F6FA;border:1px solid var(--line)}
-.why h3{font-size:18px;margin:0 0 8px}.why p{margin:10px 0 0;color:var(--muted);font-size:15.5px}.why table{font-size:14px;margin-top:10px}
 .flag{display:inline-block;height:21px;vertical-align:-2px;margin-right:10px;border-radius:2px}.flag.au{width:42px}.flag.nl{width:31.5px}
 .lg{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-bottom:8px}.lgbox{display:inline-flex;align-items:center;justify-content:flex-start;width:128px;height:44px}.lgbox img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .leads{display:flex;flex-wrap:wrap;align-items:center;gap:14px 40px;padding-bottom:26px}.leads .lbl{font-size:13px;font-weight:600;color:var(--faint);letter-spacing:.04em;text-transform:uppercase;flex-basis:100%}.leads img{height:56px;width:auto;max-width:230px;object-fit:contain}
@@ -366,11 +364,9 @@ footer p{max-width:90ch}
     <div class="leads" id="leads"><span class="lbl">A proposal for the two lead agencies</span></div>
     <div class="stats" id="stats"></div>
   <div class="band" style="padding-bottom:0">
-    <div class="grid why" style="align-items:start;gap:clamp(24px,4vw,56px)">
-      <div>
-        <h2>Why now</h2>
-      </div>
-      <div class="muted" style="font-size:17px">
+    <div class="whynow">
+      <h2>Why now</h2>
+      <div class="muted" style="font-size:17px;max-width:78ch;margin-top:14px">
         <p>In 2026 the Council of Ministers designated the Year of Artificial Intelligence <a class="src" href="#method">[S1]</a>, and SDAIA began moving from voluntary principles toward binding rules: a draft Responsible AI Policy with four risk tiers <a class="src" href="#method">[S7]</a>, a National AI Risk Management Framework <a class="src" href="#method">[S9]</a>, and proposed changes to the personal-data regulations that would cover automated decisions affecting people's rights or interests <a class="src" href="#method">[S10]</a>.</p>
         <p>Over the same period, the Council of Economic and Development Affairs reviewed the 2025 annual report of the Citizen's Account Program, the monthly cash payment HRSD makes to low- and middle-income Saudi families, <a class="src" href="#method">[S2]</a>, and the program's current extension runs to the end of 2026 <a class="src" href="#method">[S4]</a>. The Kingdom's largest cash-support program already decides eligibility every month by matching a family's data against other agencies' records <a class="src" href="#method">[S5]</a>.</p>
         <p style="color:var(--ink)">This site asks what justice requires of those decisions, and gives HRSD and SDAIA three working tools to meet it.</p>
@@ -515,7 +511,7 @@ footer p{max-width:90ch}
     </ol>
     <div class="scroll"><table class="gap stack appeal" style="margin-top:22px"><thead><tr><th></th><th>Eligibility objection</th><th>Financial objection</th></tr></thead><tbody id="appealRows"></tbody></table></div>
     <div class="grid g2" style="margin-top:18px">
-      <div class="card"><span id="caLogo"></span><h3>If a government record is wrong</h3><p class="muted" style="margin:8px 0 0">The family fixes it first. If marital status or a death is recorded wrongly, the program directs the family to Civil Affairs to update the record, and only then to object <a class="src" href="#sq-sources">[48]</a>.</p></div>
+      <div class="card"><h3>If a government record is wrong</h3><p class="muted" style="margin:8px 0 0">The family fixes it first. If marital status or a death is recorded wrongly, the program directs the family to Civil Affairs to update the record, and only then to object <a class="src" href="#sq-sources">[48]</a>.</p></div>
       <div class="card"><h3>Beyond the program</h3><p class="muted" style="margin:8px 0 0">The administrative courts of the Board of Grievances hear cases to revoke final administrative decisions, including for error in applying the regulations <a class="src" href="#sq-sources">[35]</a>.</p></div>
     </div>
   </div>
@@ -893,7 +889,7 @@ $id('sqSources').innerHTML=SQ_SRC.map(s=>`<li value="${s[0]}">${s[1]} <a href="$
  document.getElementById('leads').insertAdjacentHTML('beforeend',logoImg('hrsd')+logoImg('sdaia'));
  put('sdaiaHead',logoImg('sdaia'));put('hrsdHead',logoImg('hrsd'));
  put('whoLogos',`<span style="display:flex;gap:18px;align-items:center">${logoImg('hrsd','inlogo')}</span>`);
- put('caLogo',logoImg('civil','inlogo'));}
+ }
 
 paintMoney();
 // parallax layers
