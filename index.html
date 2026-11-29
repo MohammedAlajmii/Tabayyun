@@ -793,14 +793,101 @@ footer p{max-width:90ch}
 #t1Print a.sm{color:#1F776D;text-decoration:none}
 .t3 .swipe{display:none}@media(max-width:600px){.t3 .swipe{display:block;margin-top:4px}}
 
+/* ================= RECOMMENDATION ================= */
+.rec .rq{font-size:clamp(17px,1.6vw,20px);line-height:1.6;max-width:62ch;color:#E6EDF5}
+.rstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:26px 0 6px;max-width:820px}
+.rstats>div{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px;background:rgba(255,255,255,.04)}
+.rstats b{display:block;font:700 clamp(22px,2.4vw,28px)/1.15 "Inter Tight",Inter;color:#fff}
+.rstats b .money{font-size:inherit!important;color:inherit!important;font-weight:inherit}.rstats b .money small{display:block;font:500 12px/1.3 Inter;color:#9FB2C8;margin-top:2px}
+.rstats span{font-size:14px;color:#B7C5D6}
+.rbox{margin-top:18px;padding:16px 18px;border-radius:14px;background:#F3FAF8;border:1px solid #BFE0D9;font-size:16px;line-height:1.65}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.tcard{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:inherit;background:#fff}
+.tcard:hover{border-color:#9CCFC6}
+.tcard .k{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#1F776D}
+.tcard b{font:700 19px/1.25 "Inter Tight",Inter;color:var(--ink)}
+.tcard p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.6}
+.tl2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tl2 .col{border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.tl2 .col.today{background:#FFF8F6;border-color:#EBCFC6}.tl2 .col.tab{background:#F3FAF8;border-color:#BFE0D9}
+.tl2 .k{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#9A4A2E}.tl2 .tab .k{color:#1F776D}
+.tl2 ol{list-style:none;margin:10px 0 0;padding:0}
+.tl2 li{position:relative;padding:0 0 14px 18px;border-left:2px solid #E3D2CC;margin-left:6px;font-size:15px;line-height:1.55;color:var(--muted)}
+.tl2 .tab li{border-color:#BFE0D9}.tl2 li:last-child{padding-bottom:0}
+.tl2 li::before{content:'';position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#C46A4A}
+.tl2 .tab li::before{background:#00917F}
+.tl2 li b{display:block;color:var(--ink);font-size:14px}
+.whogrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.who{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:#fff}
+.who .k{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#1F776D;margin-bottom:6px}
+.who.dec{border-color:#D9C188;background:#FFFDF7}.who.dec .k{color:#7D611B}
+.who.lead,.who.co{border-color:#9CCFC6}
+.who>b{display:block;font:700 17px/1.3 "Inter Tight",Inter;color:var(--ink)}
+.who p{margin:6px 0 0;font-size:14.5px;color:var(--muted);line-height:1.6}
+.who .wl{float:right;margin:0 0 6px 10px}.who .wl img{height:34px;width:auto}
+.raci td,.raci th{font-size:14px}.raci .c{text-align:center}
+.rl{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:8px;font-weight:700;font-size:13px}
+.rl.L{background:#00917F;color:#fff}.rl.A{background:#F7EFD9;color:#7D611B}.rl.S{background:#E4EFF8;color:#2A6C9F}
+.acard{border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-top:16px;background:#fff}
+.ah{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ah h3{margin:0;flex:1;min-width:220px;font-size:19px}
+.an{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#15233A;color:#fff;font:700 17px "Inter Tight",Inter}
+.tbs{display:flex;gap:6px}.tb{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:99px}
+.tb.t1{background:#E4EFF8;color:#2A6C9F}.tb.t2{background:#EDE3F7;color:#5B2E8C}.tb.t3{background:#F7EFD9;color:#7D611B}
+.aw{margin:14px 0 0;padding-left:20px;font-size:15px;line-height:1.6;color:var(--ink)}.aw li{margin-bottom:6px}
+.ad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin:14px 0 0}
+.ad>div:first-child{grid-column:1/-1}
+.ad dt{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.ad dd{margin:3px 0 0;font-size:14.5px;color:var(--muted);line-height:1.55}
+.cl{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.cl span{color:var(--faint);font-weight:600;margin-right:4px}
+.cl i{font-style:normal;background:#EEF7F5;color:#1F776D;border-radius:99px;padding:3px 10px}
+.gantt{margin-top:18px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gh,.gr{display:grid;grid-template-columns:260px repeat(13,minmax(44px,1fr));min-width:860px;align-items:center}
+.gh span{font-size:12px;font-weight:700;color:var(--ink);text-align:center;line-height:1.25}
+.gh small{display:block;font-weight:500;color:var(--faint);font-size:11px}
+.gr{border-top:1px solid var(--line);min-height:38px}
+.gl{font-size:13.5px;color:var(--ink);padding:6px 10px 6px 0}
+.gc{height:100%;display:flex;align-items:center;border-left:1px dashed #EEF2F6}
+.gc i{display:block;height:14px;width:100%}
+.gc i.s{border-radius:7px 0 0 7px;margin-left:4px}.gc i.e{border-radius:0 7px 7px 0;margin-right:4px}.gc i.s.e{border-radius:7px}
+.gc i.d{background:#B07F12}.gc i.g{background:#9AB8D8}.gc i.b{background:#2A6C9F}.gc i.h{background:#5B2E8C}
+.gc i.m{background:#C46A4A}.gc i.p{background:#3BA69A}.gc i.f{background:#00917F}
+.flips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.flip{border:1px solid #D9C188;background:#FFFDF7;border-radius:16px;padding:16px 18px}
+.flip .n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:#B07F12;color:#fff;font-weight:700;margin-bottom:8px}
+.flip b{display:block;font-size:16px;color:var(--ink);line-height:1.35}
+.flip p{font-size:14.5px;color:var(--muted);margin:8px 0;line-height:1.6}.flip small{color:var(--faint);font-size:12.5px}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.vals>div{border-radius:14px;background:#F3F6FA;padding:14px 16px}.vals b{font-size:16px;color:var(--ink)}.vals p{margin:6px 0 0;font-size:14.5px;color:var(--muted);line-height:1.6}
+.vd{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:99px;margin-right:4px}
+.vd.ok{background:#E3F3F0;color:#1F776D}.vd.nb{background:#F7EFD9;color:#7D611B}
+.dlg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+.dl{display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:16px;padding:18px}
+.dl b{font:700 17px "Inter Tight",Inter;color:var(--ink)}.dl span{font-size:14.5px;color:var(--muted);line-height:1.6;flex:1}
+.dl .btn{align-self:flex-start}
+#rsrc{list-style:none;padding:0;font-size:14.5px;line-height:1.6}#rsrc li{margin-bottom:8px}
+@media(max-width:900px){.rstats,.three,.tl2,.whogrid,.flips,.vals,.dlg,.ad{grid-template-columns:1fr}.ad>div:first-child{grid-column:auto}.gh,.gr{grid-template-columns:200px repeat(13,minmax(40px,1fr))}}
+@media(max-width:600px){.gh,.gr{min-width:760px;grid-template-columns:170px repeat(13,44px)}.who .wl{float:none;margin:0 0 6px}.raci td,.raci th{font-size:13px;padding:6px 4px}}
+/* print: policy brief */
+#t1Print .memo{margin-top:12mm;display:grid;gap:3mm;font-size:10pt}
+#t1Print .memo b{display:inline-block;width:22mm;color:#66758C;font-weight:600}
+#t1Print .act{margin:0 0 4mm;padding:0 0 3mm;border-bottom:1px solid #E3E8EF;break-inside:avoid}
+#t1Print .act p{margin:1.5mm 0 0;font-size:9pt;line-height:1.45}
+#t1Print .brandp::before,.brand-mark{content:'';display:inline-block;width:.95em;height:.95em;margin-right:.38em;vertical-align:-.1em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1' y='1' width='20' height='20' rx='3' fill='none' stroke='%231F776D' stroke-width='2'/%3E%3Cpath d='M6 7h10M11 7v9' stroke='%2315233A' stroke-width='2.4' stroke-linecap='square'/%3E%3C/svg%3E") no-repeat center/contain}
+@media(max-width:600px){.raci .lgw{display:none}#ralt td.on{background:#F3FAF8}#ralt td:first-child::before{display:none!important}}
+#t1Print .pg.cover:not(:first-child){page-break-before:always;break-before:page}
+
+.brand{font-weight:600!important;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:9px}.brand .bm{width:22px;height:22px;flex:none}.brand .bw span{color:#3FC1AE}.brand .bw{white-space:nowrap;color:var(--ink)}
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 22 22%27%3E%3Crect width=%2722%27 height=%2722%27 rx=%275%27 fill=%27%230F1B2D%27/%3E%3Crect x=%273%27 y=%273%27 width=%2716%27 height=%2716%27 rx=%272%27 fill=%27none%27 stroke=%27%233FC1AE%27 stroke-width=%271.8%27/%3E%3Cpath d=%27M7 8h8M11 8v7%27 stroke=%27%23ffffff%27 stroke-width=%272.2%27/%3E%3C/svg%3E">
 </head>
 <body>
 <div class="wip" role="status"><div class="wrap"><i></i><b>Work in progress.</b> <span class="muted">Tabayyun is being built and edited by its author, Mohammed A.. Tools go live tab by tab; final version 4 December 2026.</span></div></div>
 <header>
   <div class="wrap bar">
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span class="burger"><i></i><i></i><i></i></span>Menu</button>
-    <a class="brand" href="#home">Tabayyun</a>
+    <a class="brand" href="#home" aria-label="Tabayyun home"><svg class="bm" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="3" fill="none" stroke="#3FC1AE" stroke-width="2"/><path d="M6 7h10M11 7v9" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span class="bw">Tabay<span>yun</span></span></a>
     <span class="crumb" id="crumb">/ Home</span>
     <span class="spacer"></span>
     <div class="cur" role="group" aria-label="Currency"><button type="button" data-cur="SAR" aria-pressed="true"><span class="rs" aria-hidden="true">⃁</span><span class="rsfb">SAR</span></button><button type="button" data-cur="USD" aria-pressed="false">US$</button></div>
@@ -809,7 +896,7 @@ footer p{max-width:90ch}
 </header>
 <div class="scrim" id="scrim"></div>
 <nav class="menu" id="menu" aria-label="Site menu" aria-hidden="true">
-  <div class="menu-head"><span class="brand">Tabayyun</span><button class="close" id="closeBtn" aria-label="Close menu">✕</button></div>
+  <div class="menu-head"><span class="brand"><svg class="bm" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="3" fill="none" stroke="#3FC1AE" stroke-width="2"/><path d="M6 7h10M11 7v9" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span class="bw">Tabay<span>yun</span></span></span><button class="close" id="closeBtn" aria-label="Close menu">✕</button></div>
   <div id="menuLinks"></div>
 </nav>
 
@@ -877,7 +964,7 @@ footer p{max-width:90ch}
       <h2>Why now</h2>
       <div class="muted" style="font-size:17px;max-width:78ch;margin-top:14px">
         <p>In 2026 the Council of Ministers designated the Year of Artificial Intelligence <a class="src" href="#method">[S1]</a>, and SDAIA began moving from voluntary principles toward binding rules: a draft Responsible AI Policy with four risk tiers <a class="src" href="#method">[S7]</a>, a National AI Risk Management Framework <a class="src" href="#method">[S9]</a>, and proposed changes to the personal-data regulations that would cover automated decisions affecting people's rights or interests <a class="src" href="#method">[S10]</a>.</p>
-        <p>Over the same period, the Council of Economic and Development Affairs reviewed the 2025 annual report of the Citizen's Account Program, the monthly cash payment HRSD makes to low- and middle-income Saudi families, <a class="src" href="#method">[S2]</a>, and the program's current extension runs to the end of 2026 <a class="src" href="#method">[S4]</a>. The Kingdom's largest cash-support program already decides eligibility every month by matching a family's data against other agencies' records <a class="src" href="#method">[S5]</a>.</p>
+        <p>Over the same period, the Council of Economic and Development Affairs reviewed the 2025 annual report of the Citizen's Account Program, the monthly cash payment HRSD makes to low- and middle-income Saudi families, <a class="src" href="#method">[S2]</a>, and the program's current extension runs to the end of 2027 <a class="src" href="#method">[S4]</a>. The Kingdom's largest cash-support program already decides eligibility every month by matching a family's data against other agencies' records <a class="src" href="#method">[S5]</a>.</p>
         <p style="color:var(--ink)">This site asks what justice requires of those decisions, and gives HRSD and SDAIA three working tools to meet it.</p>
       </div>
     </div>
@@ -944,6 +1031,7 @@ footer p{max-width:90ch}
             <li><b>Sep 2023</b><span>Program committee given power to amend eligibility rules. <a class="src" href="#sq-sources">[27]</a></span></li>
             <li><b>Dec 2025</b><span>Program and additional support extended to the end of 2026. <a class="src" href="#sq-sources">[28]</a></span></li>
             <li><b>Nov 2026</b><span>Payment 108: more than 9.9 million recipients and dependents. <a class="src" href="#sq-sources">[1]</a></span></li>
+            <li><b>Nov 2026</b><span>Program and additional support extended to the end of 2027. <a class="src" href="#sq-sources">[78]</a></span></li>
           </ol>
         </div>
       </div>
@@ -1435,6 +1523,208 @@ footer p{max-width:90ch}
   </div>
 </section>
 
+<!-- RECOMMENDATION -->
+<section class="view t1 t3 rec" id="v-recommendation">
+  <div class="intro"><div class="layers"></div>
+    <div class="wrap intro-body">
+      <div class="kick">The proposal</div>
+      <h1>Recommendation: verify before harm</h1>
+      <p class="rq">No automated cut to a family’s Citizen’s Account support should take effect until a trained HRSD reviewer has checked it. The family should be told at least 10 working days before the payment it affects, and the payment should continue while the check is under way. Each confirmed error should be sent back to fix the record at its source.</p>
+      <div class="rstats">
+        <div><b><span class="money" data-sar="60229095"></span></b><span>a year, 0.17% of program spending</span></div>
+        <div><b>439 + 44</b><span>reviewers and supervisors in a new review unit</span></div>
+        <div><b>110,400</b><span>months of support a year no longer lost to wrong cuts</span></div>
+      </div>
+      <div class="t1-actions"><button class="btn" type="button" data-gor="r-sum">Read the plan</button><button class="btn ghost" type="button" data-gor="r-dl">Download the policy brief</button></div>
+    </div>
+  </div>
+
+  <div class="t1bar" id="rbar">
+    <div class="wrap">
+      <nav class="t1nav" id="rnav" aria-label="Recommendation parts"></nav>
+      <button class="t1live" type="button" id="rlive" data-gor="r-budget" aria-label="Cost of the recommendation"></button>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:28px">
+  <div class="err" id="rErr" hidden></div>
+
+  <!-- 1 SUMMARY -->
+  <div class="sheet reveal" id="r-sum">
+    <div class="handoffbox" id="rhand" hidden></div>
+    <span class="tag g">Summary</span>
+    <h2 style="margin-top:14px">What Tabayyun recommends, and why now</h2>
+    <p class="lede">The Citizen’s Account checks every family’s records once a month and can stop a payment automatically. A family usually learns about the cut when the money does not arrive, and then has 90 days to object <a class="src" href="#r-sources">[R20]</a>. On 25 November 2026 the program was extended to the end of 2027 <a class="src" href="#r-sources">[R1]</a>. The 2027 payments are therefore the natural moment to add the safeguards below. They do not need a new law: the program committee can already make technical and operational changes to how the program runs <a class="src" href="#r-sources">[R2]</a><a class="src" href="#r-sources">[R3]</a>.</p>
+    <div class="rbox"><b>The recommendation.</b> Adopt “full Tabayyun” in stages during 2027. (1) Classify and register the eligibility engine as a high-risk system. (2) Send a notice and have a person check every flagged cut before it takes effect. (3) Keep paying during the check, and repay in full whenever the state’s record was wrong. (4) Create a review unit of 439 reviewers and 44 supervisors. (5) Send every error back to the agency that holds the record, and publish the results.</div>
+    <h3>How the three tools built this recommendation</h3>
+    <div class="three">
+      <a class="tcard" href="#assess"><span class="k">Tool 1 · Assess</span><b>Level IV → Level III</b><p>Today the engine is rated Level IV, very high impact (score 90%), with 1 of 14 required safeguards in place. With the five actions below it is rated Level III (score 54%), with all 14 in place. It is still high risk, but now well guarded. Tool 1 found that the fewest changes that lower the level are full back pay and publishing error rates; both are in Action 3 and Action 5.</p></a>
+      <a class="tcard" href="#review"><span class="k">Tool 2 · Review</span><b>4 routes, 7-part notice</b><p>Tool 2 supplies the working method for the review unit: the four routing rules, the 7 things every notice must say, the reviewer recording their own view before seeing the system’s, a 10% second review, and a warning when a reviewer agrees with the system in 95% or more of cases.</p></a>
+      <a class="tcard" href="#resource"><span class="k">Tool 3 · Resource</span><b><span class="rm" data-sar="324600000"></span> → <span class="rm" data-sar="60229095"></span></b><p>Tool 3 sized the team and found the key fact. With results published only about 5 working days before payment, checking costs <span class="rm" data-sar="324600000"></span> a year, mostly payments made while correct cuts are checked. With at least 10 working days’ notice, it costs <span class="rm" data-sar="60229095"></span>.</p></a>
+    </div>
+  </div>
+  </div>
+
+  <section class="pband" id="r-p1"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">One family, two months</div>
+      <h2 class="bh reveal">The same wrong record, two different outcomes</h2>
+      <p class="blead reveal">Majid, from Tool 1’s household stress test, lost his job at a retail chain. His former employer has not yet reported that the contract ended, so his wage record still shows SAR 7,500 a month. Here is what happens in the January 2027 check, today and under Tabayyun.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="r-family">
+    <div class="tl2">
+      <div class="col today"><span class="k">Today</span>
+        <ol>
+          <li><b>10 Jan</b>His data is checked for the February payment <a class="src" href="#r-sources">[R19]</a>. The old wage record makes him ineligible.</li>
+          <li><b>Early Feb</b>The result appears on the portal a few days before payment <a class="src" href="#r-sources">[R20]</a>. No one checks it.</li>
+          <li><b>10 Feb</b>The family’s <span class="rm" data-sar="1600"></span> does not arrive. Their support has stopped.</li>
+          <li><b>Feb–Apr</b>Majid has to work out which record is wrong, get it fixed and object within 90 days. Tool 1 estimates 1 to 3 months without support. Back pay is decided case by case.</li>
+        </ol>
+      </div>
+      <div class="col tab"><span class="k">Under Tabayyun</span>
+        <ol>
+          <li><b>10 Jan</b>Same check, same flag. The cut is held, not applied.</li>
+          <li><b>By 25 Jan</b>A notice reaches Majid 11 working days before payment. It names the record (his wage record) and who holds it, and says that his payment continues while the cut is checked.</li>
+          <li><b>Within 3 working days</b>A reviewer takes the case first. A full stop in a family with children after a job loss is Tool 2’s “Protect & prioritise” route. The reviewer finds the wage record out of date and cancels the flag.</li>
+          <li><b>10 Feb</b><span class="rm" data-sar="1600"></span> is paid as usual. The correction goes to GOSI through the Government Service Bus with a 30-day deadline, so next month’s check is right.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <section class="pband" id="r-p2"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Who decides, leads and builds</div>
+      <h2 class="bh reveal">HRSD leads, SDAIA governs, the committee decides</h2>
+      <p class="blead reveal">HRSD runs the program and owns every decision about a family’s payment, so HRSD leads. SDAIA sets the rules for AI and data and runs the infrastructure that moves corrections between agencies, so SDAIA co-leads on governance. The program committee has the power to make the change.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="r-who">
+    <span class="tag g">Who leads</span>
+    <h2 style="margin-top:14px">Who decides, who leads, who builds</h2>
+    <div class="whogrid" id="rwho"></div>
+    <h3 style="margin-top:28px">Who does what, action by action</h3>
+    <p class="note">L = leads and is accountable · A = approves · S = supports</p>
+    <div class="scroll"><table class="gap raci" id="rraci"></table></div>
+  </div>
+
+  <!-- 3 ACTIONS -->
+  <div class="sheet reveal" id="r-actions">
+    <span class="tag g">Five actions</span>
+    <h2 style="margin-top:14px">Five actions, each with a legal basis, an owner and a deadline</h2>
+    <p class="lede">Each action closes specific gaps that Tool 1 found. The badge on each card shows which tool the action comes from.</p>
+    <div id="racts"></div>
+  </div>
+  </div>
+
+  <section class="pband" id="r-p3"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">2027 roadmap</div>
+      <h2 class="bh reveal">Measure first, then protect, then extend</h2>
+      <p class="blead reveal">A shadow run in March replaces Tabayyun’s assumptions with measured figures before any payment depends on the new process. Full stops are protected from April, and every cut from July. Each stage starts only if the one before it met its targets.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="r-road">
+    <span class="tag g">Roadmap</span>
+    <h2 style="margin-top:14px">December 2026 to December 2027, payment by payment</h2>
+    <div class="gantt" id="rgantt"></div>
+    <h3 style="margin-top:24px">Go or no-go checkpoints</h3>
+    <div class="scroll"><table class="gap stack" id="rgates"></table></div>
+  </div>
+
+  <!-- 6 BUDGET -->
+  <div class="sheet reveal" id="r-budget">
+    <span class="tag g">Budget</span>
+    <h2 style="margin-top:14px">What it costs and what it protects</h2>
+    <p class="lede">These figures come from Tool 3’s defaults with at least 10 working days’ notice before payment. Change any input in Tool 3 and send it here to see your own figures beside these.</p>
+    <div class="two3">
+      <div><div class="scroll"><table class="calc" id="rcost"></table></div></div>
+      <div>
+        <div class="btot" id="rben"></div>
+        <div class="ctx2"><b>Where the money comes from.</b> The cost is 0.17% of the program’s yearly spending of about SAR 36bn. The Ministry of Finance funds it as a line in the program’s own 2027 allocation, approved by the program committee, whose members include the Minister of Finance <a class="src" href="#r-sources">[R2]</a>. From 2028 it becomes a standing line in HRSD’s budget.</div>
+        <div class="ctx2 warn"><b>If the notice cannot come earlier.</b> With results still published about 5 working days before payment, many families would be paid once while a correct cut is checked. The yearly cost would then be <span class="rm" data-sar="324600000"></span> for full Tabayyun and <span class="rm" data-sar="269700000"></span> for protecting full stops only. That is why Action 2 brings the monthly run forward.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7 MEASURES -->
+  <div class="sheet reveal" id="r-kpi">
+    <span class="tag g">Measures</span>
+    <h2 style="margin-top:14px">How we will know it works</h2>
+    <p class="lede">Every measure is recorded by the case system, so no extra survey is needed. The program reports them each month to the committee, and publishes a yearly summary in its annual report to the Council of Economic and Development Affairs <a class="src" href="#r-sources">[R21]</a>.</p>
+    <div class="scroll"><table class="gap stack" id="rkpi"></table></div>
+  </div>
+
+  <!-- 8 RISKS -->
+  <div class="sheet reveal" id="r-risk">
+    <span class="tag g">Risks</span>
+    <h2 style="margin-top:14px">What could go wrong, and the response built in</h2>
+    <div class="scroll"><table class="gap stack" id="rrisk"></table></div>
+  </div>
+  </div>
+
+  <section class="pband" id="r-p4"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Honest limits</div>
+      <h2 class="bh reveal">When this recommendation would change</h2>
+      <p class="blead reveal">Several of the figures above rest on Tabayyun’s assumptions. The March shadow run measures them. If the measured figures cross these lines, Tabayyun would recommend something different, and says so in advance.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="r-flip">
+    <span class="tag g">If things change</span>
+    <h2 style="margin-top:14px">Three conditions that would change the advice</h2>
+    <div class="flips" id="rflips"></div>
+  </div>
+
+  <!-- 10 ALTERNATIVES -->
+  <div class="sheet reveal" id="r-alt">
+    <span class="tag g">Alternatives</span>
+    <h2 style="margin-top:14px">Why full Tabayyun, and not the other two options</h2>
+    <p class="lede">The three options are Tool 3’s scenarios. All costs assume the notice comes at least 10 working days before payment.</p>
+    <div class="scroll"><table class="gap sct stack" id="ralt"></table></div>
+    <div class="vals" id="rvals"></div>
+    <p class="note">The full argument, the strongest objections and the responses to them are on the <a href="#method">Method &amp; Course</a> page.</p>
+  </div>
+
+  <!-- 11 YOUR NUMBERS -->
+  <div class="sheet reveal" id="r-yours" hidden>
+    <span class="tag g">Your numbers</span>
+    <h2 style="margin-top:14px">Your figures beside Tabayyun’s</h2>
+    <p class="lede">You have run the tools and sent results here. Your figures are shown beside Tabayyun’s. The recommendation itself does not change; the last column says whether your figures still support it.</p>
+    <div class="scroll"><table class="gap" id="ryours"></table></div>
+  </div>
+
+  <!-- 12 DOWNLOADS -->
+  <div class="sheet reveal" id="r-dl">
+    <span class="tag g">Downloads</span>
+    <h2 style="margin-top:14px">Take the recommendation with you</h2>
+    <div class="dlg">
+      <div class="dl"><b>Policy brief</b><span>An 8-page memo to the Citizen Account Program Committee: the decision requested, the evidence, the five actions, who leads, the roadmap, the budget, measures, risks and sources.</span><button class="btn" type="button" id="rbrief">Download the policy brief (PDF)</button></div>
+      <div class="dl"><b>Toolkit report: full</b><span>Everything the three tools produced, in one file: the Tool 1 assessment, the Tool 2 shift report with each case decided, and the Tool 3 budget plan, after a summary of the recommendation. Long, because it is complete.</span><button class="btn line" type="button" id="rfull">Download the full report (PDF)</button></div>
+      <div class="dl"><b>Toolkit report: summary</b><span>The recommendation and one summary page from each tool. Short enough to read in ten minutes.</span><button class="btn line" type="button" id="rshort">Download the summary report (PDF)</button></div>
+    </div>
+    <p class="note">The reports use your current state in each tool. If you have not used a tool yet, its default example is used.</p>
+  </div>
+
+  <div class="sheet reveal" id="r-sources">
+    <span class="tag g">Sources</span>
+    <h2 style="margin-top:14px">Sources for the recommendation</h2>
+    <ol id="rsrc"></ol>
+    <p class="note">Figures from the three tools come from this site. Tool 3’s costs rest on sourced civil service pay and hours plus the assumptions marked in Tool 3. The 10-working-day notice, the 30-day correction deadline, the measure targets and the 2027 dates are Tabayyun’s proposals.</p>
+  </div>
+  </div>
+</section>
+
 <!-- OTHER TABS: filled from the plan below -->
 <div id="otherViews"></div>
 </main>
@@ -1462,7 +1752,7 @@ const views=[
   ready:'Tue 1 Dec',plan:['Inputs pre-filled from Tool 2, each tagged linked, sourced, derived or assumption','Reviewers needed, annual cost, cost per wrongful cut avoided','Backlog chart: current team vs required team','Budget table export that feeds the Recommendation']},
  {kick:'The proposal',id:'recommendation',name:'Recommendation',group:'Proposal',sub:'The plan, ready to execute',title:'Policy Recommendation',
   lead:'Five actions for SDAIA and HRSD, each with its legal instrument, lead and partners, milestones, budget from Tool 3, measures of success, and risks with mitigations.',
-  ready:'Tue 1 Dec',plan:['High-risk classification of automated eligibility decisions (SDAIA, National Center for AI)','A right to a reason and human review before adverse effect (SDAIA NDMO, PDPL regulations)','Payment continues during review when support would fall to zero (HRSD)','A review unit and a data-correction loop with source agencies (HRSD Digital Transformation, SDAIA NIC)','A public algorithm register and annual report · roadmap · budget · downloadable PDF']},
+  ready:'Tue 1 Dec',plan:['Classify and register the engine as high risk (HRSD AI Office, SDAIA National Center for AI)','Notice and a human check before any cut (Citizen Account Program)','Payment continues during the check; full back pay when the record was wrong','A review unit of 439 reviewers sized by Tool 3 (HRSD)','Fix the source through the Government Service Bus and report publicly (SDAIA, HRSD)']},
  {kick:'Guide',id:'how-to-use',name:'How to Use',group:'Proposal',sub:'Walkthroughs and the manual',title:'How to Use Tabayyun',
   lead:'Step-by-step guides for each tool, one worked example from start to finish, a glossary and answers to common questions, with the full user manual as a PDF.',
   ready:'Wed 2 Dec',plan:['Quick start in three steps','Paths by role: data office, caseworker, manager, reviewer of the proposal','Worked example: one fictional household through all three tools','Glossary · FAQ · User Manual (PDF)']},
@@ -1495,7 +1785,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 $('#stats').innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]} <a class="src" href="#status-quo">[${s[2]}]</a></span></div>`).join('');
 $('#chain').innerHTML=chain.map((c,i)=>`${i?'<div class="arrow" aria-hidden="true">→</div>':''}<a class="card tool" href="#${c[0]}"><span class="tag ${c[2]}">${c[1]}</span><span>${c[3]}</span><span class="pass">${c[4]}</span></a>`).join('');
 $('#valuesRows').innerHTML=values.map(v=>`<tr><td data-l="Value"><b>${v[0]}</b></td><td data-l="The question it asks">${v[1]}</td><td data-l="Where it shows up">${v[2]}</td></tr>`).join('');
-const pages=views.filter(v=>v.plan&&v.id!=='assess'&&v.id!=='review'&&v.id!=='resource');
+const pages=views.filter(v=>v.plan&&v.id!=='assess'&&v.id!=='review'&&v.id!=='resource'&&v.id!=='recommendation');
 $('#otherViews').innerHTML=pages.map(v=>`<section class="view" id="v-${v.id}"><div class="intro"><div class="layers"></div><div class="wrap intro-body"><div class="kick">${esc(v.kick||'Tabayyun')}</div><h1>${esc(v.title)}</h1><p>${esc(v.lead)}</p><div class="status"><i></i>In build · ready ${esc(v.ready)}</div><div class="cue"><span></span>Scroll</div></div></div>
  <div class="wrap rise"><div class="sheet reveal"><h3>What this page will contain</h3><ul class="plan">${v.plan.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
  ${v.id==='method'?sourcesHTML():''}</div></div></section>`).join('');
@@ -1503,7 +1793,7 @@ function sourcesHTML(){const S=[
  ['S1','Argaam (10 Mar 2026). Saudi Cabinet names 2026 “Year of AI.”','https://www.argaam.com/en/article/articledetail/id/1886856'],
  ['S2','Okaz. Council of Economic and Development Affairs reviews the Citizen’s Account 2025 annual report.','https://www.okaz.com.sa/economy/na/2269925'],
  ['S3','Ajel News (Aug 2026). 105th payment: SAR 3bn to 9.9M recipients and dependents.','https://english.ajel.sa/news/nkv0z1ljn'],
- ['S4','Saudi Gazette (2 Dec 2025). Citizen’s Account and additional support extended to end-2026.','https://saudigazette.com.sa/article/657061'],
+ ['S4','Sabq (25 Nov 2026). Citizen’s Account and additional support extended to the end of 2027, with registration kept open.','https://sabq.org/article/xe7bfld'],
  ['S5','Ajel guide. Citizen’s Account eligibility conditions and entitlement criteria.','https://ajel.sa/guide/citizen-account/eligibility'],
  ['S6','Ajel News (Aug 2026). Appeal process for ineligibility decisions, within 90 days.','https://english.ajel.sa/news/nqd889vio'],
  ['S7','Digital Policy Alert. SDAIA draft Responsible AI Policy: four risk tiers.','https://digitalpolicyalert.org/event/39095-saudi-data-and-artificial-intelligence-authority-closes-consultation-on-draft-responsible-ai-policy-including-artificial-intelligence-authority-governance'],
@@ -1599,7 +1889,8 @@ const SQ_SRC=[
  [74,'Capital Market Authority. Capital Market Law, Art. 27: ownership of listed securities is registered with the Depository Center.','https://cma.gov.sa/RulesRegulations/CMALaw/CH3/Pages/Ch3Article27.aspx'],
  [75,'HRSD. Domestic-worker contracts are documented on the Musaned platform.','https://www.hrsd.gov.sa/ministry-services/services/833342'],
  [76,'Sayidaty. General Directorate of Passports: travel-record enquiries through Absher.','https://www.sayidaty.net/node/1404451'],
- [77,'HRSD. Social protection: the ministry supervises social-care homes.','https://www.hrsd.gov.sa/ar/social-protection']];
+ [77,'HRSD. Social protection: the ministry supervises social-care homes.','https://www.hrsd.gov.sa/ar/social-protection'],
+ [78,'Sabq (25 Nov 2026). King Salman directs the extension of the Citizen’s Account Program and its additional support to the end of 2027, with registration kept open.','https://sabq.org/article/xe7bfld']];
 const sr=n=>`<a class="src" href="#sq-sources">[${n}]</a>`;
 const SQ_PTS=[['Dec 2017',2017.92,2,13],['Nov 2019',2019.83,58.2,12],['Dec 2019',2019.92,60.8,62],['Feb 2020',2020.08,66,11],['Sep 2020',2020.67,80.5,10],['Dec 2020',2020.92,86,63],['Dec 2021',2021.92,109,64],['Dec 2022',2022.92,141,65],['Jul 2023',2023.5,167,8],['Dec 2023',2023.92,185,66],['Oct 2024',2024.75,219,7],['Dec 2024',2024.92,226,67],['Sep 2025',2025.67,253,6],['Dec 2025',2025.92,262,68],['Jul 2026',2026.5,283,5],['Sep 2026',2026.67,290,4],['Oct 2026',2026.75,293,2],['Nov 2026',2026.83,296,1]];
 const YE=[[2019,60.8,62],[2020,86,63],[2021,109,64],[2022,141,65],[2023,185,66],[2024,226,67],[2025,262,68],[2026,296,1]];
@@ -1659,6 +1950,7 @@ const JT=[
  ['s','Apr–May 2026','Draft Responsible AI Policy consultation: four risk tiers.',[32]],
  ['s','Jul 2026','National AI Risk Management Framework adopted.',[33]],
  ['s','Oct–Nov 2026','Consultation on PDPL regulation amendments covering automated decisions that affect people’s rights or interests.',[34]],
+ ['h','Nov 2026','Program and additional support extended to the end of 2027.',[78]],
  ['x','Now','The tracks meet: a rule on automated decisions that affect rights or interests would reach monthly eligibility decisions like the Citizen’s Account’s. This is where Tabayyun’s recommendations start.',[]]];
 const GAP=[['Published eligibility conditions and entitlement factors','ok','Exists',[20]],['Reasons shown for ineligibility','ok','Exists',[21]],['Objection channel with deadlines and review times','ok','Exists',[21,23,24]],['Court challenge of final decisions (Board of Grievances)','ok','Exists',[35]],['Freedom-of-information and open-data rules for government bodies','ok','Exists (2020 interim regulations)',[53]],['Back pay after a successful objection','part','Partial: financial up to 5 months; eligibility case by case',[23,24]],['Data-protection safeguard for automated decisions','part','Exists for solely automated decisions; wider rule in draft',[29,34]],['Binding rules for AI systems','draft','Draft',[32]],['Published list of the bodies whose data is matched','none','Not published; 17 bodies at launch, holders identifiable only by type of record',[46]],['Published risk tier or impact assessment of the eligibility system','none','Not publicly documented',[]],['Public transparency record for the system','none','Not publicly documented',[]],['Human review before a cut takes effect','none','Not publicly documented',[]],['Support continues while an objection is reviewed','none','Not publicly documented',[23,50]],['Errors sent back to correct the source record by the government','none','Not publicly documented; the family corrects it',[48]],['Public statistics on objections, outcomes and time to fix','none','Not publicly reported',[]]];
 const ABROAD=[
@@ -3669,13 +3961,313 @@ root.addEventListener('click',e=>{
 });
 root.addEventListener('change',e=>{if(e.target.id!=='t3load')return;const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;const rd=new FileReader();
  rd.onload=()=>{try{const o=JSON.parse(rd.result);if(!o||o.tabayyun!=='tool3'||!o.state||o.state.v!==1)throw new Error('This is not a Tabayyun Tool 3 plan.');const s=Object.assign(D.defaults(),o.state);T.ALL.forEach(x=>{if(typeof s[x[0]]!=='number'||!isFinite(s[x[0]]))s[x[0]]=D.defaults()[x[0]]});T.P=s;T.update();T.toast('Opened the plan saved on '+String(o.saved||'').slice(0,10)+'.')}catch(x){T.toast('Could not open the file: '+x.message)}};rd.readAsText(f)});
-// banner on the Recommendation placeholder
-function bannerR(){const v=document.getElementById('v-recommendation');if(!v||!v.classList.contains('on'))return;let h=window.T3HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t3-handoff')||'null')}catch(e){}if(!h)return;const sh=v.querySelector('.sheet');if(!sh)return;let b=v.querySelector('.handoff');if(!b){b=document.createElement('div');b.className='handoff';sh.insertBefore(b,sh.firstChild)}
- const f=h.scenarios.full,p=h.scenarios.protect;b.innerHTML=`<b>Received from Tool 3</b> (${esc(new Date(h.at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}): full Tabayyun needs ${n0(f.reviewers)} reviewers and costs ${mt(f.yearly)} a year (${pct(f.pct)} of program spending); protect first needs ${n0(p.reviewers)} and costs ${mt(p.yearly)}. The Recommendation uses these figures as its budget.`}
-window.addEventListener('hashchange',()=>setTimeout(bannerR,0));bannerR();
+
 })();
 
 </script>
+<script>
+/* ===== Recommendation — fixed plan, your numbers, policy brief and toolkit reports ===== */
+(function(){
+'use strict';
+const root=document.getElementById('v-recommendation');if(!root)return;
+const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=v=>window.moneyHTML?window.moneyHTML(v).replace(/<small>[\s\S]*?<\/small>/,''):'SAR '+Math.round(v).toLocaleString('en-US');
+const TX=v=>M(v).replace(/<span class="rs"[^>]*>[\s\S]*?<\/span>/,'').replace(/<span class="sr-only">[\s\S]*?<\/span>/,'').replace(/<[^>]+>/g,'');
+const n0=v=>Math.round(v).toLocaleString('en-US');
+const C=(...n)=>n.map(i=>`<a class="src" href="#r-sources">[R${i}]</a>`).join('');
+const CP=(...n)=>n.map(i=>`[R${i}]`).join('');
+
+/* ---------- sources ---------- */
+const SRC=[
+ [1,'Sabq (25 Nov 2026). King Salman directs the extension of the Citizen’s Account Program and its additional support to the end of 2027, with registration kept open.','https://sabq.org/article/xe7bfld'],
+ [2,'Qanoniah. Regulations for the support provided through the Citizen Account Program: Article 2 (the Ministry implements and decides on requests) and Article 3 (the program committee, chaired by the Minister of Economy and Planning with the Ministers of Finance and of Labor and Social Development; power to make technical or operational adjustments; annual report).','https://qanoniah.com/en/File/PgYyjd2K6oxp9EwoZzae0qlND-Regulations-for-the-Support-Provided-through-the-Citizen-Account-Program-and-the-Mechanism-for-Calculating-the-Amount-of-Support'],
+ [3,'Ajel. Council of Ministers Resolution 220 (1445 AH) delegates amendments of the program’s rules to the program committee.','https://ajel.sa/thehour/0zqmy05ez2'],
+ [4,'Gowling WLG (Oct 2026). Saudi Arabia’s proposed PDPL amendments: Article 4(5) information on automated decision-making; Article 25 impact assessment for decisions based solely on automated processing; consultation to 5 November 2026.','https://gowlingwlg.com/insights-resources/articles/2026/saudi-arabias-proposed-pdpl-amendments'],
+ [5,'Clifford Chance (Nov 2026). SDAIA’s draft Responsible AI Policy: from a guiding regime to a supervisory one (registration and safety reporting for high-risk systems; AI offices in entities).','https://www.cliffordchance.com/content/dam/cliffordchance/briefings/2026/11/responsible-ai-policy-shift-guiding-regime-supervisory-one.pdf'],
+ [6,'Digital Policy Alert. SDAIA adopts the National AI Risk Management Framework (14 Jul 2026).','https://digitalpolicyalert.org/event/41793-saudi-data-and-artificial-intelligence-authority-adopted-national-framework-for-artificial-intelligence-risk-management'],
+ [7,'US Code of Federal Regulations, 42 CFR 431.211: Medicaid notice at least 10 days before the date of an adverse action.','https://www.law.cornell.edu/cfr/text/42/431.211'],
+ [8,'US Code of Federal Regulations, 42 CFR 431.230: benefits maintained until a hearing decision when a hearing is requested before the date of action.','https://www.law.cornell.edu/cfr/text/42/431.230'],
+ [9,'Treasury Board of Canada Secretariat. Directive on Automated Decision-Making: notice, explanation, peer review, monitoring and recourse, scaled to impact level.','https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592'],
+ [10,'Government of Canada. Guide to Peer Review of Automated Decision Systems (peer review required from impact level 2; summary published before production).','https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/guide-peer-review-automated-decision-systems.html'],
+ [11,'European Commission AI Act Service Desk. Annex III point 5(a): systems that evaluate eligibility for essential public assistance benefits are high risk.','https://ai-act-service-desk.ec.europa.eu/en/essential-services'],
+ [12,'European Commission AI Act Service Desk. Article 27: fundamental rights impact assessment by public bodies before deploying a high-risk system.','https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-27'],
+ [13,'Royal Commission into the Robodebt Scheme (2023). Recommendation 17.1 (a consistent legal framework for automation in government services) and 17.2 (a body to monitor and audit automated decision-making).','https://robodebt.royalcommission.gov.au/node/10949'],
+ [14,'Dutch Digital Government (7 Apr 2026). The national Algorithm Register lists over 1,300 algorithms from more than 500 government bodies.','https://www.nldigitalgovernment.nl/featured-stories/how-amsterdam-helped-shape-algorithm-registers-success/'],
+ [15,'Human Resources Development Fund. Jadarat, the unified national employment platform, used by government entities (Council of Ministers Decision 241, 1445 AH).','https://www.hrdf.org.sa/en/products-and-services/programs/individuals/other/jadarat/'],
+ [16,'Institute of Public Administration. Specialized training programs for government employees.','https://www.ipa.edu.sa/en/about/institute-and-vision-2030'],
+ [17,'Real Estate General Authority. The Government Service Bus, managed by SDAIA, supports more than 240 integrated services and connects 220 government beneficiaries.','https://rega.gov.sa/en/rega/digital-transformation/technology-integration/'],
+ [18,'Fortra. Understanding Saudi Arabia’s NDMO standards: 15 domains, including Data Quality, binding on public entities.','https://www.fortra.com/blog/understanding-saudi-arabias-ndmo-standards'],
+ [19,'Al-Mowaten (Dec 2024). Data is verified by the 10th of each month, and eligibility for the following month is studied on that basis.','https://www.almowaten.net/?p=5805837'],
+ [20,'Ajel (May 2024). Eligibility results for payment 78 announced on 2 May, before the 10 May payment; objections within 90 days of the result.','https://ajel.sa/thehour/pq2nuj1slb'],
+ [21,'Okaz. The Council of Economic and Development Affairs reviews the Citizen’s Account Program’s 2025 annual report.','https://www.okaz.com.sa/economy/na/2269925'],
+ [22,'WIPO Lex. Law of the Board of Grievances (1428 AH), Article 13: challenges to administrative decisions.','https://www.wipo.int/wipolex/en/text/498397']
+];
+
+/* ---------- fixed figures (Tool 3 defaults, notice at least 10 working days before payment; Tool 1 default answers) ---------- */
+const F={full:{N:439,sup:44,staff:51117511,supv:6916584,train:2195000,interim:0,system:1e7,yearly:60229095,year1:70229095,pct:.00167,prot:141024000,kept:110400,ratio:2.34},
+ protect:{N:382,sup:39,yearly:52520994,year1:62520994,prot:134677920,kept:93840},
+ today:{N:54,sup:6,yearly:7500000},
+ late:{full:324600000,protect:269700000,interim:264300000},
+ spread:{N:182,sup:19,yearly:25100000},
+ t1:{now:'IV',nowPct:90,after:'III',afterPct:54,met:1,of:14},
+ minutes:27,wrong:.10,breakeven:.043};
+
+/* ---------- who ---------- */
+const WHO=[
+ ['dec','Decides','Citizen Account Program Committee',`Chaired by the Minister of Economy and Planning, with the Minister of Finance and the Minister of Human Resources and Social Development ${C(2)}. It can make technical and operational changes to how the program runs ${C(2)}, and the Council of Ministers has delegated amendments of the program’s rules to it ${C(3)}. <b>It approves</b> the operating change in Actions 2 and 3 and the budget line, in December 2026.`,''],
+ ['lead','Leads and is accountable','HRSD · Citizen Account Program',`HRSD implements the program and decides on every request ${C(2)}, so it owns the change. The head of the program is the accountable official named in the transparency record. The program runs the review unit, the notices and the monthly measures, and reports to the committee each month.`,'hrsd'],
+ ['co','Co-leads on governance','SDAIA',`The <b>National Center for AI</b> confirms the risk classification and receives the registration. The <b>National Data Management Office</b> sets the data-quality and personal-data rules. The <b>National Information Center</b> runs the Government Service Bus that carries corrections between agencies ${C(17)}.`,'sdaia'],
+ ['build','Builds','HRSD Digital Transformation Deputyship',`Moves the monthly eligibility run earlier, builds the hold and the notice into the eligibility platform, and delivers the case-management system, built in house or bought through Etimad, the government procurement platform. A new <b>HRSD AI Office</b> inside the Deputyship completes the Tool 1 assessment and the register entry.`,''],
+ ['staff','Staffs','Eligibility Review Unit (new, inside the program)',`439 reviewers and 44 supervisors. HRSD’s human resources department recruits them through Jadarat ${C(15)}, and they take a 5-day course designed with the Institute of Public Administration ${C(16)}, using Tool 2’s cases.`,''],
+ ['fund','Funds','Ministry of Finance',`Funds the 2027 line inside the program’s allocation, then a standing line in HRSD’s budget from 2028.`,''],
+ ['fix','Fixes the source','Record holders',`GOSI and government HR (wages), Civil Affairs, the Real Estate General Authority, the General Department of Traffic, banks and the Saudi Central Bank, Edaa, Musaned, Ejar and the General Directorate of Passports correct records within 30 days.`,''],
+ ['over','Oversees','Council, Shura and courts',`The Council of Economic and Development Affairs receives the program’s annual report ${C(21)}. The Shura Council’s Committee of Social, Family and Youth Affairs reviews HRSD’s annual report. The Board of Grievances remains the court route for any family ${C(22)}.`,'']
+];
+const UNITS=['Program Committee','HRSD · Citizen Account Program','HRSD · Digital Transformation (incl. AI Office)','HRSD · Human resources','SDAIA · National Center for AI','SDAIA · NDMO','SDAIA · National Information Center','Ministry of Finance','Record holders','Institute of Public Administration'];
+const RACI=[
+ ['A','A','A','A','A'],
+ ['S','L','L','L','S'],
+ ['L','S','S','S','S'],
+ ['','','','S',''],
+ ['A','','','',''],
+ ['S','S','','','S'],
+ ['','','','','L'],
+ ['','','A','A',''],
+ ['','','','','S'],
+ ['','','','S','']];
+
+/* ---------- actions ---------- */
+const ACT=[
+ {n:1,t:'Classify and register the engine as a high-risk system',tool:[1],
+  what:['The HRSD AI Office completes Tool 1’s assessment for the eligibility engine, and for any AI add-on, and files it with the transparency record.','Two outside experts review the engine before April 2027, and a summary of their review is published. Canada requires this at higher impact levels '+C(9,10)+'.','The rules are tested for accuracy and for their effect on groups such as widows, children and people with disabilities, and the results are published.','A named official signs off the assessment.'],
+  basis:'SDAIA’s National AI Risk Management Framework, adopted July 2026 '+C(6)+'. The draft Responsible AI Policy, which would require registration and safety reports for high-risk systems '+C(5)+'. A PDPL impact assessment '+C(4)+'. The EU treats benefit-eligibility systems as high risk and requires public bodies to assess their impact on rights '+C(11,12)+'.',
+  lead:'HRSD AI Office (Digital Transformation Deputyship)',appr:'SDAIA National Center for AI',sup:'NDMO',
+  when:'Assessment filed December 2026 · independent review by March 2027 · published before April 2027',
+  cost:'Staff time from existing teams; the review is paid from the year-one setup line',
+  measure:'Assessment, transparency record and review summary published before the April go-live',
+  closes:['Publish the impact assessment','Independent peer review','Test for accuracy and bias','Assess harm to each group','Safety reports and registration','A named official signs off']},
+ {n:2,t:'Notice and a human check before any cut',tool:[2,3],
+  what:['The monthly eligibility run moves earlier, so every flagged cut is published by the 25th of the month before payment, at least 10 working days ahead.','Every flagged cut is held, not applied.','The notice, in Arabic and English on the portal, the app and by SMS, gives Tool 2’s seven required elements: what changes, the exact record and who holds it, the rule, what the family can do and by when, whether payment continues, how to object and appeal, and where to get help.','A reviewer decides every case using Tool 2’s four routes, recording their own view before seeing the system’s, with a written reason. The target is 3 working days for urgent cases and 10 for all others.'],
+  basis:'The committee’s power to make technical and operational changes '+C(2)+', and its delegated power to amend the program’s rules '+C(3)+'. PDPL Article 4(5) already requires telling people about automated decisions '+C(4)+'. With a person deciding, the decision is no longer “solely automated”, which also reduces the program’s exposure under the PDPL amendments now under consultation '+C(4)+'. Model: US Medicaid requires notice at least 10 days before an adverse action '+C(7)+'.',
+  lead:'Citizen Account Program',appr:'Program Committee',sup:'Digital Transformation Deputyship (builds the earlier run, the hold and the notice)',
+  when:'Decision December 2026 · shadow run March 2027 · full stops from April · every cut from July',
+  cost:'Reviewers are costed in Action 4; moving the run is in-house work',
+  measure:'At least 98% of notices sent 10 or more working days before payment; 100% of cuts checked before they take effect from July',
+  closes:['A person confirms any cut before it takes effect','A meaningful explanation of each decision','Tell people an automated system is used']},
+ {n:3,t:'Keep paying during the check, and repay in full',tool:[1,3],
+  what:['A held cut never stops a payment before a person has decided.','If the reviewer confirms the cut, it applies from the next payment. The payment made during the check is not recovered, unless the Escalate route finds fraud, in which case existing rules apply.','When the state’s record was wrong, every month lost is repaid in the next payment. This is one of the two changes Tool 1 found that lower the engine’s level.','Review times and objection deadlines are published.'],
+  basis:'The committee’s power to make technical and operational changes '+C(2)+'. Model: US Medicaid keeps benefits in place until a hearing decision when the hearing is requested before the action date '+C(8)+'.',
+  lead:'Citizen Account Program',appr:'Program Committee and Ministry of Finance',sup:'Digital Transformation Deputyship',
+  when:'Full stops from April 2027 (payment 113) · every cut from July 2027 (payment 116)',
+  cost:'No payments while checking when notice comes 10 working days before payment. Up to <span class="rm" data-sar="264300000"></span> a year if it cannot (Tool 3)',
+  measure:'No payment stopped before a decision; 100% of back pay made in the next payment',
+  closes:['Keep paying while a case is reviewed','Wrong decisions always repaid in full (A6)','Publish review times and deadlines']},
+ {n:4,t:'Create a review unit sized by Tool 3',tool:[2,3],
+  what:['An Eligibility Review Unit inside the program, with 439 reviewers and 44 supervisors (one for every ten reviewers), staffed to clear each month’s cases within the targets.','Hiring in three waves through Jadarat: 220 people by February 2027 for the shadow run, 382 by April for full stops, and 439 by July for every cut '+C(15)+'.','A 5-day course designed with the Institute of Public Administration, using Tool 2’s 20 cases as the training set '+C(16)+'.','Tool 2’s console is the specification for the case system. A 10% second review and the agreement monitor run from day one, and reviewers have written authority to overrule the system.'],
+  basis:'Civil service grade 7 pay, hours and leave, as used in Tool 3. Recruitment through Jadarat, the national platform for government jobs '+C(15)+'.',
+  lead:'Citizen Account Program (unit) with HRSD human resources (hiring)',appr:'Program Committee and Ministry of Finance (posts)',sup:'Institute of Public Administration; Digital Transformation Deputyship (case system)',
+  when:'Wave 1 February · wave 2 April · wave 3 July 2027',
+  cost:'Reviewers <span class="rm" data-sar="51117511"></span>, supervisors <span class="rm" data-sar="6916584"></span>, training <span class="rm" data-sar="2195000"></span> a year; case system <span class="rm" data-sar="10000000"></span> one-off',
+  measure:'At least 95% of cases decided within target; agreement with the system below 95%; the second reviewer agrees in at least 90% of sampled cases',
+  closes:['Train reviewers and give them time and authority to overrule']},
+ {n:5,t:'Fix the source, and report publicly',tool:[1,2],
+  what:['Every confirmed error becomes a correction request to the agency that holds the record, sent through the Government Service Bus with a 30-day deadline '+C(17)+'.','NDMO tracks the fixes under the Data Quality domain of its national standards, and publishes a quarterly scorecard of errors by record source '+C(18)+'.','Monthly figures are published: cuts flagged, held, found wrong, objections, and review times.','The engine is listed in a public register with its transparency record, as the Netherlands does for more than 1,300 government algorithms '+C(14)+'. A yearly report goes to the committee and the Council '+C(21)+'.'],
+  basis:'NDMO’s data management standards, which bind all public entities '+C(18)+'. The Robodebt Royal Commission called for a consistent legal framework for automated decisions and a body to audit them '+C(13)+'.',
+  lead:'SDAIA National Information Center (correction channel) and the Citizen Account Program (reporting)',appr:'Program Committee',sup:'NDMO; the record holders',
+  when:'Correction channel live April 2027 · first monthly figures May 2027 · first annual report December 2027',
+  cost:'Within existing SDAIA and HRSD budgets; the Government Service Bus already exists',
+  measure:'At least 90% of corrections made within 30 days; figures published every month',
+  closes:['Send confirmed errors back to fix the source','Publish how often cuts are wrong (B5)','Listed in a public register']}
+];
+
+/* ---------- roadmap ---------- */
+const MON=['Dec','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const GANTT=[
+ ['Committee decision and budget line',0,0,'d'],
+ ['AI Office named; Tool 1 assessment filed',0,1,'g'],
+ ['Move the monthly run earlier; build hold and notice',1,3,'b'],
+ ['Hiring and training: 220 → 382 → 439',1,7,'h'],
+ ['Test in SDAIA’s AI sandbox',2,2,'g'],
+ ['Independent expert review',2,3,'g'],
+ ['Shadow run: check flags, cuts proceed as today',3,3,'m'],
+ ['Protect first: full stops held',4,6,'p'],
+ ['Full Tabayyun: every cut held',7,12,'f'],
+ ['Corrections through the Government Service Bus',4,12,'b'],
+ ['Monthly figures published',5,12,'g'],
+ ['Independent audit',10,10,'g'],
+ ['Annual report; decision on 2028',12,12,'d']];
+const GATES=[
+ ['End of February 2027','In a test run, flagged cuts are published by the 25th; 220 reviewers are trained; the sandbox test is passed','Start the shadow run in March'],
+ ['End of March 2027','The shadow run has measured the share of flags that are wrong, the minutes per case and the time to decide; at least 95% were decided within target','Hold full stops from April. If fewer than about 4% of flags are wrong, see the conditions below'],
+ ['End of June 2027','Three months of full stops held with targets met; 439 reviewers hired; corrections flowing to record holders','Hold every cut from July'],
+ ['December 2027','Independent audit and annual report complete','Set the 2028 terms, and study spreading the checks across the month']];
+
+/* ---------- measures and risks ---------- */
+const KPI=[
+ ['Flagged cuts checked by a person before they take effect','100% of full stops from April; 100% of all cuts from July','Case system','Citizen Account Program','Monthly'],
+ ['Notices sent at least 10 working days before payment','At least 98%','Notice log','Digital Transformation Deputyship','Monthly'],
+ ['Cases decided within target (3 working days urgent, 10 others)','At least 95%','Case system','Citizen Account Program','Monthly'],
+ ['Payments stopped before a person decided','Zero','Payment file against the case system','Citizen Account Program','Monthly'],
+ ['Share of flags found wrong, by record source','Measured and published (this is the figure the shadow run sets)','Case system','Program and NDMO','Monthly, by source quarterly'],
+ ['Corrections made by the record holder within 30 days','At least 90%','Government Service Bus requests','SDAIA National Information Center','Quarterly'],
+ ['Reviewer agreement with the system; second-review agreement','Agreement below 95%; second reviewer agrees in at least 90% of the 10% sample','Tool 2 monitor in the case system','Review unit supervisors','Monthly'],
+ ['Back pay when the state’s record was wrong','100% paid in the next payment','Payment file','Citizen Account Program','Monthly'],
+ ['Yearly cost against budget','Within 10% of <span class="rm" data-sar="60229095"></span>','Finance records','Ministry of Finance','Quarterly']];
+const RISK=[
+ ['Reviewers start approving whatever the system says','Each reviewer records their own view before seeing the system’s; every decision needs a written reason; 10% of cases get a second review; a warning appears when agreement reaches 95% (Tool 2)','Review unit supervisors'],
+ ['Hiring is slower than planned','Hiring in three waves with checkpoints; protect full stops first, which needs 382 people; temporary staff from HRSD customer care branches during the shadow run','HRSD human resources'],
+ ['People delay a correct cut by objecting','The hold lasts at most 10 working days; possible fraud goes to the Escalate route and existing recovery rules; a cut confirmed by a person applies from the next payment','Citizen Account Program'],
+ ['Record holders are slow to fix records','Requests go through the Government Service Bus with a 30-day deadline; NDMO publishes a quarterly scorecard by agency; persistent delays are raised with the committee','SDAIA NDMO and National Information Center'],
+ ['The monthly run cannot be moved earlier','Checkpoint at the end of February; if it fails, protect full stops only (<span class="rm" data-sar="269700000"></span> a year) until the run is moved','Digital Transformation Deputyship'],
+ ['Reviewers see more personal data than they need','Reviewers see only the flagged record and the household file; access is logged; PDPL rules and NDMO standards apply','HRSD data protection officer'],
+ ['The case system is not ready','The SDAIA sandbox test in February and the March shadow run check it before any payment depends on it; Tool 2’s console is the fallback specification','Digital Transformation Deputyship']];
+const FLIPS=[
+ ['If the notice cannot be sent 10 working days before payment','Most held cases would then be paid once while correct cuts are checked. Full Tabayyun would cost <span class="rm" data-sar="324600000"></span> a year. Tabayyun would recommend protecting full stops only, at <span class="rm" data-sar="269700000"></span>, until the run is moved.','Tool 3'],
+ ['If the shadow run finds fewer than about 4% of flags are wrong','Below about 4.3%, checking every cut costs more in riyals than it protects. Tabayyun would then recommend protecting full stops only. A family losing all its support is the harm the framework will not accept, whatever the cost ratio.','Tool 3 · what-if chart'],
+ ['If the monthly check can be spread across the month','The team needed falls to 182 reviewers and 19 supervisors, and the cost to about <span class="rm" data-sar="25100000"></span> a year. Tabayyun would recommend spreading the checks from 2028.','Tool 3 · spread option']];
+const VALS=[
+ ['Peace','Removes the cause, not only the complaint: each error found goes back to fix the source record, so the same family is not flagged again next month.'],
+ ['Security','Defines the failure and pays to prevent it: a family’s income is protected for 0.17% of what the program spends, and the program gains measured error rates it does not have today.'],
+ ['Authenticity','Built from Saudi institutions that already exist: the program committee’s own powers, Jadarat, the Institute of Public Administration and the Government Service Bus. Foreign models (Canada, the EU, the US, Australia and the Netherlands) are adapted, not copied.']];
+
+/* ---------- render ---------- */
+const TB=t=>`<span class="tb t${t}">Tool ${t}</span>`;
+function render(){
+ const L=window.TABX&&window.TABX.logoImg?window.TABX.logoImg:null;
+ $('#rwho').innerHTML=WHO.map(w=>`<div class="who ${w[0]}"><span class="k">${w[1]}</span>${w[4]&&L?`<div class="wl">${L(w[4],'inlogo')}</div>`:''}<b>${w[2]}</b><p>${w[3]}</p></div>`).join('');
+ $('#rraci').innerHTML=`<thead><tr><th>Unit</th>${ACT.map(a=>`<th class="c"><span class="lgw">Action </span>${a.n}</th>`).join('')}</tr></thead><tbody>${UNITS.map((u,i)=>`<tr><td>${u}</td>${RACI[i].map(x=>`<td class="c">${x?`<span class="rl ${x}">${x}</span>`:''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+ $('#racts').innerHTML=ACT.map(a=>`<article class="acard"><div class="ah"><span class="an">${a.n}</span><h3>${a.t}</h3><div class="tbs">${a.tool.map(TB).join('')}</div></div>
+  <ul class="aw">${a.what.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <dl class="ad"><div><dt>Legal basis</dt><dd>${a.basis}</dd></div><div><dt>Leads</dt><dd><b>${a.lead}</b></dd></div><div><dt>Approves</dt><dd>${a.appr}</dd></div><div><dt>Supports</dt><dd>${a.sup}</dd></div><div><dt>When</dt><dd>${a.when}</dd></div><div><dt>Cost</dt><dd>${a.cost}</dd></div><div><dt>Success looks like</dt><dd>${a.measure}</dd></div></dl>
+  <div class="cl"><span>Closes these Tool 1 gaps:</span>${a.closes.map(c=>`<i>${c}</i>`).join('')}</div></article>`).join('');
+ $('#rgantt').innerHTML=`<div class="gh"><span></span>${MON.map((m,i)=>`<span>${m}<small>${i===0?'2026':i===1?'2027':''}<br>P${109+i}</small></span>`).join('')}</div>${GANTT.map(g=>`<div class="gr"><span class="gl">${g[0]}</span>${MON.map((m,i)=>`<span class="gc">${i>=g[1]&&i<=g[2]?`<i class="${g[3]}${i===g[1]?' s':''}${i===g[2]?' e':''}"></i>`:''}</span>`).join('')}</div>`).join('')}<p class="note swipe">Swipe the chart sideways to see all 13 months.</p><p class="note">P = payment number. Payment 108 was made on 10 November 2026; one payment is made on the 10th of each month.</p>`;
+ $('#rgates').innerHTML=`<thead><tr><th>Checkpoint</th><th>Must be true</th><th>Then</th></tr></thead><tbody>${GATES.map(g=>`<tr><td data-l="Checkpoint"><b>${g[0]}</b></td><td data-l="Must be true">${g[1]}</td><td data-l="Then">${g[2]}</td></tr>`).join('')}</tbody>`;
+ const f=F.full;
+ $('#rcost').innerHTML=`<tbody><tr><td>Reviewers (${f.N})</td><td class="r">${M(f.staff)}</td></tr><tr><td>Supervisors (${f.sup})</td><td class="r">${M(f.supv)}</td></tr><tr><td>Training</td><td class="r">${M(f.train)}</td></tr><tr><td>Payments while checking</td><td class="r">${M(0)}</td></tr><tr class="tt"><td>Yearly cost</td><td class="r">${M(f.yearly)}</td></tr><tr><td>Case system (one-off, 2027)</td><td class="r">${M(f.system)}</td></tr><tr class="tt"><td>Year one (2027)</td><td class="r">${M(f.year1)}</td></tr></tbody>`;
+ $('#rben').innerHTML=`<div><b>${M(f.prot)}</b><span>support a year no longer lost by families wrongly cut</span></div><div><b>${n0(f.kept)}</b><span>months of support a year kept</span></div><div><b>${f.ratio.toFixed(1)}</b><span>riyals protected per riyal spent</span></div><div><b>0.17%</b><span>of program spending</span></div>`;
+ $('#rkpi').innerHTML=`<thead><tr><th>Measure</th><th>Target</th><th>Data</th><th>Reports</th><th>How often</th></tr></thead><tbody>${KPI.map(k=>`<tr><td data-l="Measure"><b>${k[0]}</b></td><td data-l="Target">${k[1]}</td><td data-l="Data">${k[2]}</td><td data-l="Reports">${k[3]}</td><td data-l="How often">${k[4]}</td></tr>`).join('')}</tbody>`;
+ $('#rrisk').innerHTML=`<thead><tr><th>Risk</th><th>Response built into the plan</th><th>Owner</th></tr></thead><tbody>${RISK.map(k=>`<tr><td data-l="Risk"><b>${k[0]}</b></td><td data-l="Response">${k[1]}</td><td data-l="Owner">${k[2]}</td></tr>`).join('')}</tbody>`;
+ $('#rflips').innerHTML=FLIPS.map((x,i)=>`<div class="flip"><span class="n">${i+1}</span><b>${x[0]}</b><p>${x[1]}</p><small>Source: ${x[2]}</small></div>`).join('');
+ const rows=[['Which cuts a person checks before they take effect','None (review only after an objection)','Full stops','Every cut'],
+  ['Tool 1 rating','Level IV, 90%','Level III, 54%','Level III, 54%'],
+  ['Reviewers + supervisors',`${F.today.N} + ${F.today.sup}`,`${F.protect.N} + ${F.protect.sup}`,`${f.N} + ${f.sup}`],
+  ['Yearly cost',M(F.today.yearly),M(F.protect.yearly),M(f.yearly)],
+  ['Support protected a year',M(0),M(F.protect.prot),M(f.prot)],
+  ['Months of support kept a year','0',n0(F.protect.kept),n0(f.kept)],
+  ['Partial cuts','Applied with no check','Applied with no check','Checked first']];
+ $('#ralt').innerHTML=`<thead><tr><th></th><th>Today</th><th>Protect first</th><th class="on">Full Tabayyun (recommended)</th></tr></thead><tbody>${rows.map(r=>`<tr><td data-l=""><b>${r[0]}</b></td><td data-l="Today">${r[1]}</td><td data-l="Protect first">${r[2]}</td><td class="on" data-l="Full Tabayyun">${r[3]}</td></tr>`).join('')}</tbody>`;
+ $('#rvals').innerHTML=VALS.map(v=>`<div><b>${v[0]}</b><p>${v[1]}</p></div>`).join('');
+ $('#rsrc').innerHTML=SRC.map(s=>`<li><b>R${s[0]}.</b> ${esc(s[1])} <a href="${s[2]}" target="_blank" rel="noopener">Link</a></li>`).join('');
+ $('#rlive').innerHTML=`<span class="lv lvIII" style="min-width:64px">III</span><span class="txt">Level IV → III<small>${M(f.yearly)} a year</small></span>`;
+ paintRM();yours();
+}
+function paintRM(){$$('.rm[data-sar]').forEach(el=>el.innerHTML=M(parseFloat(el.dataset.sar)))}
+
+/* ---------- your numbers ---------- */
+function get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+function yours(){
+ const h1=window.T1HANDOFF||get('tab-t1-handoff'),h2=get('tab-t2-handoff'),h3=window.T3HANDOFF||get('tab-t3-handoff');
+ const box=$('#r-yours'),hb=$('#rhand');if(!h1&&!h2&&!h3){box.hidden=true;hb.hidden=true;return}box.hidden=false;hb.hidden=false;hb.innerHTML=`<b>Your figures are shown beside Tabayyun’s</b> in <a href="#r-yours">Your numbers</a>. The recommendation itself stays the same.`;
+ const ok=t=>`<span class="vd ok">Supports it</span> ${t}`,nb=t=>`<span class="vd nb">Note</span> ${t}`;
+ const R=[];
+ if(h1){const lv=['','I','II','III','IV'][h1.level]||'?';R.push(['Tool 1 rating','Level IV today; Level III with the plan',`Level ${lv} (${h1.pct}%)`,h1.level>=3?ok('At Level III or IV, Tool 2 holds every cut for a person to check.'):nb('At Level I or II, Tool 2 holds only full stops, so protecting full stops first would match your rating.')])}
+ if(h2&&h2.avgMinutes){R.push(['Minutes per case (Tool 2)',`${F.minutes} minutes`,`${h2.avgMinutes} minutes from ${h2.decided} cases`,Math.abs(h2.avgMinutes-F.minutes)/F.minutes<=.25?ok('Within 25% of the planning figure, so the team size holds.'):nb('More than 25% from the planning figure, so the team in Tool 3 changes. Send your shift to Tool 3 to see by how much.')])}
+ if(h3){const s=h3.scenarios||{},fu=s.full||{},pr=s.protect||{};const ratio=fu.yearly?fu.protected/fu.yearly:0;
+  R.push(['Full Tabayyun: team (Tool 3)',`${F.full.N} + ${F.full.sup}`,`${n0(fu.reviewers||0)} + ${n0(fu.supervisors||0)}`,ok('The plan’s hiring waves scale to your figure.')]);
+  R.push(['Full Tabayyun: yearly cost',M(F.full.yearly),M(fu.yearly||0),h3.lead>=h3.rt?ok(`Your notice comes ${h3.lead} working days before payment, at least your ${h3.rt}-day review target.`):nb(`Your notice comes ${h3.lead} working days before payment, under your ${h3.rt}-day target, so families are paid while correct cuts are checked. This is condition 1 below.`)]);
+  R.push(['Share of flags that are wrong',`${Math.round(F.wrong*100)}% (assumption)`,`${Math.round((h3.wrong||0)*1000)/10}%`,(h3.wrong||0)>=F.breakeven?ok('Above about 4%, so checking every cut protects more than it costs.'):nb('Below about 4%: this is condition 2 below, and protecting full stops only would be recommended.')]);
+  R.push(['Riyals protected per riyal spent',F.full.ratio.toFixed(1),ratio?ratio.toFixed(1):'–',ratio>=1?ok('The plan pays for itself in riyals.'):nb('In riyals alone your figures do not pay back; the conditions below say what Tabayyun would recommend.')]);
+  if(pr.yearly)R.push(['Protect first: yearly cost',M(F.protect.yearly),M(pr.yearly),ok('Used for the April to June stage.')]);
+ }
+ $('#ryours').innerHTML=`<thead><tr><th>Figure</th><th>Tabayyun</th><th>Yours</th><th>Does it still support the recommendation?</th></tr></thead><tbody>${R.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}</tbody>`;
+}
+
+/* ---------- PDFs ---------- */
+const ds=()=>new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const RH=(k,t)=>`<div class="rh"><span>Tabayyun · ${k}</span><span>${esc(t)} · ${ds()}</span></div>`;
+const strip=h=>h.replace(/<a class="src" href="#r-sources">\[R(\d+)\]<\/a>/g,'[R$1]').replace(/<span class="rm" data-sar="([\d.e]+)"><\/span>/g,(m,v)=>M(parseFloat(v)));
+function recPages(k){
+ const f=F.full;
+ return `<div class="pg">${RH(k,'The recommendation')}<h2>The recommendation</h2>
+ <div class="box"><b>Verify before harm.</b> No automated cut to a family’s Citizen’s Account support takes effect until a trained HRSD reviewer has checked it. The family is told at least 10 working days before the payment it affects, the payment continues during the check, and each confirmed error is sent back to fix the record at its source.</div>
+ <div class="kp"><div><b>${M(f.yearly)}</b><span>a year (0.17% of program spending); year one ${TX(f.year1)}</span></div><div><b>${f.N} + ${f.sup}</b><span>reviewers and supervisors</span></div><div><b>${M(f.prot)}</b><span>support protected a year</span></div><div><b>${n0(f.kept)}</b><span>months of support kept a year</span></div></div>
+ <h3>Five actions</h3><table><thead><tr><th>Action</th><th>Leads</th><th>When</th></tr></thead><tbody>${ACT.map(a=>`<tr><td><b>${a.n}. ${a.t}</b></td><td>${a.lead}</td><td class="sm">${a.when}</td></tr>`).join('')}</tbody></table>
+ <h3>How the tools built it</h3><table><tbody><tr><td><b>Tool 1 · Assess</b></td><td>Level ${F.t1.now} (${F.t1.nowPct}%) today with ${F.t1.met} of ${F.t1.of} safeguards; Level ${F.t1.after} (${F.t1.afterPct}%) with all ${F.t1.of} under the plan.</td></tr><tr><td><b>Tool 2 · Review</b></td><td>The four routing rules, the seven-part notice, the reviewer’s view before the system’s, a 10% second review and the agreement monitor become the review unit’s method.</td></tr><tr><td><b>Tool 3 · Resource</b></td><td>${f.N} reviewers; ${M(f.yearly)} a year with at least 10 working days’ notice, against ${M(F.late.full)} at today’s timing.</td></tr></tbody></table></div>`;
+}
+function briefHTML(){
+ const f=F.full,K='Policy brief';
+ const cover=`<div class="pg cover"><div class="cv-top"><span class="brandp">Tabay<span>yun</span></span><span class="sm">Verify before harm · tabayyun.org</span></div>
+ <div class="cv-mid"><div class="cv-k">Policy brief</div><h1>Verify before harm</h1><div class="sys">Safeguards for the Citizen’s Account eligibility engine in 2027<br><span style="font-size:11pt">Ministry of Human Resources and Social Development (HRSD) · Saudi Data and AI Authority (SDAIA)</span></div>
+ <div class="memo"><div><b>To</b>Citizen Account Program Committee: the Minister of Economy and Planning (Chair), the Minister of Finance, the Minister of Human Resources and Social Development</div><div><b>Copy</b>SDAIA: National Center for AI, National Data Management Office, National Information Center</div><div><b>From</b>Mohammed A., Tabayyun</div><div><b>Date</b>${ds()}</div><div><b>Decision</b>Approve the five actions and a 2027 budget line of ${M(f.year1)}</div></div></div>
+ <div class="cv-meta"><div><b>Prepared with</b>Tabayyun, an independent academic project by Mohammed A. for PUBPOL 302: Policy Choice as Value Conflict, Duke University</div><div><b>Status</b>Not an official document. Tabayyun is not affiliated with HRSD, SDAIA or any government body.</div></div></div>`;
+ const p2=`<div class="pg">${RH(K,'Summary')}<h2>Summary and decision requested</h2>
+ <p>The Citizen’s Account checks every family’s records once a month and can stop a payment automatically. Families usually learn about a cut when the money does not arrive, and then have 90 days to object ${CP(19,20)}. The program has been extended to the end of 2027 ${CP(1)}, so the 2027 payments are the natural moment to add safeguards. No new law is needed: the committee can make technical and operational changes to how the program runs ${CP(2,3)}.</p>
+ <div class="box"><b>Decision requested from the committee in December 2026</b><ol style="margin:6px 0 0 16px;padding:0"><li>Approve, as a technical and operational change, that every flagged cut is held for a person to check, with notice at least 10 working days before payment and payment continuing during the check. Full stops from payment 113 (April 2027), every cut from payment 116 (July 2027).</li><li>Approve full back pay in the next payment whenever the state’s record was wrong.</li><li>Approve a 2027 line of ${M(f.year1)} (${M(f.yearly)} a year from 2028) for a review unit of ${f.N} reviewers and ${f.sup} supervisors.</li><li>Direct HRSD to lead, with SDAIA co-leading on governance, under the roadmap and measures in this brief.</li></ol></div>
+ <div class="kp"><div><b>${M(f.yearly)}</b><span>a year, 0.17% of program spending</span></div><div><b>${M(f.prot)}</b><span>support protected a year</span></div><div><b>${f.ratio.toFixed(1)}</b><span>riyals protected per riyal spent</span></div><div><b>IV → III</b><span>Tool 1 rating, with all 14 safeguards</span></div></div>
+ <h3>The problem in one family</h3><p>Majid lost his job, but his former employer has not reported it, so his wage record still shows SAR 7,500 a month. Today the January check stops his family’s ${M(1600)} in February and he finds out when it does not arrive. Under this plan he is told by 25 January, a reviewer checks the wage record within 3 working days, the payment arrives as usual, and GOSI corrects the record within 30 days.</p></div>`;
+ const actP=a=>`<div class="act"><b>${a.n}. ${a.t}</b><p>${strip(a.what.join(' '))}</p><p class="sm"><b>Legal basis:</b> ${strip(a.basis)} <b>Leads:</b> ${a.lead}. <b>Approves:</b> ${a.appr}. <b>When:</b> ${a.when}. <b>Success:</b> ${a.measure}.</p></div>`;
+ const WS=[['Decides','Citizen Account Program Committee','Approves the operating change and the budget line, December 2026'],['Leads, accountable','HRSD · Citizen Account Program','Runs the review unit, the notices and the measures; reports monthly'],['Co-leads on governance','SDAIA · National Center for AI, NDMO, National Information Center','Risk classification and registration; data rules; the correction channel'],['Builds','HRSD Digital Transformation Deputyship and new AI Office','Earlier monthly run, hold and notice, case system; Tool 1 assessment'],['Staffs','Eligibility Review Unit (new)','439 reviewers and 44 supervisors, hired through Jadarat, trained with the Institute of Public Administration'],['Funds','Ministry of Finance','2027 line in the program’s allocation; HRSD budget line from 2028'],['Fixes the source','Record holders','GOSI, Civil Affairs, REGA, Traffic, banks, Edaa, Musaned, Ejar, Passports: fixes within 30 days'],['Oversees','Council of Economic and Development Affairs; Shura committee; Board of Grievances','Annual report; review of HRSD’s report; court route for families']];
+ const p3=`<div class="pg">${RH(K,'Five actions')}<h2>Five actions</h2>${ACT.slice(0,3).map(actP).join('')}</div><div class="pg">${RH(K,'Five actions and who leads')}${ACT.slice(3).map(actP).join('')}<h2>Who decides, leads and builds</h2><table><tbody>${WS.map(w=>`<tr><td style="width:20%"><b>${w[0]}</b></td><td style="width:34%">${w[1]}</td><td class="sm">${w[2]}</td></tr>`).join('')}</tbody></table></div>`;
+ const p4=`<div class="pg">${RH(K,'Roadmap')}<h2>Roadmap, December 2026 to December 2027</h2><table><thead><tr><th>Step</th><th>When</th></tr></thead><tbody>${GANTT.map(g=>`<tr><td>${g[0]}</td><td class="sm">${MON[g[1]]} ${g[1]===0?'2026':'2027'}${g[2]!==g[1]?` to ${MON[g[2]]} ${g[2]===0?'2026':'2027'}`:''} (P${109+g[1]}${g[2]!==g[1]?'–'+(109+g[2]):''})</td></tr>`).join('')}</tbody></table>
+ <h3>Checkpoints</h3><table><tbody>${GATES.map(g=>`<tr><td style="width:22%"><b>${g[0]}</b></td><td class="sm">${g[1]}. <b>Then:</b> ${g[2]}.</td></tr>`).join('')}</tbody></table></div>`;
+ const p5=`<div class="pg">${RH(K,'Budget and measures')}<h2>Budget</h2><table><thead><tr><th>Line</th><th class="r">Amount</th></tr></thead><tbody><tr><td>Reviewers (${f.N})</td><td class="r">${M(f.staff)}</td></tr><tr><td>Supervisors (${f.sup})</td><td class="r">${M(f.supv)}</td></tr><tr><td>Training</td><td class="r">${M(f.train)}</td></tr><tr><td>Payments while checking (notice at least 10 working days ahead)</td><td class="r">${M(0)}</td></tr><tr><td><b>Yearly cost</b></td><td class="r"><b>${M(f.yearly)}</b></td></tr><tr><td>Case system, one-off</td><td class="r">${M(f.system)}</td></tr><tr><td><b>Year one (2027)</b></td><td class="r"><b>${M(f.year1)}</b></td></tr></tbody></table>
+ <p class="sm">Source: Tabayyun Tool 3, with grade 7 civil service pay, 7-hour days, 36 days’ leave and 20% shrinkage. If the notice stays at about 5 working days before payment, the cost rises to ${M(F.late.full)} a year, mostly payments made while correct cuts are checked.</p>
+ <h2>Measures</h2><table><thead><tr><th>Measure</th><th>Target</th><th>Reports</th></tr></thead><tbody>${KPI.map(k=>`<tr><td>${k[0]}</td><td class="sm">${strip(k[1])}</td><td class="sm">${k[3]}, ${k[4].toLowerCase()}</td></tr>`).join('')}</tbody></table></div>`;
+ const p6=`<div class="pg">${RH(K,'Risks and alternatives')}<h2>Risks and responses</h2><table><tbody>${RISK.map(k=>`<tr><td style="width:28%"><b>${k[0]}</b></td><td class="sm">${strip(k[1])}. <i>Owner: ${k[2]}.</i></td></tr>`).join('')}</tbody></table>
+ <h2>When this advice would change</h2><ol class="sm" style="margin:0 0 0 16px;padding:0">${FLIPS.map(x=>`<li><b>${x[0]}.</b> ${strip(x[1])}</li>`).join('')}</ol>
+ <h2>Alternatives</h2><table><thead><tr><th></th><th class="r">Today</th><th class="r">Protect first</th><th class="r">Full Tabayyun</th></tr></thead><tbody><tr><td>Checked before effect</td><td class="r">None</td><td class="r">Full stops</td><td class="r">Every cut</td></tr><tr><td>Tool 1 rating</td><td class="r">IV</td><td class="r">III</td><td class="r">III</td></tr><tr><td>Yearly cost</td><td class="r">${M(F.today.yearly)}</td><td class="r">${M(F.protect.yearly)}</td><td class="r">${M(f.yearly)}</td></tr><tr><td>Months of support kept a year</td><td class="r">0</td><td class="r">${n0(F.protect.kept)}</td><td class="r">${n0(f.kept)}</td></tr></tbody></table>
+ <p class="sm">${VALS.map(v=>`<b>${v[0]}:</b> ${v[1]}`).join(' ')}</p></div>`;
+ const p7=`<div class="pg">${RH(K,'Sources')}<h2>Sources</h2><ol style="list-style:none;padding:0;font-size:8.3pt">${SRC.map(s=>`<li><b>R${s[0]}.</b> ${esc(s[1])} <a class="sm" href="${esc(s[2])}">${esc(new URL(s[2]).hostname.replace(/^www\./,''))}</a></li>`).join('')}</ol>
+ <p class="sm">Tool figures come from tabayyun.org. The 10-working-day notice, the 30-day correction deadline, the targets and the 2027 dates are Tabayyun’s proposals. Tool 3’s costs rest on sourced civil service pay and hours plus the assumptions marked in Tool 3. Tabayyun is an independent academic project by Mohammed A. for PUBPOL 302: Policy Choice as Value Conflict (Prof. David Hoffman), Duke University.</p></div>`;
+ return cover+p2+p3+p4+p5+p6+p7;
+}
+function kitCover(full){return `<div class="pg cover"><div class="cv-top"><span class="brandp">Tabay<span>yun</span></span><span class="sm">Verify before harm · tabayyun.org</span></div>
+ <div class="cv-mid"><div class="cv-k">Toolkit report · ${full?'full':'summary'}</div><h1>${full?'The complete toolkit record':'The toolkit in brief'}</h1><div class="sys">Citizen’s Account eligibility engine<br><span style="font-size:11pt">Tool 1 Assess · Tool 2 Review · Tool 3 Resource · Recommendation</span></div>
+ <div class="cv-res"><div class="lvp lvIII">III</div><div><b>Recommendation: verify before harm</b><span>Level IV today → Level III with the plan · ${F.full.N} reviewers · ${TX(F.full.yearly)} a year</span><span>${full?'Contains each tool’s full report, in order, after the recommendation.':'Contains the recommendation and one summary page from each tool.'}</span></div></div></div>
+ <div class="cv-meta"><div><b>Prepared with</b>Tabayyun, an independent academic project by Mohammed A. for PUBPOL 302: Policy Choice as Value Conflict, Duke University</div><div><b>Date</b>${ds()}</div><div><b>Contents</b>${full?'Recommendation · Tool 1 assessment report · Tool 2 shift report and case files · Tool 3 budget report':'Recommendation · Tool 1 summary · Tool 2 summary · Tool 3 summary'}</div><div><b>Status</b>Built from the current state of each tool in the reader’s browser. Not an official document.</div></div></div>`}
+function grab(fn){try{const b=fn();return b?b.innerHTML:''}catch(e){console.error(e);return ''}}
+function pagesWith(html,label){const d=document.createElement('div');d.innerHTML=html;return [...d.querySelectorAll('.pg')].filter(p=>{const r=p.querySelector('.rh');return r&&r.textContent.includes(label)}).map(p=>p.outerHTML).join('')}
+function kitHTML(full){
+ const t1=grab(window.T1Report),t2=grab(window.T2Report),t3=grab(window.T3Report);
+ if(full)return kitCover(true)+recPages('Toolkit report')+t1+t2+t3;
+ const s1=pagesWith(t1,'Summary'),s2=pagesWith(t2,'Summary'),s3=pagesWith(t3,'Summary');
+ return kitCover(false)+recPages('Toolkit summary')+s1+s2+s3+`<div class="pg">${RH('Toolkit summary','Sources')}<h2>Where to find the detail</h2><p>Each tool’s full report, with its sources, is in the full toolkit report and can be downloaded from the tool itself on tabayyun.org. The recommendation’s sources are listed in the policy brief.</p><ol style="list-style:none;padding:0;font-size:8.3pt">${SRC.slice(0,6).map(s=>`<li><b>R${s[0]}.</b> ${esc(s[1])}</li>`).join('')}</ol></div>`;
+}
+function put(html){let box=document.getElementById('t1Print');if(!box){box=document.createElement('div');box.id='t1Print';document.body.appendChild(box)}box.innerHTML=html;return box}
+function print(kind){
+ try{const html=kind==='brief'?briefHTML():kitHTML(kind==='full');put(html);
+  const old=document.title;document.title=kind==='brief'?'Tabayyun policy brief':kind==='full'?'Tabayyun toolkit report (full)':'Tabayyun toolkit report (summary)';
+  document.documentElement.classList.add('print-t1');const done=()=>{document.documentElement.classList.remove('print-t1');document.title=old};
+  window.addEventListener('afterprint',done,{once:true});
+  setTimeout(()=>{try{window.print()}catch(e){done();toast('Printing is blocked here. Open the site in a browser tab to save the PDF.')}},80);
+ }catch(e){console.error(e);toast('The report could not be built: '+e.message)}
+}
+window.RECReport=k=>put(k==='brief'?briefHTML():kitHTML(k==='full'));
+function toast(t){const d=document.createElement('div');d.className='toast on';d.setAttribute('role','status');d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3800)}
+
+/* ---------- nav and events ---------- */
+const PARTS=[['r-sum','Summary'],['r-family','One family'],['r-who','Who leads'],['r-actions','Actions'],['r-road','Roadmap'],['r-budget','Budget'],['r-kpi','Measures'],['r-risk','Risks'],['r-flip','If things change'],['r-alt','Alternatives'],['r-dl','Downloads']];
+$('#rnav').innerHTML=PARTS.map((p,i)=>`<button type="button" data-gor="${p[0]}">${i?`<b>${i}</b>`:''}${p[1]}</button>`).join('');
+const OFF=()=>64+($('#rbar')?$('#rbar').offsetHeight:0)+10;
+function go(id){const el=document.getElementById(id);if(!el)return;window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-OFF(),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+root.addEventListener('click',e=>{
+ const g=e.target.closest('[data-gor]');if(g){e.preventDefault();go(g.dataset.gor);return}
+ const al=e.target.closest('a[href^="#r-"]');if(al){e.preventDefault();go(al.getAttribute('href').slice(1));return}
+ if(e.target.closest('#rbrief')){print('brief');return}
+ if(e.target.closest('#rfull')){print('full');return}
+ if(e.target.closest('#rshort')){print('short');return}
+});
+const secs=PARTS.map(p=>document.getElementById(p[0]));
+addEventListener('scroll',()=>requestAnimationFrame(()=>{if(!root.classList.contains('on'))return;const y=OFF()+40;let k=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<y)k=i});$$('#rnav button').forEach((b,i)=>b.classList.toggle('on',i===k))}),{passive:true});
+document.addEventListener('currency',()=>{try{render()}catch(e){}});
+window.addEventListener('hashchange',()=>{if(location.hash==='#recommendation')setTimeout(yours,0)});
+window.REC={F,ACT,SRC,render,yours};
+render();
+})();
+
+</script>
+<script>if(!window.REC){var er=document.getElementById('rErr');if(er){er.hidden=false;er.textContent='The Recommendation could not start in this browser. Please reload the page.'}}</script>
 <script>if(!window.T3){var e3=document.getElementById('t3Err');if(e3){e3.hidden=false;e3.textContent='Tool 3 could not start in this browser. Please reload the page.'}}</script>
 <script>if(!window.T2){var e2=document.getElementById('t2Err');if(e2){e2.hidden=false;e2.textContent='Tool 2 could not start in this browser. Please reload the page.'}}</script>
 <script>if(!window.T1){var e=document.getElementById('t1Err');if(e){e.hidden=false;e.textContent='Tool 1 could not start in this browser. Please reload the page.'}}</script>
