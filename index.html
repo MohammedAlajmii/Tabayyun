@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tabayyun · Verify before harm</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&display=swap">
 <style>
 /* VOICE: calm, official, evidence-first; a ministry report read at night.
    IDEA: tabayyun, seeking clarity before acting: each decision is checked by a person before it lands on a family.
@@ -627,6 +627,124 @@ footer p{max-width:90ch}
 .infobox b{color:var(--ink)}
 .toastbtn{margin-left:10px;border:1px solid #6CC7B9;background:transparent;color:#6CC7B9;font:700 13px Inter,sans-serif;border-radius:8px;padding:4px 12px;cursor:pointer}
 
+.fb{margin-top:6px;font-size:12px;color:#2A6C9F;max-width:20em;line-height:1.35}.fb b{color:#2A6C9F}
+
+/* ================= TOOL 2 · REVIEW ================= */
+.t2 .handoffbox{margin:0 0 18px;padding:14px 18px;border-radius:14px;background:#EEF7F5;border:1px solid #BFE0D9;font-size:15px;color:var(--muted)}
+.t2 .handoffbox b{color:var(--ink)}
+.rset{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
+.rset label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:600;color:var(--faint)}
+.rset select{height:40px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:600 14px Inter,sans-serif;color:var(--ink);background:#fff;min-width:160px}
+.rchip{display:inline-block;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.rchip.esc{background:#EDE3F7;color:#5B2E8C}.rchip.pro{background:#FBE7E4;color:#A8382E}.rchip.rev{background:#E4EFF8;color:#2A6C9F}.rchip.con{background:#F7EFD9;color:#7D611B}
+.console{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:clamp(18px,2.6vw,30px);align-items:start}
+.cqhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:12px}
+.cqhead h2{font-size:22px!important}
+.cqlist{display:grid;gap:6px;max-height:1100px;overflow:auto;padding-right:4px}
+.cqi{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:46px minmax(0,1fr);gap:10px;align-items:center;padding:10px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.cqi:hover{border-color:#9FC9C2}.cqi[aria-pressed=true]{border-color:#00917F;box-shadow:0 0 0 2px #00917F inset;background:#F3FAF8}
+.cqi:focus-visible{outline:2px solid #3BA69A;outline-offset:2px}
+.cqi.done{opacity:.72}
+.pr{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;font:700 17px "Inter Tight",Inter}
+.pr.urgent{background:#C2413A;color:#fff}.pr.high{background:#F4DDA6;color:#5C4108}.pr.standard{background:#E3E9F1;color:#3B4A60}
+.badge.pr{width:auto;height:auto;display:inline-flex;padding:5px 12px;border-radius:99px;font:700 13px Inter}
+.cqb b{display:block;font-size:14.5px;line-height:1.25;color:var(--ink)}.cqb small{display:block;font-size:12px;color:var(--faint);margin-top:1px}
+.cqm{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:5px}
+.due{font-size:11.5px;font-weight:600;color:var(--faint)}.due.soon{color:#A8382E}.okd{font-size:11.5px;font-weight:700;color:#16704A}
+.cw{border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.4vw,26px);background:#FBFCFE;min-height:520px}
+.cwempty{text-align:center;padding:60px 10px}.cwempty .btn{margin-top:14px}
+.linkbtn{border:0;background:none;padding:0;color:#1F776D;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.cwhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:start}
+.cwhead h3{font-size:22px;margin-top:4px}.cwhead .meta{font-size:14px;color:var(--faint);margin-top:4px}
+.cwhead .lgbox{width:120px;height:42px;justify-content:flex-end}
+.cwbadges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:99px;background:#EEF2F6;color:#3B4A60}
+.badge.due.soon{background:#FBE7E4;color:#A8382E}
+.flagbox{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;margin-top:14px;padding:14px 16px;border-radius:14px;background:#fff;border:1px dashed #D2B26A}
+.flagbox .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#7D611B}
+.flagbox b{display:block;font-size:15.5px;margin-top:2px}.flagbox span:not(.k){font-size:14px;color:var(--muted)}
+.paynow{font-size:13px;font-weight:700;padding:8px 12px;border-radius:10px;text-align:center;max-width:200px}
+.paynow.on{background:#E2F4EC;color:#16704A}.paynow.off{background:#FBE7E4;color:#A8382E}
+.why2{margin-top:8px;font-size:13px}.why2 summary{cursor:pointer;color:#1F776D;font-weight:600;min-height:30px;display:inline-flex;align-items:center}
+.mini{max-width:420px;font-size:13px}.mini td{padding:4px 6px;border-bottom:1px solid var(--line)}
+.steps{display:flex;gap:6px;margin:18px 0 0;border-bottom:1px solid var(--line)}
+.steps button{border:0;background:none;padding:10px 14px;font:600 14.5px Inter,sans-serif;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.steps button b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#E3E9F1;font-size:12px}
+.steps button[aria-selected=true]{color:var(--ink);border-bottom-color:#00917F}.steps button[aria-selected=true] b{background:#00917F;color:#fff}
+.steps button:disabled{opacity:.4;cursor:not-allowed}
+.stepbody{padding-top:18px}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rbox{padding:14px 16px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.rbox .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.rbox p{margin:6px 0 4px;font-size:15px;color:var(--ink)}.rbox small{font-size:12px;color:var(--faint)}
+.rbox.rec{border-left:4px solid #B07F12}.rbox.fam{border-left:4px solid #00917F}
+.sh{font-size:15.5px;margin:20px 0 8px}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.chk li{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.chk li.marked{border-color:#BFE0D9}
+.chk .ct b{font-size:14.5px}.evi{margin:6px 0 0;padding:8px 10px;border-radius:8px;background:#F3F6FA;font-size:14px;color:var(--ink)}
+.chk .ct .btn{margin-top:8px}
+.mk{display:flex;flex-wrap:wrap;gap:6px}
+.opt.mC[aria-checked=true]{background:#8A5B07;border-color:#8A5B07}.opt.mX[aria-checked=true]{background:#16704A;border-color:#16704A}.opt.mU[aria-checked=true]{background:#4D5D75;border-color:#4D5D75}
+.yourview{margin-top:16px;padding:14px 16px;border-radius:14px;background:#EEF7F5;border:1px solid #BFE0D9}
+.yourview .opts{margin:10px 0 6px}
+.reveal2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.reveal2>div{padding:14px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.reveal2>div:first-child{background:#15233A;border-color:#15233A;color:#EEF2F6}.reveal2>div:first-child .k{color:#A9B6C8}.reveal2>div:first-child span:last-child{color:#A9B6C8}
+.reveal2 .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.reveal2 b{display:block;font-size:15px;margin:4px 0}.reveal2 span:last-child{font-size:13px;color:var(--muted)}
+.decs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dec{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.dec b{display:block;font-size:14.5px}.dec small{display:block;font-size:12px;color:#1F776D;font-weight:600;min-height:1em;margin-top:2px}
+.dec[aria-checked=true]{background:#15233A;border-color:#15233A;color:#fff}.dec[aria-checked=true] small{color:#6CC7B9}
+.dec:focus-visible{outline:2px solid #3BA69A;outline-offset:2px}
+.reason{display:block;margin-top:14px}.reason span{display:block;font-size:13.5px;color:var(--muted);margin-bottom:6px}
+.reason textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:15px/1.5 Inter,sans-serif;color:var(--ink);background:#fff;resize:vertical}
+.reason small{font-size:12px;color:var(--faint)}
+.secondrev.on{margin-bottom:14px;padding:12px 16px;border-radius:12px;background:#EDE3F7;color:#3B1F5E;font-size:14px}
+.okt{color:#16704A;font-weight:700}.not{color:#A8382E;font-weight:700}
+.notice2{border:1px solid var(--line);border-radius:16px;background:#fff;overflow:hidden}
+.nhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:12px 16px;background:#F3F6FA;border-bottom:1px solid var(--line)}
+.ncols{display:grid;grid-template-columns:1fr 1fr}
+.ncols article{padding:16px 18px;font-size:14.5px;line-height:1.65}
+.ncols article+article{border-left:1px solid var(--line)}
+.nar{font-family:Tajawal,"Noto Sans Arabic","Geeza Pro",sans-serif;font-size:17px!important;line-height:1.9!important;text-align:right}
+.t2 [lang=ar]{font-family:Tajawal,"Noto Sans Arabic","Geeza Pro",sans-serif}
+.nm{font-size:12.5px;color:var(--faint);margin-bottom:10px}
+.nar .nm{font-size:14px}
+.nchk{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px 16px;border-top:1px solid var(--line);font-size:13.5px}
+.nchk ul{list-style:none;padding:0;margin:6px 0 0}.nchk li{padding:3px 0}.nchk li.ok{color:#16704A}.nchk li.no{color:#A8382E}.nchk li small{color:var(--faint)}
+.notice2 .qnav{padding:0 16px 16px}
+.corr{margin-top:14px;padding:16px 18px;border-radius:16px;background:#EEF7F5;border:1px solid #BFE0D9}
+.corr h4{margin:0 0 10px;font-size:16px}.corr p{font-size:14px;color:var(--muted);margin:0}
+.corr dl{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 12px;margin:0;font-size:14px}
+.corr dt{font-weight:700}.corr dd{margin:0;color:var(--muted)}.corr ul{margin:0;padding-left:18px}
+.ctrack{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 10px}
+.ctrack span{font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:#fff;color:var(--faint);border:1px solid var(--line)}
+.ctrack span.on{background:#00917F;color:#fff;border-color:#00917F}
+.logd{margin-top:18px;font-size:13px}.logd summary{cursor:pointer;color:#1F776D;font-weight:600;min-height:32px;display:inline-flex;align-items:center}
+.logd ol{margin:6px 0 0;padding-left:18px;color:var(--muted)}.logd time{font-weight:700;color:var(--ink);margin-right:6px}
+.mon{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center;margin-top:14px;padding:16px 18px;border-radius:16px}
+.mon.ok{background:#E2F4EC}.mon.warn{background:#FCF0DB}
+.mon .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.mon b{display:block;font-size:16px;margin:2px 0}.mon span:last-child{font-size:13.5px;color:var(--muted)}
+.agbar{position:relative;height:22px;border-radius:99px;background:#fff;overflow:visible;margin-bottom:26px}
+.agbar i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:#B07F12}
+.agbar u{position:absolute;top:-4px;bottom:-4px;width:2px;background:#A8382E}
+.agbar span{position:absolute;left:0;top:36px;font-size:12.5px;font-weight:700;color:#15233A;white-space:nowrap}
+.sum2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.smp{list-style:none;padding:0;margin:8px 0 0;font-size:14px}.smp li{padding:6px 0;border-top:1px solid var(--line)}
+@media(max-width:1000px){.console{grid-template-columns:1fr}.cqlist{display:flex;overflow-x:auto;max-height:none;scroll-snap-type:x mandatory;padding-bottom:8px}.cqi{flex:0 0 min(260px,78vw);scroll-snap-align:start}}
+@media(max-width:700px){.two2,.reveal2,.decs,.ncols,.nchk,.mon,.sum2{grid-template-columns:1fr}.ncols article+article{border-left:0;border-top:1px solid var(--line)}.flagbox{grid-template-columns:1fr}.paynow{max-width:none}.cwhead{grid-template-columns:1fr}.cwhead .lgbox{justify-content:flex-start}.corr dl{grid-template-columns:1fr}.corr dt{margin-top:6px}}
+/* print: Tool 2 */
+#t1Print .pcase{margin:0;padding-top:2mm;border-top:1.5px solid #15233A}
+#t1Print .pcase table{font-size:8pt;margin:1.5mm 0 3mm}#t1Print .pcase td{padding:1mm 1.6mm}#t1Print .pcase .two{gap:4mm}
+#t1Print .pcase h3{margin-top:0}
+#t1Print .nbox{padding:2.5mm 3mm;border-radius:2mm;background:#F3F6FA;font-size:8.2pt;line-height:1.45}
+#t1Print [lang=ar]{font-family:Tajawal,"Noto Sans Arabic","Geeza Pro","DejaVu Sans",sans-serif;font-size:9.5pt;line-height:1.6;text-align:right}
+@media(max-width:600px){.srct.stack tr{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:10px}.srct.stack td:first-child,.srct.stack td:nth-child(5),.srct.stack td:nth-child(6){grid-column:1/-1}.srct.stack td.r,.rtab.stack td.r{text-align:left!important}
+.steps button{padding:10px 8px;font-size:13.5px;white-space:nowrap;gap:5px}}
+
 </style>
 </head>
 <body>
@@ -1108,6 +1226,78 @@ footer p{max-width:90ch}
   </div>
 </section>
 
+<!-- TOOL 2 · REVIEW -->
+<section class="view t1 t2" id="v-review">
+  <div class="intro"><div class="layers"></div>
+    <div class="wrap intro-body">
+      <div class="kick">Toolkit · Tool 2 of 3</div>
+      <h1>Review: check before it lands</h1>
+      <p>When the monthly check flags a cut, a person should look at the record before the family loses its payment. This is the console that person would use. Cases come in ordered by who would be hurt most. Each one is checked against the record's source, decided with a written reason, and closed with a plain notice in Arabic and English and a request to correct the record.</p>
+      <div class="status"><i style="background:var(--blue)"></i>Rules for each shift come from the level set in Tool 1. All cases are fictional.</div>
+      <div class="t1-actions"><button class="btn" type="button" data-go2="t2-console">Open the case queue</button><button class="btn ghost" type="button" data-go2="t2-rules">Rules for this shift</button></div>
+    </div>
+  </div>
+
+  <div class="t1bar" id="t2bar">
+    <div class="wrap">
+      <nav class="t1nav" id="t2nav" aria-label="Tool 2 parts"></nav>
+      <button class="t1live" type="button" id="t2live" data-go2="t2-summary" aria-label="Shift progress"></button>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:28px">
+  <div class="err" id="t2Err" hidden></div>
+  <div class="sheet reveal" id="t2-rules">
+    <div class="handoffbox" id="t2handoff"></div>
+    <span class="tag b">Rules for this shift</span>
+    <h2 style="margin-top:14px">How cases are routed</h2>
+    <p class="lede">The routing engine reads four rules in order and stops at the first one that fits. The level from Tool 1 decides whether every cut is held for a person, or only full stops. A held case keeps its payment until the review ends.</p>
+    <div class="rset" id="t2set"></div>
+    <div class="scroll" style="margin-top:16px"><table class="gap stack rtab" id="t2routes"></table></div>
+    <h3 style="margin-top:28px">What we learned from how other governments review automated cuts</h3>
+    <div class="t1res" id="t2research"></div>
+  </div>
+  </div>
+
+  <section class="pband" id="t2-p1"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">The console</div>
+      <h2 class="bh reveal">Three steps per case: check, decide, notify</h2>
+      <p class="blead reveal">You see the evidence and give your own view before the system's recommendation appears, because reviewers who see the computer's answer first tend to agree with it. Agreeing and disagreeing need the same written reason. Every step is logged.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal console" id="t2-console">
+    <div class="cq">
+      <div class="cqhead"><h2>Case queue</h2><span class="note" id="cqcount"></span></div>
+      <div class="hhfilter" role="group" aria-label="Filter cases" id="cqfilter"></div>
+      <div class="cqlist" id="cqlist"></div>
+    </div>
+    <div class="cw" id="cw" aria-live="polite"></div>
+  </div>
+  </div>
+
+  <section class="pband" id="t2-p2"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Shift summary</div>
+      <h2 class="bh reveal">What this shift found, and where it goes next</h2>
+      <p class="blead reveal">The summary counts every decision, watches for reviewers who agree with the computer too readily, sends a random sample for a second review, and shows which record sources produced wrong flags. It then passes the workload to Tool 3 and sends the error patterns back to Tool 1.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="t2-summary"></div>
+
+  <div class="sheet reveal" id="t2-sources">
+    <h3>Sources and assumptions for this tool</h3>
+    <ol class="srcs" id="t2src"></ol>
+    <h3 style="margin-top:24px">What is assumed, and why</h3>
+    <div class="scroll"><table class="gap stack" style="margin-top:10px" id="t2assume"></table></div>
+  </div>
+  </div>
+</section>
+
 <!-- OTHER TABS: filled from the plan below -->
 <div id="otherViews"></div>
 </main>
@@ -1127,7 +1317,7 @@ const views=[
  {kick:'Toolkit · Tool 1 of 3',id:'assess',name:'1 · Assess',group:'Toolkit',sub:'Stress-test and score a system',title:'Tool 1 · Automated Decision Impact Assessment',
   lead:'For HRSD’s AI Office and Digital Transformation Deputyship, reviewed by SDAIA’s National Center for AI. Eighteen questions rate an automated decision system from Level I to IV, map it to SDAIA’s draft risk tiers, list the safeguards it needs, and write its public transparency record.',
   ready:'Sun 29 Nov',plan:['Presets: Citizen’s Account eligibility engine · + AI anomaly-detection add-on · blank','Section A: 10 impact questions · Section B: 8 safeguard questions','Live result: impact level, SDAIA tier, required safeguards with owners','Transparency record in the UK ATRS format · export · send level to Tool 2']},
- {kick:'Toolkit · Tool 2 of 3',id:'review',name:'2 · Review',group:'Toolkit',sub:'Route a flagged case',title:'Tool 2 · Adverse Decision Review Console',
+ {kick:'Toolkit · Tool 2 of 3',id:'review',name:'2 · Review',group:'Toolkit',sub:'Check a flagged case before it lands',title:'Tool 2 · Adverse Decision Review Console',
   lead:'For Citizen Account Program caseworkers. Enter a flagged case and get a routing decision with its reason, a verification checklist, a ready-to-send decision notice and a case record.',
   ready:'Mon 30 Nov',plan:['Samples: sold vehicle · stale salary record · dependent wrongly flagged abroad','Routes: Confirm · Review first · Protect and prioritise · Escalate','Checklists for each trigger; plain-language notice; case export','Data-correction requests routed through SDAIA’s National Information Center','Batch log that sends review workload to Tool 3']},
  {kick:'Toolkit · Tool 3 of 3',id:'resource',name:'3 · Resource',group:'Toolkit',sub:'Staff and budget the reviews',title:'Tool 3 · Review Capacity & Budget Planner',
@@ -1168,7 +1358,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 $('#stats').innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]} <a class="src" href="#status-quo">[${s[2]}]</a></span></div>`).join('');
 $('#chain').innerHTML=chain.map((c,i)=>`${i?'<div class="arrow" aria-hidden="true">→</div>':''}<a class="card tool" href="#${c[0]}"><span class="tag ${c[2]}">${c[1]}</span><span>${c[3]}</span><span class="pass">${c[4]}</span></a>`).join('');
 $('#valuesRows').innerHTML=values.map(v=>`<tr><td data-l="Value"><b>${v[0]}</b></td><td data-l="The question it asks">${v[1]}</td><td data-l="Where it shows up">${v[2]}</td></tr>`).join('');
-const pages=views.filter(v=>v.plan&&v.id!=='assess');
+const pages=views.filter(v=>v.plan&&v.id!=='assess'&&v.id!=='review');
 $('#otherViews').innerHTML=pages.map(v=>`<section class="view" id="v-${v.id}"><div class="intro"><div class="layers"></div><div class="wrap intro-body"><div class="kick">${esc(v.kick||'Tabayyun')}</div><h1>${esc(v.title)}</h1><p>${esc(v.lead)}</p><div class="status"><i></i>In build · ready ${esc(v.ready)}</div><div class="cue"><span></span>Scroll</div></div></div>
  <div class="wrap rise"><div class="sheet reveal"><h3>What this page will contain</h3><ul class="plan">${v.plan.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
  ${v.id==='method'?sourcesHTML():''}</div></div></section>`).join('');
@@ -1980,13 +2170,18 @@ function renderMC(){
 }
 
 /* ---------- Part 2 ---------- */
+function readFB(){let f=window.T2FEEDBACK;if(!f)try{f=JSON.parse(localStorage.getItem('tab-t2-feedback')||'null')}catch(e){}return f}
+const FBF={stale:[0,'Raise “How fast records update” by one'],wrong:[2,'Raise “How hard to correct” by one']};
+function fbHTML(k,v){const f=readFB();if(!f||!f.src||!f.src[k])return '';const x=f.src[k],fx=x.main&&FBF[x.main];
+ const done=S.fbApplied&&S.fbApplied[k]===f.at;
+ return `<div class="fb"><b>Tool 2:</b> ${x.wrong} of ${x.dec} decided flag${x.dec===1?'':'s'} wrong${x.main?` · mostly ${({stale:'out of date',wrong:'wrong records',misread:'read the wrong way'})[x.main]}`:''}.${x.main==='misread'?' A rule problem, not a record problem.':''}${fx&&!done&&v[fx[0]]<3&&x.wrong*2>=x.dec?` <button type="button" class="linkbtn" data-fb="${k}">${fx[1]}</button>`:done?' Applied.':''}</div>`}
 function renderXP(){
  const tested=new Set(HH.filter(h=>!h.control).map(h=>h.holder));
  const rows=HOLD.map(h=>{const v=S.exp[h.k],e=E.expOf(v),c=E.cat(e);return {h,v,e,c}});
  const hi=rows.filter(r=>r.c==='high').length,top=[...rows].sort((a,b)=>b.e-a.e)[0];
  $('#xsum').innerHTML=`<div><b>${hi} of 10</b><span>record sources rated high exposure</span></div><div><b>${esc(top.h.h)}</b><span>highest exposure (${fmt1(top.e)} of 9)</span></div><div><b>${['None','One or two','Three or four','Five or more'][E.b6(S)]}</b><span>is sent to Part 3, question B6</span></div>`;
  const col=c=>c==='high'?'#C2413A':c==='med'?'#D2A33A':'#3BA69A';
- $('#xpTable').innerHTML=`<thead><tr><th>Record source</th>${F_LAB.map(l=>`<th>${l}</th>`).join('')}<th>Exposure</th></tr></thead><tbody>${rows.map(({h,v,e,c})=>`<tr><td class="src0"><span class="lgbox">${h.logos.map(k=>logo(k)).join('')}</span><b>${esc(h.t)}${tested.has(h.k)?'<span class="tested">tested</span>':''}</b><small>${esc(h.h)}</small><details><summary>Why this rating</summary><p>${esc(h.why)}</p></details></td>${v.map((val,i)=>`<td data-l="${F_LAB[i]}"><div class="r3w"><div class="r3" role="radiogroup" aria-label="${esc(h.t)}: ${F_LAB[i]}">${[1,2,3].map(n=>`<button type="button" role="radio" class="v${n}" data-x="${h.k}" data-i="${i}" data-n="${n}" aria-checked="${val===n}" title="${esc(F_OPT[i][n-1])}">${n}</button>`).join('')}</div><small>${esc(F_OPT[i][val-1])}</small></div></td>`).join('')}<td data-l="Exposure"><div class="xsc"><div class="bar"><i style="width:${(e/9*100).toFixed(0)}%;background:${col(c)}"></i></div><b>${fmt1(e)}</b></div><span class="xcat ${c}">${c==='med'?'Medium':c[0].toUpperCase()+c.slice(1)}</span></td></tr>`).join('')}</tbody>`;
+ $('#xpTable').innerHTML=`<thead><tr><th>Record source</th>${F_LAB.map(l=>`<th>${l}</th>`).join('')}<th>Exposure</th></tr></thead><tbody>${rows.map(({h,v,e,c})=>`<tr><td class="src0"><span class="lgbox">${h.logos.map(k=>logo(k)).join('')}</span><b>${esc(h.t)}${tested.has(h.k)?'<span class="tested">tested</span>':''}</b><small>${esc(h.h)}</small><details><summary>Why this rating</summary><p>${esc(h.why)}</p></details></td>${v.map((val,i)=>`<td data-l="${F_LAB[i]}"><div class="r3w"><div class="r3" role="radiogroup" aria-label="${esc(h.t)}: ${F_LAB[i]}">${[1,2,3].map(n=>`<button type="button" role="radio" class="v${n}" data-x="${h.k}" data-i="${i}" data-n="${n}" aria-checked="${val===n}" title="${esc(F_OPT[i][n-1])}">${n}</button>`).join('')}</div><small>${esc(F_OPT[i][val-1])}</small></div></td>`).join('')}<td data-l="Exposure"><div class="xsc"><div class="bar"><i style="width:${(e/9*100).toFixed(0)}%;background:${col(c)}"></i></div><b>${fmt1(e)}</b></div><span class="xcat ${c}">${c==='med'?'Medium':c[0].toUpperCase()+c.slice(1)}</span>${fbHTML(h.k,v)}</td></tr>`).join('')}</tbody>`;
 }
 
 /* ---------- Part 3 ---------- */
@@ -2134,6 +2329,7 @@ root.addEventListener('click',e=>{
   S.preset=k;S.undo=null;S.handEdited=false;PRESETS[k].f(S);update();
   if(snap)toastUndo('Loaded “'+PRESETS[k].l+'”. Your own answers were replaced.',()=>{Object.assign(S,snap,{handEdited:true});update();toast('Your answers are back.')});
   else toast('Loaded: '+PRESETS[k].l);return}
+ const fbb=e.target.closest('[data-fb]');if(fbb){const k=fbb.dataset.fb,f=readFB(),fx=FBF[f.src[k].main];S.exp[k][fx[0]]=Math.min(3,S.exp[k][fx[0]]+1);S.fbApplied=Object.assign({},S.fbApplied,{[k]:f.at});S.preset='custom';update();toast('Rating raised from Tool 2’s findings. Every part has been updated.');return}
  const x=e.target.closest('[data-x]');if(x){S.exp[x.dataset.x][+x.dataset.i]=+x.dataset.n;S.preset='custom';update({keepQ:false});return}
  const qb=e.target.closest('[data-q]');if(qb&&!qb.disabled){const v=qb.dataset.a;S.ans[qb.dataset.q]=v==='dk'?'dk':+v;S.preset='custom';S.undo=null;S.handEdited=true;update({focus:qb.id});return}
  const sc=e.target.closest('[data-scr]');if(sc){S.screen=+sc.dataset.scr;S.handEdited=true;update();return}
@@ -2354,6 +2550,7 @@ root.querySelector('#sendBtn').addEventListener('click',send);
 
 // banner on Tool 2 when a hand-off exists
 function banner(){
+ if(window.T2)return;
  const v=document.getElementById('v-review');if(!v||!v.classList.contains('on'))return;
  let h=window.T1HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t1-handoff')||'null')}catch(e){}
  if(!h)return;const sh=v.querySelector('.sheet');if(!sh)return;let b=v.querySelector('.handoff');
@@ -2362,10 +2559,608 @@ function banner(){
 }
 window.addEventListener('hashchange',()=>setTimeout(banner,0));banner();
 // redraw when the tab opens
-window.addEventListener('hashchange',()=>{if(location.hash==='#assess')setTimeout(()=>T.update({keepCase:true}),0)});
+window.addEventListener('hashchange',()=>{if(location.hash==='#assess'||location.hash.startsWith('#t1-'))setTimeout(()=>T.update({keepCase:true}),0)});
 })();
 
 </script>
+<script>
+/* ===== Tool 2 · Review — data ===== */
+(function(){
+'use strict';
+if(!document.getElementById('v-review'))return;
+const B=(...n)=>n.map(i=>`<a class="src" href="#t2-sources">[B${i}]</a>`).join('');
+
+const SRC=[
+ [1,'Goldberg v. Kelly, 397 U.S. 254 (1970): a full hearing is required before welfare benefits are terminated.','https://supreme.justia.com/cases/federal/us/397/254'],
+ [2,'US Code of Federal Regulations, 42 CFR § 431.210: required content of a notice of adverse action (Medicaid).','https://www.law.cornell.edu/cfr/text/42/431.210'],
+ [3,'US Code of Federal Regulations, 42 CFR § 431.230: services maintained pending a hearing; recovery if the action is upheld.','https://www.law.cornell.edu/cfr/text/42/431.230'],
+ [4,'National Health Law Program. Medicaid continued benefits pending appeal and later recovery under § 431.230(b).','https://healthlaw.org/?p=3604'],
+ [5,'UK Department for Work and Pensions (Sep 2025). ESA statistics: Payment Pending Appeal for some decisions.','https://www.gov.uk/government/statistics/esa-outcomes-of-work-capability-assessments-including-mandatory-reconsiderations-and-appeals-september-2025/esa-work-capability-assessments-mandatory-reconsiderations-and-appeals-september-2025'],
+ [6,'Michigan Public (Dec 2016). State review: 93% of automated unemployment fraud findings were wrong.','https://www.michiganpublic.org/post/state-review-93-state-unemployment-fraud-findings-were-wrong'],
+ [7,'IEEE Spectrum. Michigan’s MiDAS: fraud accusations generated with no human review.','https://spectrum.ieee.org/michigans-midas-unemployment-system-algorithm-alchemy-that-created-lead-not-gold'],
+ [8,'European Data Protection Supervisor (Sep 2025). TechDispatch 2/2025: Human oversight of automated decision-making; automation bias.','https://www.edps.europa.eu/data-protection/our-work/publications/techdispatch/2025-09-23-techdispatch-22025-human-oversight-automated-making_en'],
+ [9,'European Data Protection Supervisor (May 2026). Checklist on human intervention in automated decision-making.','https://www.edps.europa.eu/system/files/2026-05/26-05-18_checklist-on-human-intervention-of-adm_en.pdf'],
+ [10,'DLA Piper (Jul 2026). Human oversight in automated decision-making: from policy language to operational control.','https://www.dlapiper.com/en/insights/publications/law-in-tech/2026/human-oversight-in-automated-decision-making'],
+ [11,'Royal Commission into the Robodebt Scheme (2023). Recommendation 17.1: a clear path for those affected to seek review.','https://robodebt.royalcommission.gov.au/node/10949'],
+ [12,'Saudi Personal Data Protection Law, Article 4(4): the right to request correcting, completing or updating personal data.','https://misa.gov.sa/app/uploads/2025/08/PersonalDataProtectionLaw.pdf'],
+ [13,'Bridge Michigan. Michigan’s 42-page benefits form (18,409 words) redesigned with Civilla.','https://www.bridgemi.com/public-sector/michigan-tames-18409-word-testament-bureaucracy-run-amok'],
+ [14,'Sabq. Citizen’s Account objections handled within 10 working days, at most 60.','https://sabq.org/article/rQIV7S3'],
+ [15,'Ajel. Financial objections within 3 months; back pay limited to five months.','https://ajel.sa/thehour/dmk52x674o'],
+ [16,'Ajel guide. Eligibility objections within 3 months; records must be corrected first.','https://ajel.sa/guide/citizen-account/objection'],
+ [17,'WIPO Lex. Law of the Board of Grievances (1428 AH), Article 13.','https://www.wipo.int/wipolex/en/text/498397'],
+ [18,'Al-Mowaten. Where declared income differs from official records, the official record is used.','https://www.almowaten.net/?p=2229693'],
+ [19,'IEEE Spectrum. Dutch childcare benefits: risk flags treated as proof by overwhelmed staff.','https://spectrum.ieee.org/artificial-intelligence-in-government'],
+ [20,'US Code of Federal Regulations, 42 CFR § 431.211: advance notice before the date of action.','https://www.law.cornell.edu/cfr/text/42/431.211']];
+
+/* agencies: checks, minutes per check, reply time (working days), Arabic names */
+const AG={
+ civil:{h:'Civil Affairs',ar:'الأحوال المدنية',rec:'civil status record',recAr:'السجل المدني',logos:['civil'],reply:5,
+  checks:['Civil event (death, marriage, divorce) and when it was registered','Household file: who is listed as head and as dependents','Deed or certificate supplied by the family']},
+ income:{h:'GOSI and HRSD government HR records',ar:'المؤسسة العامة للتأمينات الاجتماعية',rec:'wage record',recAr:'سجل الأجور',logos:['gosi','hrsd'],reply:7,
+  checks:['Wage record for the last three months','Employer’s report of contract start or end','What any unusual payment was (bonus, settlement, back pay)']},
+ rega:{h:'Real Estate General Authority',ar:'الهيئة العامة للعقار',rec:'property title record',recAr:'سجل الملكية العقارية',logos:['rega'],reply:10,
+  checks:['Title deed: share owned and how it was acquired','Whether the property is an undivided inheritance','Court or heirs’ documents']},
+ traffic:{h:'General Department of Traffic',ar:'الإدارة العامة للمرور',rec:'vehicle registration record',recAr:'سجل تسجيل المركبات',logos:['traffic'],reply:5,
+  checks:['Registered owner and since when','Any pending transfer or sale contract','Vehicle type and value band']},
+ banks:{h:'Banks and the Saudi Central Bank',ar:'البنوك والبنك المركزي السعودي',rec:'bank balance record',recAr:'سجل الأرصدة البنكية',logos:['sama'],reply:5,
+  checks:['Balance over the last three months','Source of any large deposit','Whether the money is already committed (purchase, debt, treatment)']},
+ edaa:{h:'Edaa (Securities Depository Center)',ar:'مركز إيداع الأوراق المالية (إيداع)',rec:'securities ownership record',recAr:'سجل ملكية الأوراق المالية',logos:['edaa'],reply:10,
+  checks:['Holdings listed in the person’s name','Whether the shares sit in an undivided estate','Estate or court documents']},
+ musaned:{h:'Musaned (HRSD)',ar:'منصة مساند',rec:'domestic worker contract',recAr:'عقد العمالة المنزلية',logos:['hrsd'],reply:3,
+  checks:['Contract status on Musaned','Worker’s final exit record','Date the contract should have ended']},
+ ejar:{h:'Ejar',ar:'منصة إيجار',rec:'rental contract record',recAr:'سجل عقود الإيجار',logos:['ejar'],reply:5,
+  checks:['Active leases where the person is the landlord','Who owned the property on the lease dates','Sale or lease-termination evidence']},
+ passports:{h:'General Directorate of Passports',ar:'المديرية العامة للجوازات',rec:'travel record',recAr:'سجل السفر',logos:['passports'],reply:3,
+  checks:['Exit and entry records for the last 12 months','Any exit or entry without a match','Purpose of travel (study, treatment, work)']},
+ shelter:{h:'Ministry of Interior and HRSD',ar:'وزارة الداخلية ووزارة الموارد البشرية',rec:'custody or care status record',recAr:'سجل حالة الإيواء أو الإيقاف',logos:['moi','hrsd'],reply:7,
+  checks:['Current status in the care or custody record','Release or discharge date','Current address and living situation']}};
+
+/* marks the evidence implies: X = contradicts the flag, C = supports the flag, U = unclear */
+const CASES=[
+ {id:'0412',n:'Noura',nAr:'نورة',t:'Widow with three children',place:'Jazan',m:{a:1,c:3},life:1,off:1,k:'civil',ch:'stop',amt:1850,after:0,truth:'error',et:'stale',age:1,
+  flag:'No eligible head of household: the listed head is deceased.',rec:'Head of household: Saleh (deceased). No other eligible applicant on file.',fam:'My husband died in April. I am now the head of the household.',
+  ev:[['Death registered on 12 April 2026.','X'],['Household file not updated: Saleh still listed as head.','X'],['Noura uploaded the death certificate and her family card request.','X']]},
+ {id:'0415',n:'Majid',nAr:'ماجد',t:'Laid-off shop worker, wife and two children',place:'Riyadh',m:{a:2,c:2},life:1,k:'income',ch:'stop',amt:1600,after:0,truth:'error',et:'stale',age:3,
+  flag:'Household income above the limit: wage of SAR 7,500 a month.',rec:'Wage record: SAR 7,500 in September, October and November.',fam:'I lost my job on 30 September. I have had no salary since.',
+  ev:[['Wage record shows SAR 7,500 for September, October and November.','C'],['Employer filed an end-of-service report on 3 November; not yet applied to the wage record.','X'],['No unusual payments.','U']]},
+ {id:'0418',n:'Fahad',nAr:'فهد',t:'Farming family with five children',place:'Hail',m:{a:2,c:5},k:'traffic',ch:'stop',amt:2200,after:0,truth:'error',et:'stale',age:6,
+  flag:'Assets above the limit: registered vehicle.',rec:'Registered owner of a 2009 pickup since 2019.',fam:'I sold the pickup to a neighbour in February.',
+  ev:[['Registered owner: Fahad, since 2019.','C'],['Sale contract dated 14 February 2026 uploaded by the family; the buyer never completed the transfer.','X'],['Pickup, 2009 model.','U']]},
+ {id:'0421',n:'Reem',nAr:'ريم',t:'Divorced mother of two',place:'Dammam',m:{a:1,c:2},life:1,k:'civil',ch:'stop',amt:1300,after:0,truth:'error',et:'stale',age:1,
+  flag:'Duplicate: applicant already listed as a dependent in another household.',rec:'Listed as a wife in her former husband’s household.',fam:'My divorce was finalised in court in September.',
+  ev:[['Divorce deed issued by the Dammam court on 2 September 2026.','X'],['Household file still lists Reem under her former husband.','C'],['Reem uploaded the divorce deed.','X']]},
+ {id:'0423',n:'Yousef’s family',nAr:'أسرة يوسف',t:'Family with a son back from a course abroad',place:'Madinah',m:{a:2,c:3},k:'passports',ch:'cut',amt:1750,after:1435,truth:'error',et:'wrong',age:1,
+  flag:'Dependent outside the Kingdom more than 90 days in 12 months.',rec:'Yousef: exit on 3 July 2026, no re-entry recorded.',fam:'Yousef came home on 15 August after a six-week course.',
+  ev:[['Re-entry on 15 August 2026 recorded under a renewed passport number.','X'],['One exit without a matched entry.','X'],['Training course, six weeks; certificate uploaded.','X']]},
+ {id:'0426',n:'Ibrahim and Haila',nAr:'إبراهيم وهيلة',t:'Retired couple in their seventies',place:'Al-Ahsa',m:{e:2},off:1,k:'rega',ch:'stop',amt:1100,after:0,truth:'error',et:'wrong',age:2,
+  flag:'Assets above the limit: real estate.',rec:'Owner of a house valued at SAR 900,000.',fam:'The house belongs to my late father’s nine heirs.',
+  ev:[['Deed shows a one-ninth share.','X'],['Property is an undivided inheritance among nine heirs.','X'],['Heirs have not divided the estate.','U']]},
+ {id:'0429',n:'Huda',nAr:'هدى',t:'Family whose domestic worker went home',place:'Makkah',m:{a:2,c:3},k:'musaned',ch:'stop',amt:1500,after:0,truth:'error',et:'stale',age:2,
+  flag:'Household employs a domestic worker.',rec:'Active domestic worker contract on Musaned.',fam:'Our worker left on final exit in July.',
+  ev:[['Contract still active on Musaned.','C'],['Final exit recorded on 20 July 2026.','X'],['Contract end date was 30 June 2026.','X']]},
+ {id:'0431',n:'Turki',nAr:'تركي',t:'Young couple with a newborn',place:'Tabuk',m:{a:2,c:1},k:'ejar',ch:'cut',amt:1250,after:650,truth:'error',et:'stale',age:5,
+  flag:'Rental income counted from an active lease.',rec:'Landlord on an active lease, SAR 2,500 a month.',fam:'I sold that flat in March.',
+  ev:[['Active lease lists Turki as the landlord.','C'],['Ownership passed to the buyer on 5 March 2026.','X'],['No lease termination recorded.','U']]},
+ {id:'0434',n:'Ahmad',nAr:'أحمد',t:'Man with a disability who lives alone',place:'Buraydah',m:{a:1,dis:1},k:'banks',ch:'stop',amt:950,after:0,truth:'error',et:'misread',age:3,
+  flag:'Savings above the limit.',rec:'Balance of SAR 68,000 on 1 October.',fam:'It was an insurance payout to replace my adapted car.',
+  ev:[['Balance SAR 68,000 on 1 October; SAR 4,200 on 1 November.','U'],['Deposit from an insurer, labelled “vehicle claim”.','X'],['Car dealer invoice dated 20 October.','X']]},
+ {id:'0436',n:'Faisal',nAr:'فيصل',t:'Young man who has left a state care home',place:'Abha',m:{a:1},life:1,off:1,k:'shelter',ch:'stop',amt:900,after:0,truth:'error',et:'stale',age:4,
+  flag:'Already supported: resident of a government care home.',rec:'Status: resident of a social-care home.',fam:'I moved into a shared flat in September.',
+  ev:[['Status record: resident of a social-care home.','C'],['Discharge recorded by the home on 1 September 2026, not yet sent on.','X'],['Lease in a shared flat since September.','X']]},
+ {id:'0438',n:'Sara',nAr:'سارة',t:'Contract teacher, husband and three children',place:'Najran',m:{a:2,c:3},k:'income',ch:'stop',amt:1450,after:0,truth:'error',et:'misread',age:4,
+  flag:'Household income above the limit in June.',rec:'Wage of SAR 21,600 in June.',fam:'June included my end-of-contract settlement.',
+  ev:[['June wage SAR 21,600; other months SAR 7,200.','C'],['Contract ended on 30 June 2026.','U'],['June includes an end-of-service settlement of SAR 14,400.','X']]},
+ {id:'0440',n:'Abdulrahman',nAr:'عبدالرحمن',t:'Retired official caring for a daughter with a disability',place:'Jeddah',m:{e:2,a:1,dis:1},k:'edaa',ch:'stop',amt:1350,after:0,truth:'error',et:'wrong',age:2,
+  flag:'Assets above the limit: listed shares.',rec:'Shares worth SAR 260,000 in his name.',fam:'They are my late father’s shares; the estate is not divided.',
+  ev:[['Shares worth SAR 260,000 listed in his name.','C'],['Shares inherited from his father; estate not divided.','X'],['Court case for the division is open.','X']]},
+ {id:'0443',n:'Nasser',nAr:'ناصر',t:'Father who started a well-paid job',place:'Riyadh',m:{a:2,c:2},k:'income',ch:'stop',amt:1200,after:0,truth:'correct',age:2,
+  flag:'Household income above the limit.',rec:'Wage of SAR 14,000 in October and November.',fam:'No response yet.',
+  ev:[['Wage SAR 14,000 for October and November.','C'],['Employer reported a contract start on 1 October 2026.','C'],['No unusual payments.','C']]},
+ {id:'0445',n:'Hamad',nAr:'حمد',t:'Family that bought a second home',place:'Khobar',m:{a:2,c:2},k:'rega',ch:'stop',amt:1000,after:0,truth:'correct',age:3,
+  flag:'Assets above the limit: second property.',rec:'Owner of a second house since September 2026.',fam:'It is an investment; we live in our first house.',
+  ev:[['Deed for a second house in his name since September 2026.','C'],['Bought, not inherited.','C'],['Sale contract matches the deed.','C']]},
+ {id:'0447',n:'Mona',nAr:'منى',t:'Family whose new car is above the limit',place:'Hafar Al-Batin',m:{a:2,c:2},k:'traffic',ch:'stop',amt:1400,after:0,truth:'correct',age:1,
+  flag:'Assets above the limit: registered vehicle.',rec:'New SUV registered to her husband in August 2026.',fam:'The car really belongs to our son.',
+  ev:[['Registered owner: Mona’s husband, since August 2026.','C'],['No transfer pending.','C'],['Value band above the asset limit.','C']]},
+ {id:'0449',n:'Bader’s family',nAr:'أسرة بدر',t:'Family whose son works abroad',place:'Yanbu',m:{a:2,c:2},k:'passports',ch:'cut',amt:1600,after:1310,truth:'correct',age:2,
+  flag:'Dependent outside the Kingdom more than 90 days in 12 months.',rec:'Son: exit on 2 February 2026, no re-entry.',fam:'He works in Dubai and visits for Eid.',
+  ev:[['Exit on 2 February 2026; no re-entry since.','C'],['No unmatched records.','C'],['Family confirms he works abroad.','C']]},
+ {id:'0451',n:'Khalid',nAr:'خالد',t:'Applicant who declared no income',place:'Al-Kharj',m:{a:2,c:3},k:'income',ch:'stop',amt:1300,after:0,truth:'fraud',age:1,sig:'fraud',
+  flag:'Declared income does not match the wage record.',rec:'Wage of SAR 9,000 a month since March 2026.',fam:'I have no income.',
+  ev:[['Wage SAR 9,000 a month since March 2026.','C'],['Employer is a company registered to his brother.','U'],['Salary and support are paid into the same account.','C']]},
+ {id:'0453',n:'Latifa',nAr:'لطيفة',t:'Woman whose records disagree',place:'Unaizah',m:{a:1,c:2},life:1,k:'civil',ch:'stop',amt:1250,after:0,truth:'conflict',age:4,sig:'conflict',
+  flag:'Records from two agencies disagree about the household.',rec:'Civil record: married. Wage record: husband’s salary counted in the household.',fam:'We separated in July; the divorce case is in court.',
+  ev:[['Marriage registered in 2024.','C'],['Divorce case filed in court; no deed yet.','U'],['Husband’s wage still counted in household income.','U']]},
+ {id:'0455',n:'Amal',nAr:'أمل',t:'Family that employs a driver',place:'Riyadh',m:{a:2,c:4},k:'musaned',ch:'stop',amt:1700,after:0,truth:'correct',age:5,
+  flag:'Household employs a domestic worker.',rec:'Active driver contract on Musaned.',fam:'We need the driver for school runs.',
+  ev:[['Contract active since 2025.','C'],['Driver is in the Kingdom; no exit.','C'],['Contract ends in 2027.','C']]},
+ {id:'0457',n:'Saeed',nAr:'سعيد',t:'Older man released from custody',place:'Najran',m:{e:1,a:1},life:1,off:1,k:'shelter',ch:'stop',amt:1000,after:0,truth:'error',et:'stale',age:1,
+  flag:'Head of household in custody.',rec:'Status: in custody.',fam:'I was released in October and live at home.',
+  ev:[['Status record: in custody.','C'],['Release order dated 10 October 2026.','X'],['Living at the family home with his wife.','X']]}];
+
+const RESEARCH=[
+ ['United States · Goldberg v. Kelly','The Supreme Court required a hearing before welfare is cut, because the family’s need outweighs the state’s interest in quick decisions.'+B(1),'Used in routing: hold before harm'],
+ ['US Medicaid rules','A notice must list what is changing, why, and the right to a hearing; benefits continue if the family appeals in time, and can be recovered if the cut was right.'+B(2,3,4),'Used in the notice builder and the “payment continues” rule'],
+ ['United Kingdom · Payment Pending Appeal','Some sickness benefit decisions keep paying while the person appeals.'+B(5),'Precedent for paying during review'],
+ ['Michigan · MiDAS','Fraud findings were generated with no human review; a state review found 93% were wrong.'+B(6,7),'Why every adverse flag is checked by a person'],
+ ['European Data Protection Supervisor','Automation bias: reviewers over-rely on the system. The 2026 checklist asks for training, decision logs and audit trails.'+B(8,9,10),'Used in the blind first look, equal reasons and the monitor'],
+ ['Saudi PDPL · Article 4','People may ask for their personal data to be corrected, completed or updated.'+B(12),'Legal basis for the correction request']];
+
+const ASSUME=[['Cases, names and amounts','20 fictional cases built from Tool 1’s households and six new ones','No real case data is used or available','—'],['Agency reply times','3 to 10 working days, by agency','No agency publishes response times for data queries','Each case’s checklist'],['Minutes per task','4 minutes per check, 5 to read a case, 6 for a notice, 8 for a correction request, 15 for an escalation','Not published; set so Tool 3 has a starting point','Shift summary'],['Protect-and-prioritise target','3 working days','A Tabayyun proposal for full stops in vulnerable households','Rules for this shift'],['Second-review sample','10% of decided cases','A Tabayyun proposal, in line with the EDPS checklist’s call for systemic review','Rules for this shift'],['Rubber-stamp warning','Agreeing with the system in 95% or more of at least five cases, or deciding in under a minute','Thresholds chosen by Tabayyun','Shift summary']];
+
+window.T2D={SRC,AG,CASES,RESEARCH,ASSUME,B};
+})();
+
+</script>
+<script>
+/* ===== Tool 2 · Review — engine ===== */
+(function(){
+'use strict';
+const D=window.T2D;if(!D)return;
+const {AG,CASES}=D;
+
+/* Saudi working week: Sunday–Thursday (Friday and Saturday off) */
+const day0=d=>{const x=new Date(d);x.setHours(0,0,0,0);return x};
+const isWork=d=>{const w=d.getDay();return w!==5&&w!==6};
+function addWD(d,n){const x=day0(d),s=n<0?-1:1;let k=Math.abs(n);while(k>0){x.setDate(x.getDate()+s);if(isWork(x))k--}return x}
+function wdBetween(a,b){a=day0(a);b=day0(b);if(+a===+b)return 0;const s=b>a?1:-1;let n=0;const x=new Date(a);while(+x!==+b){x.setDate(x.getDate()+s);if(isWork(x))n+=s}return n}
+const TODAY=day0(new Date());
+const fmtG=d=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+const fmtGl=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+function fmtH(d,ar){try{return new Intl.DateTimeFormat(ar?'ar-SA-u-ca-islamic-umalqura-nu-latn':'en-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d)}catch(e){return ''}}
+function fmtGar(d){try{return new Intl.DateTimeFormat('ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'}).format(d)}catch(e){return fmtGl(d)}}
+/* next payment on or after the 10th, at least 10 calendar days ahead (advance notice) */
+function nextPayDate(from){const min=new Date(day0(from));min.setDate(min.getDate()+10);const d=new Date(min.getFullYear(),min.getMonth(),10);if(d<min)d.setMonth(d.getMonth()+1);return d}
+const plusDays=(d,n)=>{const x=day0(d);x.setDate(x.getDate()+n);return x};
+
+/* hand-off from Tool 1 */
+function readHandoff(){let h=window.T1HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t1-handoff')||'null')}catch(e){}return h}
+function defaultExposure(){const o={};try{const T=window.T1D,E=window.T1E;T.HOLD.forEach(h=>o[h.k]=Math.round(E.expOf(h.v)*10)/10)}catch(e){}return o}
+
+const vul=c=>(c.m.c?1:0)+(c.m.e?1:0)+(c.m.dis?1:0)+(c.life?1:0)+(c.off?1:0);
+const NODISP=new Set(['0443','0445','0449','0455']);
+const flagDate=c=>addWD(TODAY,-c.age);
+
+/* routing: first rule that fits */
+const ROUTES=[
+ {k:'esc',t:'Escalate',d:'Possible fraud, or records from two agencies disagree',act:'A senior reviewer decides. Payment continues meanwhile.'},
+ {k:'pro',t:'Protect & prioritise',d:'Payment would stop completely, in a household with two or more vulnerability factors',act:'Held, payment continues, decided within the protect target.'},
+ {k:'rev',t:'Review first',d:'Level III or IV: any cut. Level I or II: only a full stop',act:'Held until a person decides; payment continues if the safeguard is on.'},
+ {k:'con',t:'Confirm with notice',d:'Anything else (a partial cut at Level I or II)',act:'Takes effect after at least 10 days’ notice; the family can object.'}];
+function route(c,R){
+ if(c.sig)return {r:ROUTES[0],i:0,target:R.rt,pay:true};
+ if(c.ch==='stop'&&vul(c)>=2)return {r:ROUTES[1],i:1,target:R.protectT,pay:true};
+ if(R.level>=3||c.ch==='stop')return {r:ROUTES[2],i:2,target:R.rt,pay:R.hold};
+ return {r:ROUTES[3],i:3,target:10,pay:false,notice:true};
+}
+function priority(c,R){
+ const share=c.ch==='stop'?1:(c.amt-c.after)/c.amt;
+ const harm=Math.round(share*35);
+ const v=Math.min(30,(c.m.c?8:0)+(c.m.e?8:0)+(c.m.dis?10:0)+(c.life?8:0)+(c.off?6:0));
+ const ex=R.exposure[c.k]!=null?R.exposure[c.k]:5;const exP=Math.round(ex/9*15);
+ const disp=NODISP.has(c.id)?0:10;
+ const rt=route(c,R),due=addWD(flagDate(c),rt.target),left=wdBetween(TODAY,due);
+ const tp=left<=2?10:left<=5?5:0;
+ const score=Math.min(100,harm+v+exP+disp+tp);
+ return {score,band:score>=70?'Urgent':score>=45?'High':'Standard',parts:[['Harm: share of payment cut',harm,35],['Vulnerability',v,30],['Record-source exposure (Tool 1)',exP,15],['Family disputes the record',disp,10],['Time pressure',tp,10]],due,left,rt};
+}
+function proposal(c,marks){
+ if(marks.some(m=>m==='X'))return 'cancel';
+ if(c.sig)return 'escalate';
+ if(marks.length===3&&marks.every(m=>m==='C'))return 'confirm';
+ return 'more';
+}
+const RIGHT={error:['cancel'],correct:['confirm'],fraud:['escalate'],conflict:['more','escalate']};
+function hash(s){let h=2166136261;for(const ch of s){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return ((h>>>0)%10000)/10000}
+const MIN={read:5,check:4,notice:6,corr:8,esc:15};
+function minutesFor(c,dec){return MIN.read+3*MIN.check+MIN.notice+(dec==='cancel'&&c.et!=='misread'?MIN.corr:0)+(dec==='escalate'?MIN.esc:0)}
+
+window.T2E={addWD,wdBetween,TODAY,fmtG,fmtGl,fmtH,fmtGar,nextPayDate,plusDays,readHandoff,defaultExposure,vul,flagDate,ROUTES,route,priority,proposal,RIGHT,hash,MIN,minutesFor,isWork};
+})();
+
+</script>
+<script>
+/* ===== Tool 2 · notices in English and Arabic ===== */
+(function(){
+'use strict';
+const D=window.T2D,E=window.T2E;if(!D||!E)return;
+const {AG}=D;
+const n0=v=>Math.round(v).toLocaleString('en-US');
+const ELEM=[['change','What changes, and from when'],['record','The exact record and the agency that holds it'],['rule','The rule applied'],['action','What the family can do, and by when'],['payment','Whether the payment continues'],['appeal','How to object and appeal (Board of Grievances)'],['help','How to get help, with the case number']];
+const WRONG={stale:['out of date','غير محدَّث'],wrong:['wrong','غير صحيح'],misread:['correct but was read the wrong way','صحيح لكنه فُسِّر بطريقة خاطئة']};
+
+function build(c,dec,ctx){
+ const a=AG[c.k],T=E.TODAY,eff=E.nextPayDate(T),obj=E.plusDays(T,90),more=E.addWD(T,10),corr=E.addWD(T,a.reply);
+ const G=d=>E.fmtGl(d),H=d=>E.fmtH(d,true)+' الموافق '+E.fmtGar(d);
+ const cut=c.ch==='cut',et=c.et||'stale';
+ let en=[],ar=[];
+ const help=[['help',`If you have questions, contact the Citizen’s Account program and quote case ${c.id}.`],['help',`للاستفسار، تواصل مع برنامج حساب المواطن واذكر رقم الحالة ${c.id}.`]];
+ if(dec==='cancel'){
+  en=[['change','We checked a change that the monthly eligibility check proposed to your Citizen’s Account payment. Your payment will not change.'],
+   ['record',`The check relied on your ${a.rec} held by ${a.h}. A reviewer found that this record is ${WRONG[et][0]}.`],
+   ['rule',et==='misread'?'The record is accurate, but it does not show income or assets that count under the program’s rules, so it does not need correcting.':`Eligibility is decided from official records, so we have asked ${a.h} to correct the record by ${G(corr)}.`],
+   ['payment',`Your payment of SAR ${n0(c.amt)} a month continues as usual.`],
+   ['action','You do not need to do anything now.'],
+   ['appeal','If you disagree with this decision, you can object through the Citizen’s Account portal within 90 days and appeal to the Board of Grievances.'],help[0]];
+  ar=[['change','راجعنا تغييرًا اقترحه التحقق الشهري على دعمك في حساب المواطن، ولن يتغيّر دعمك.'],
+   ['record',`اعتمد التحقق على ${a.recAr} لدى ${a.ar}، وتبيّن للمراجع أن هذا السجل ${WRONG[et][1]}.`],
+   ['rule',et==='misread'?'السجل صحيح، لكنه لا يُظهر دخلًا أو أصولًا تُحتسب وفق قواعد البرنامج، فلا حاجة إلى تصحيحه.':`تُحدَّد الأهلية بناءً على السجلات الرسمية، لذا طلبنا من ${a.ar} تصحيح السجل بحلول ${H(corr)}.`],
+   ['payment',`سيستمر صرف دعمك البالغ ${n0(c.amt)} ريال شهريًا كالمعتاد.`],
+   ['action','لا يلزمك القيام بأي إجراء الآن.'],
+   ['appeal','إذا لم توافق على هذا القرار، يمكنك الاعتراض عبر بوابة حساب المواطن خلال 90 يومًا، والتظلم أمام ديوان المظالم.'],help[1]];
+ }else if(dec==='confirm'){
+  en=[['change',cut?`Your Citizen’s Account payment will be reduced from SAR ${n0(c.amt)} to SAR ${n0(c.after)} a month, starting with the payment on ${G(eff)}.`:`Your Citizen’s Account payment will stop, starting with the payment on ${G(eff)}.`],
+   ['record',`This is based on your ${a.rec} held by ${a.h}. It shows: ${c.rec.replace(/\.$/,'')}.`],
+   ['rule',`Under the program’s rules, this affects your eligibility or the amount you receive. A reviewer checked the record before this decision.`],
+   ['payment',`Your current payment continues until ${G(eff)}.`],
+   ['action',`If you think the record is wrong, ask ${a.h} to correct it and send us the evidence through the portal by ${G(obj)}.`],
+   ['appeal','You can object through the Citizen’s Account portal within 90 days of this decision, and appeal to the Board of Grievances.'],help[0]];
+  ar=[['change',cut?`سيُخفَّض دعمك في حساب المواطن من ${n0(c.amt)} إلى ${n0(c.after)} ريال شهريًا، ابتداءً من دفعة ${H(eff)}.`:`سيتوقف صرف دعمك في حساب المواطن ابتداءً من دفعة ${H(eff)}.`],
+   ['record',`ويستند ذلك إلى ${a.recAr} لدى ${a.ar}.`],
+   ['rule','وبحسب قواعد البرنامج، يؤثر هذا السجل في أهليتك أو في مقدار دعمك، وقد راجعه موظف مختص قبل هذا القرار.'],
+   ['payment',`سيستمر صرف دعمك الحالي حتى ${H(eff)}.`],
+   ['action',`إذا كنت ترى أن السجل غير صحيح، فاطلب من ${a.ar} تصحيحه وأرسل إلينا ما يثبت ذلك عبر البوابة قبل ${H(obj)}.`],
+   ['appeal','يمكنك الاعتراض عبر بوابة حساب المواطن خلال 90 يومًا من هذا القرار، والتظلم أمام ديوان المظالم.'],help[1]];
+ }else if(dec==='more'){
+  const docs=(ctx&&ctx.docs&&ctx.docs.length)?ctx.docs.join('; '):'documents that show your current situation';
+  en=[['change','We have not changed your Citizen’s Account payment.'],
+   ['record',`The monthly check questioned your ${a.rec} held by ${a.h}, and we need more evidence before we decide.`],
+   ['action',`Please send evidence about: ${docs}, through the Citizen’s Account portal by ${G(more)}.`],
+   ['payment',`Your payment of SAR ${n0(c.amt)} continues while we wait.`],
+   ['rule','Eligibility is decided from official records, and a reviewer will look at what you send before making any change.'],
+   ['appeal','If we later decide to change your payment, you will be told first, and you can object within 90 days and appeal to the Board of Grievances.'],help[0]];
+  ar=[['change','لم نغيّر دعمك في حساب المواطن.'],
+   ['record',`أثار التحقق الشهري تساؤلًا حول ${a.recAr} لدى ${a.ar}، ونحتاج إلى مستندات إضافية قبل اتخاذ القرار.`],
+   ['action',`يرجى إرسال المستندات التي توضح وضعك الحالي عبر بوابة حساب المواطن قبل ${H(more)}.`],
+   ['payment',`سيستمر صرف دعمك البالغ ${n0(c.amt)} ريال خلال فترة الانتظار.`],
+   ['rule','تُحدَّد الأهلية بناءً على السجلات الرسمية، وسيطّلع موظف مختص على ما ترسله قبل أي تغيير.'],
+   ['appeal','إذا قررنا لاحقًا تغيير دعمك فسنبلغك أولًا، ويمكنك الاعتراض خلال 90 يومًا والتظلم أمام ديوان المظالم.'],help[1]];
+ }else{
+  const fr=c.sig==='fraud';
+  en=[['change','We have not changed your Citizen’s Account payment.'],
+   ['record',fr?`What you declared does not match your ${a.rec} held by ${a.h}, so a senior reviewer will look at your case.`:`Records held by ${a.h} and another agency do not match, so a senior reviewer will look at your case.`],
+   ['payment','Your payment continues while the review takes place.'],
+   ['action',`We may ask you for documents. Please reply by the date we give you, which will be at least 10 working days after we ask.`],
+   ['rule','No change will be made without a decision by a person, explained to you in writing.'],
+   ['appeal','If your payment is changed, you can object within 90 days and appeal to the Board of Grievances.'],help[0]];
+  ar=[['change','لم نغيّر دعمك في حساب المواطن.'],
+   ['record',fr?`تبيّن وجود اختلاف بين ما أقررت به وما يظهر في ${a.recAr} لدى ${a.ar}، لذا سيراجع حالتك مراجع أول.`:`تبيّن أن السجلات لدى ${a.ar} وجهة أخرى غير متطابقة، لذا سيراجع حالتك مراجع أول.`],
+   ['payment','سيستمر صرف دعمك خلال المراجعة.'],
+   ['action','قد نطلب منك مستندات، فيرجى الرد قبل الموعد الذي نحدده، ولن يقل عن 10 أيام عمل من تاريخ الطلب.'],
+   ['rule','لن يُجرى أي تغيير دون قرار من موظف مختص يُشرح لك كتابيًا.'],
+   ['appeal','إذا تغيّر دعمك، يمكنك الاعتراض خلال 90 يومًا والتظلم أمام ديوان المظالم.'],help[1]];
+ }
+ const head={en:{to:`To: ${c.n}`,sub:`Citizen’s Account · Case ${c.id}`,date:`Date: ${E.fmtGl(T)} (${E.fmtH(T,false)})`,greet:`Dear ${c.n},`},
+  ar:{to:`إلى: ${c.nAr}`,sub:`حساب المواطن · الحالة رقم ${c.id}`,date:`التاريخ: ${E.fmtH(T,true)} الموافق ${E.fmtGar(T)}`,greet:'السلام عليكم ورحمة الله وبركاته،'}};
+ const text=en.map(x=>x[1]).join(' ');
+ const sents=(text.match(/[^.!?]+[.!?]+/g)||[text]).map(x=>x.trim()).filter(Boolean),words=text.split(/\s+/).filter(Boolean).length;
+ const lens=sents.map(s=>s.split(/\s+/).length);
+ const metrics={words,sents:sents.length,avg:Math.round(words/sents.length*10)/10,longest:Math.max(...lens),mins:Math.max(1,Math.round(words/200))};
+ const sc=t=>(t.match(/[^.!?]+[.!?]+/g)||[t]).length,starts=[];let acc=0;en.forEach(x=>{starts.push(acc+1);acc+=sc(x[1])});
+ const present=ELEM.map(e=>{const i=en.findIndex(x=>x[0]===e[0]);return {k:e[0],t:e[1],n:i<0?0:starts[i]}});
+ return {en,ar,head,metrics,present,dates:{eff,obj,more,corr}};
+}
+window.T2N={build,ELEM};
+})();
+
+</script>
+<script>
+/* ===== Tool 2 · Review — interface ===== */
+(function(){
+'use strict';
+const D=window.T2D,E=window.T2E,N=window.T2N;if(!D||!E||!N)return;
+const root=document.getElementById('v-review');
+const {AG,CASES,SRC,RESEARCH,ASSUME,B}=D;
+const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const logo=k=>window.TABX&&window.TABX.logoImg?window.TABX.logoImg(k):'';
+const n0=v=>Math.round(v).toLocaleString('en-US');
+const M=v=>window.moneyHTML?window.moneyHTML(v,true):'SAR '+n0(v);
+const pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+const byId=id=>CASES.find(c=>c.id===id);
+const DEC={cancel:'Cancel the cut and correct the record',confirm:'Confirm the cut',more:'Ask the family for more evidence (keep holding)',escalate:'Escalate to a senior reviewer'};
+const DECS={cancel:'Cut cancelled',confirm:'Cut confirmed',more:'More evidence requested',escalate:'Escalated'};
+const LV=['','I','II','III','IV'];
+function toast(t){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)}
+
+/* ---------- state ---------- */
+function rulesFromHandoff(){const h=E.readHandoff();
+ return {from:h?'tool1':'default',name:h?h.name:'Citizen’s Account eligibility engine',level:h?(h.critical?4:h.level):4,rt:h&&h.reviewTarget?h.reviewTarget:10,hold:h&&h.safeguards?h.safeguards.hold!==false:true,protectT:3,sample:.1,exposure:(h&&h.exposure)||E.defaultExposure(),at:h?h.at:null}}
+const blankCase=()=>({marks:[null,null,null],looked:[0,0,0],view:null,revealed:false,dec:null,reason:'',secs:0,sent:false,corr:0,log:[],demo:false});
+function fresh(){return {v:1,R:rulesFromHandoff(),cs:Object.fromEntries(CASES.map(c=>[c.id,blankCase()])),sel:null,step:1,filter:'todo',seed:1448}}
+let S=fresh();
+try{const raw=localStorage.getItem('tab-t2');if(raw){const o=JSON.parse(raw);if(o&&o.v===1&&o.cs){S=Object.assign(fresh(),o);CASES.forEach(c=>{if(!S.cs[c.id])S.cs[c.id]=blankCase()})}}}catch(e){}
+function save(){try{localStorage.setItem('tab-t2',JSON.stringify(S))}catch(e){}}
+let activeAt=null;
+const log=(id,e)=>{S.cs[id].log.push({t:Date.now(),e})};
+
+/* ---------- derived ---------- */
+function P(c){return E.priority(c,S.R)}
+function sorted(){return CASES.map(c=>({c,p:P(c),s:S.cs[c.id]})).sort((a,b)=>(!!a.s.dec-!!b.s.dec)||(b.p.score-a.p.score)||(a.p.left-b.p.left))}
+function stats(){
+ const all=CASES.map(c=>({c,s:S.cs[c.id],p:P(c)})),dec=all.filter(x=>x.s.dec);
+ const agree=dec.filter(x=>x.s.dec==='confirm').length,fast=dec.filter(x=>x.s.secs>0&&x.s.secs<60&&!x.s.demo).length;
+ const secs=dec.filter(x=>!x.s.demo&&x.s.secs>0).map(x=>x.s.secs).sort((a,b)=>a-b);
+ const med=secs.length?secs[Math.floor(secs.length/2)]:0;
+ const sample=dec.filter(x=>E.hash(x.c.id+'|'+S.seed)<S.R.sample);
+ const agreeRate=dec.length?agree/dec.length:0;
+ const warn=[];if(dec.length>=5&&agreeRate>=.95)warn.push('Agreeing with the system in '+Math.round(agreeRate*100)+'% of decisions');if(fast>=2)warn.push(pl(fast,'decision')+' made in under a minute');
+ return {all,dec,agree,agreeRate,fast,med,sample,warn};
+}
+
+/* ---------- static: nav, research, sources ---------- */
+const PARTS=[['t2-rules','Rules'],['t2-console','Case queue'],['t2-summary','Shift summary']];
+$('#t2nav').innerHTML=PARTS.map((p,i)=>`<button type="button" data-go2="${p[0]}">${i?`<b>${i}</b>`:''}${p[1]}</button>`).join('');
+$('#t2research').innerHTML=RESEARCH.map(r=>`<div><b>${r[0]}</b><span>${r[1]}</span><em>${r[2]}</em></div>`).join('');
+$('#t2src').innerHTML=SRC.map(s=>`<li value="${s[0]}"><b>B${s[0]}.</b> ${esc(s[1])} <a href="${s[2]}" target="_blank" rel="noopener">Link</a></li>`).join('');$('#t2src').style.listStyle='none';
+$('#t2assume').innerHTML=`<thead><tr><th>Setting</th><th>What we used</th><th>Why it is an assumption</th><th>Where it is used</th></tr></thead><tbody>${ASSUME.map(a=>`<tr><td data-l="Setting"><b>${a[0]}</b></td><td data-l="What we used">${a[1]}</td><td data-l="Why">${a[2]}</td><td data-l="Where">${a[3]}</td></tr>`).join('')}</tbody>`;
+
+/* ---------- rules ---------- */
+const sel=(id,cur,opts)=>`<select id="${id}">${opts.map(o=>`<option value="${o[0]}"${String(o[0])===String(cur)?' selected':''}>${o[1]}</option>`).join('')}</select>`;
+function renderRules(){
+ const R=S.R;
+ $('#t2handoff').innerHTML=R.from==='tool1'?`<b>Received from Tool 1</b>${R.at?' ('+esc(new Date(R.at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))+')':''}: ${esc(R.name)}, Level ${LV[R.level]}. Review target ${R.rt} working days; payment during review ${R.hold?'continues':'stops'}.`:`<b>No Tool 1 result received yet.</b> Using the Citizen’s Account as assessed by Tool 1: Level IV, review target 10 working days, payment continues during review. <a href="#assess">Open Tool 1</a> and press “Send to Tool 2” to use your own assessment.`;
+ $('#t2set').innerHTML=`<label>Level from Tool 1 ${sel('r-level',R.level,[[4,'Level IV'],[3,'Level III'],[2,'Level II'],[1,'Level I']])}</label>
+  <label>Review target ${sel('r-rt',R.rt,[[5,'5 working days'],[10,'10 working days'],[15,'15 working days'],[20,'20 working days']])}</label>
+  <label>Protect target ${sel('r-pt',R.protectT,[[2,'2 working days'],[3,'3 working days'],[5,'5 working days']])}</label>
+  <label>Payment during review ${sel('r-hold',R.hold?1:0,[[1,'Continues'],[0,'Stops']])}</label>
+  <label>Second-review sample ${sel('r-sample',R.sample,[[.05,'5% of decisions'],[.1,'10% of decisions'],[.2,'20% of decisions']])}</label>`;
+ const cnt=[0,0,0,0];CASES.forEach(c=>cnt[E.route(c,R).i]++);
+ $('#t2routes').innerHTML=`<thead><tr><th>Order</th><th>Route</th><th>When it applies</th><th>What happens</th><th class="r">Cases now</th></tr></thead><tbody>${E.ROUTES.map((r,i)=>`<tr><td data-l="Order">${i+1}</td><td data-l="Route"><span class="rchip ${r.k}">${r.t}</span></td><td data-l="When it applies">${r.d}${i===3?' '+B(20):i===2?' '+B(1):''}</td><td data-l="What happens">${i===2&&!R.hold?'Held until a person decides, but the payment stops meanwhile (safeguard off in Tool 1).':r.act}${i<3?' '+B(3,5):''}</td><td data-l="Cases now" class="r"><b>${cnt[i]}</b></td></tr>`).join('')}</tbody>`;
+}
+
+/* ---------- queue ---------- */
+const FIL=[['todo','To do'],['all','All 20'],['done','Decided'],['pro','Protect'],['esc','Escalate']];
+const mem=c=>[c.m.a?pl(c.m.a,'adult'):'',c.m.e?(c.m.e===1?'1 older adult':c.m.e+' older adults'):'',c.m.c?pl(c.m.c,'child').replace('childs','children'):'',c.m.dis?'disability':''].filter(Boolean).join(' · ');
+function dueTxt(p){return p.left<0?`${pl(-p.left,'working day')} overdue`:p.left===0?'due today':`${pl(p.left,'working day')} left`}
+function renderQueue(){
+ const L=sorted(),done=L.filter(x=>x.s.dec).length;
+ $('#cqcount').textContent=`${done} of ${CASES.length} decided`;
+ $('#cqfilter').innerHTML=FIL.map(f=>`<button type="button" class="chip" data-f2="${f[0]}" aria-pressed="${S.filter===f[0]}">${f[1]}</button>`).join('');
+ const vis=L.filter(x=>S.filter==='all'||(S.filter==='todo'&&!x.s.dec)||(S.filter==='done'&&x.s.dec)||(S.filter===x.p.rt.r.k));
+ $('#cqlist').innerHTML=vis.map(({c,p,s})=>`<button type="button" class="cqi${s.dec?' done':''}" data-case="${c.id}" aria-pressed="${S.sel===c.id}">
+  <span class="pr ${p.band.toLowerCase()}" title="Priority score">${p.score}</span>
+  <span class="cqb"><b>${esc(c.n)}</b><small>${esc(c.place)} · ${esc(AG[c.k].h.split(' (')[0])}</small><span class="cqm"><span class="rchip ${p.rt.r.k}">${p.rt.r.t}</span>${s.dec?`<span class="okd">✓ ${DECS[s.dec]}</span>`:`<span class="due${p.left<=2?' soon':''}">${dueTxt(p)}</span>`}</span></span></button>`).join('')||'<p class="note" style="padding:8px">Nothing here. Choose another filter.</p>';
+}
+
+/* ---------- case workspace ---------- */
+function stepsBar(c,s){const ok2=s.marks.every(m=>m)&&s.view,ok3=!!s.dec;
+ return `<div class="steps" role="tablist">${[[1,'Check',true],[2,'Decide',ok2],[3,'Notify',ok3]].map(x=>`<button type="button" role="tab" data-step="${x[0]}" aria-selected="${S.step===x[0]}"${x[2]?'':' disabled'}><b>${x[0]}</b>${x[1]}${x[0]===1&&ok2?' ✓':x[0]===2&&ok3?' ✓':x[0]===3&&s.sent?' ✓':''}</button>`).join('')}</div>`}
+function renderCase(){
+ const box=$('#cw');
+ if(!S.sel){const top=sorted().find(x=>!x.s.dec);box.innerHTML=`<div class="cwempty"><h3>Pick a case to start</h3><p class="muted">Cases are ordered by priority: who would be hurt most, and how soon. ${top?`The top case now is <b>${esc(top.c.n)}</b> (${top.p.score}).`:''}</p>${top?`<button class="btn dark" type="button" data-case="${top.c.id}">Open the top case</button>`:''}<p class="note" style="margin-top:14px">Short on time? <button type="button" class="linkbtn" id="demoFill">Fill the rest of the shift with a model reviewer</button> to see the summary. Those cases are marked as demo.</p></div>`;return}
+ const c=byId(S.sel),s=S.cs[c.id],p=P(c),a=AG[c.k],R=S.R;
+ const smp=s.dec&&E.hash(c.id+'|'+S.seed)<R.sample;
+ const head=`<div class="cwhead"><div><span class="note">Case ${c.id} · flagged ${E.fmtG(E.flagDate(c))}</span><h3>${esc(c.n)} <span class="muted" style="font-weight:500;font-size:16px">· ${esc(c.t)}</span></h3><div class="meta">${esc(c.place)} · ${mem(c)}${c.life?' · recent life change':''}${c.off?' · rarely online':''}</div></div><span class="lgbox">${a.logos.map(logo).join('')}</span></div>
+ <div class="cwbadges"><span class="badge pr ${p.band.toLowerCase()}">Priority ${p.score} · ${p.band}</span><span class="badge"><span class="rchip ${p.rt.r.k}">${p.rt.r.t}</span> rule ${p.rt.i+1}</span><span class="badge due${p.left<=2?' soon':''}">Due ${E.fmtG(p.due)} · ${esc(E.fmtH(p.due,false))} · ${dueTxt(p)}</span></div>
+ <div class="flagbox"><div><span class="k">System flag</span><b>${esc(c.flag)}</b><span>Proposed change: ${c.ch==='stop'?`payment stops (${M(c.amt)} → ${M(0)})`:`payment cut from ${M(c.amt)} to ${M(c.after)}`}, from the next cycle.</span></div><div class="paynow ${p.rt.pay?'on':'off'}">${p.rt.pay?(p.rt.r.k==='con'?'Payment continues until the notice period ends':'Payment continues during review'):'Payment stops during review'}</div></div>
+ <details class="why2"><summary>Why priority ${p.score}?</summary><table class="mini">${p.parts.map(x=>`<tr><td>${x[0]}</td><td class="r"><b>${x[1]}</b> / ${x[2]}</td></tr>`).join('')}</table></details>`;
+ let body='';
+ if(S.step===1){
+  body=`<div class="two2"><div class="rbox rec"><span class="k">What the record says</span><p>${esc(c.rec)}</p><small>${esc(a.h)}</small></div><div class="rbox fam"><span class="k">What the family says</span><p>${esc(c.fam)}</p><small>Declared in the portal</small></div></div>
+  <h4 class="sh">Check the record with its source <span class="note">· ${esc(a.h)} usually answers a written query in about ${a.reply} working days <span class="assume">Our estimate</span></span></h4>
+  <ol class="chk">${a.checks.map((t,i)=>`<li class="${s.marks[i]?'marked':''}"><div class="ct"><b>${i+1}. ${esc(t)}</b>${s.looked[i]?`<p class="evi">${esc(c.ev[i][0])}</p>`:`<button type="button" class="btn line sm" data-look="${i}">Look up</button>`}</div>
+   ${s.looked[i]?`<div class="mk" role="radiogroup" aria-label="Check ${i+1}">${[['C','Supports the flag'],['X','Contradicts the flag'],['U','Unclear']].map(m=>`<button type="button" role="radio" class="opt m${m[0]}" data-mark="${i}" data-v="${m[0]}" aria-checked="${s.marks[i]===m[0]}">${m[1]}</button>`).join('')}</div>`:''}</li>`).join('')}</ol>
+  <div class="yourview"><b>Your view, before you see the system’s recommendation</b><div class="opts" role="radiogroup">${[['wrong','The record looks wrong'],['right','The record looks right'],['unsure','Not sure yet']].map(v=>`<button type="button" role="radio" class="opt" data-view="${v[0]}" aria-checked="${s.view===v[0]}">${v[1]}</button>`).join('')}</div>
+   <p class="note">The recommendation stays hidden until you record a view, so the computer’s answer does not anchor yours.${B(8,9)}</p></div>
+  <div class="qnav"><span></span><button class="btn dark" type="button" data-step="2"${s.marks.every(m=>m)&&s.view?'':' disabled'}>Continue to decide →</button></div>`;
+ }else if(S.step===2){
+  const prop=E.proposal(c,s.marks),agreeV=s.view==='right';
+  const xs=s.marks.map((m,i)=>m==='X'?i+1:0).filter(Boolean);
+  body=`<div class="reveal2"><div><span class="k">System recommendation</span><b>Apply the ${c.ch==='stop'?'stop':'cut'}</b><span>The system always recommends the change it flagged.</span></div><div><span class="k">Your checks suggest</span><b>${DEC[prop]}</b><span>${xs.length?`${xs.length===1?'Check':'Checks'} ${xs.join(' and ')} contradict${xs.length===1?'s':''} the flag.`:prop==='confirm'?'All three checks support the flag.':prop==='escalate'?'This case is on the escalation route.':'At least one check is unclear.'}</span></div><div><span class="k">Your view</span><b>${{wrong:'The record looks wrong',right:'The record looks right',unsure:'Not sure yet'}[s.view]}</b><span>${agreeV?'Agrees with the system.':'Differs from the system.'}</span></div></div>
+  <h4 class="sh">Your decision</h4>
+  <div class="decs" role="radiogroup">${Object.keys(DEC).map(k=>`<button type="button" role="radio" class="dec" data-dec="${k}" aria-checked="${(s.pending||s.dec)===k}"><b>${DEC[k]}</b><small>${k===prop?'Matches your checks':''}</small></button>`).join('')}</div>
+  <label class="reason"><span><b>Reason</b> · required for every decision, whether you agree with the system or not${B(10)}</span><textarea id="reasonIn" rows="3" placeholder="For example: the employer reported the contract end on 3 November; the wage record has not caught up.">${esc(s.reason)}</textarea><small id="reasonCount">${s.reason.length} / 20 characters minimum</small></label>
+  <div class="qnav"><button class="btn line sm" type="button" data-step="1">← Back to checks</button><button class="btn dark" type="button" id="recordDec">${s.dec?'Update decision':'Record decision'}</button></div>`;
+ }else{
+  const ctx={docs:s.marks.map((m,i)=>m==='U'?a.checks[i].toLowerCase():null).filter(Boolean)};
+  const nt=N.build(c,s.dec,ctx);
+  const corrCard=s.dec==='cancel'?(c.et==='misread'?`<div class="corr"><h4>Rule note to the policy team</h4><p>The record from ${esc(a.h)} is accurate, but the eligibility rule read it the wrong way (${esc(c.flag.toLowerCase())}). No correction is needed at the source; the rule should be reviewed so one-off payments are not counted as regular income or savings.</p></div>`:corrHTML(c,s,a,nt)):'';
+  body=`<div class="secondrev ${smp?'on':''}">${smp?secondHTML(c,s):''}</div>
+  <div class="notice2"><div class="nhead"><b>Notice to the family</b><span class="note">${DECS[s.dec]} · Arabic and English</span></div>
+   <div class="ncols"><article lang="ar" dir="rtl" class="nar"><p class="nm">${esc(nt.head.ar.to)}<br>${esc(nt.head.ar.sub)}<br>${esc(nt.head.ar.date)}</p><p>${esc(nt.head.ar.greet)}</p><p>${nt.ar.map(x=>esc(x[1])).join(' ')}</p><p>برنامج حساب المواطن</p></article>
+   <article lang="en" class="nen"><p class="nm">${esc(nt.head.en.to)}<br>${esc(nt.head.en.sub)}<br>${esc(nt.head.en.date)}</p><p>${esc(nt.head.en.greet)}</p><p>${nt.en.map(x=>esc(x[1])).join(' ')}</p><p>Citizen’s Account program</p></article></div>
+   <div class="nchk"><div><b>Required contents</b>${B(2,1)}<ul>${nt.present.map(e=>`<li class="${e.n?'ok':'no'}">${e.n?'✓':'✕'} ${e.t}${e.n?` <small>sentence ${e.n}</small>`:''}</li>`).join('')}</ul></div>
+   <div><b>Plain-language check</b>${B(13)}<ul><li>${nt.metrics.words} words, ${nt.metrics.sents} sentences</li><li class="${nt.metrics.avg<=20?'ok':'no'}">${nt.metrics.avg<=20?'✓':'!'} ${nt.metrics.avg} words per sentence on average (target 20 or fewer)</li><li class="${nt.metrics.longest<=30?'ok':'no'}">${nt.metrics.longest<=30?'✓':'!'} Longest sentence ${nt.metrics.longest} words (target 30 or fewer)</li><li>About ${nt.metrics.mins} minute to read</li></ul></div></div>
+   <div class="qnav"><button class="btn line sm" type="button" data-step="2">← Change decision</button><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn line sm" type="button" id="caseFile">Download case file (PDF)</button><button class="btn ${s.sent?'line':'dark'} sm" type="button" id="sendNotice">${s.sent?'✓ Notice sent':'Mark notice as sent'}</button></span></div></div>
+  ${corrCard}
+  <div class="qnav" style="margin-top:16px"><span></span><button class="btn" type="button" id="nextCase">Next case →</button></div>`;
+ }
+ box.innerHTML=head+stepsBar(c,s)+`<div class="stepbody">${body}</div><details class="logd"><summary>Case log · ${s.log.length} entries</summary><ol>${s.log.map(l=>`<li><time>${new Date(l.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}</time> ${esc(l.e)}</li>`).join('')}</ol></details>`;
+}
+const CST=['Drafted','Sent through the National Information Center','Acknowledged by the record holder','Record corrected'];
+function corrHTML(c,s,a,nt){
+ const evid=c.ev.filter(e=>e[1]==='X').map(e=>e[0]);
+ return `<div class="corr"><h4>Data correction request <span lang="ar" dir="rtl" style="font-weight:600">· طلب تصحيح بيانات</span></h4>
+ <dl><dt>Case</dt><dd>${c.id}</dd><dt>To</dt><dd>${esc(a.h)}</dd><dt>Route</dt><dd>Through SDAIA’s National Information Center <span class="prop">Proposed</span></dd><dt>Legal basis</dt><dd>PDPL Article 4(4): the right to have personal data corrected, completed or updated${B(12)}</dd><dt>Record</dt><dd>${esc(a.rec[0].toUpperCase()+a.rec.slice(1))}</dd><dt>Shown now</dt><dd>${esc(c.rec)}</dd><dt>Evidence</dt><dd><ul>${evid.map(e=>`<li>${esc(e)}</li>`).join('')}</ul></dd><dt>Correction asked for</dt><dd>Update the record to match the evidence above. The family’s statement: “${esc(c.fam)}”</dd><dt>Reply requested by</dt><dd>${E.fmtGl(nt.dates.corr)} · ${esc(E.fmtH(nt.dates.corr,false))}</dd></dl>
+ <div class="ctrack">${CST.map((t,i)=>`<span class="${s.corr>=i?'on':''}">${i+1}. ${t}</span>`).join('')}</div>
+ ${s.corr<3?`<button class="btn line sm" type="button" id="corrNext">Mark: ${CST[s.corr+1]}</button>`:'<p class="note">Closed. The next monthly check will read the corrected record.</p>'}</div>`}
+function secondHTML(c,s){const ok=E.RIGHT[c.truth].includes(s.dec);
+ return `<b>Picked for second review</b> (random ${Math.round(S.R.sample*100)}% sample)${B(9)}: ${ok?'the second reviewer <span class="okt">agrees</span> with your decision.':`the second reviewer <span class="not">disagrees</span>: they would ${E.RIGHT[c.truth].map(d=>DEC[d].toLowerCase()).join(' or ')}.`}`}
+
+/* ---------- summary ---------- */
+function renderSummary(){
+ const st=stats(),R=S.R,n=CASES.length,dd=st.dec.length;
+ const byDec=k=>st.dec.filter(x=>x.s.dec===k).length;
+ const routes=E.ROUTES.map((r,i)=>({r,all:st.all.filter(x=>x.p.rt.i===i),dec:st.dec.filter(x=>x.p.rt.i===i)}));
+ const srcs=Object.keys(AG).map(k=>{const all=st.all.filter(x=>x.c.k===k),dec=st.dec.filter(x=>x.c.k===k),wrong=dec.filter(x=>x.s.dec==='cancel');
+  const types={};wrong.forEach(x=>{const t=x.c.et||'stale';types[t]=(types[t]||0)+1});const main=Object.entries(types).sort((a,b)=>b[1]-a[1])[0];
+  return {k,a:AG[k],all:all.length,dec:dec.length,wrong:wrong.length,main:main?main[0]:null}}).filter(x=>x.all);
+ const TYPE={stale:'Out of date',wrong:'Wrong',misread:'Read the wrong way'};
+ const mins=st.dec.reduce((s,x)=>s+E.minutesFor(x.c,x.s.dec),0);
+ const smp=st.sample;
+ $('#t2-summary').innerHTML=`<h2>Shift summary</h2>
+ <p class="lede">${dd?`${dd} of ${n} cases decided${st.dec.some(x=>x.s.demo)?` (${st.dec.filter(x=>x.s.demo).length} by the model reviewer, marked as demo)`:''}.`:'No decisions yet. Work through a few cases, or fill the shift with the model reviewer to see a full summary.'} ${dd<n?`<button type="button" class="linkbtn" id="demoFill2">Fill the rest with the model reviewer</button>`:''}</p>
+ <div class="btot"><div><b>${dd} / ${n}</b><span>cases decided</span></div><div><b>${dd?Math.round(byDec('cancel')/dd*100):0}%</b><span>of decided flags were wrong and cancelled (${byDec('cancel')})</span></div><div><b>${dd?Math.round(st.agreeRate*100):0}%</b><span>agreement with the system’s recommendation</span></div><div><b>${dd?Math.round(mins/dd):0} min</b><span>average work per case (time model) · ${st.med?Math.round(st.med)+' s median in practice':'no timed cases yet'}</span></div></div>
+ <div class="mon ${st.warn.length?'warn':'ok'}"><div><span class="k">Rubber-stamp monitor</span>${B(8,10)}<b>${st.warn.length?'Check this reviewer’s decisions':'No warning signs'}</b><span>${st.warn.length?st.warn.join('; ')+'.':'The blind first look is enforced on every case, every decision has a written reason, and agreement with the system is below 95%.'}</span></div>
+  <div class="agbar" role="img" aria-label="Agreement rate ${Math.round(st.agreeRate*100)} percent, warning line at 95 percent"><i style="width:${Math.round(st.agreeRate*100)}%"></i><u style="left:95%"></u><span>${Math.round(st.agreeRate*100)}% agree · warning at 95%</span></div></div>
+ <div class="sum2"><div><h3>Routes</h3><div class="bchart">${routes.map(x=>`<div class="br"><div class="nm"><span class="rchip ${x.r.k}">${x.r.t}</span><small>${x.dec.length} of ${x.all.length} decided</small></div><div class="bars"><div class="bl s"><div class="track"><div class="fill" style="width:${x.all.length/n*100}%;background:#2A6C9F"></div></div><span>${pl(x.all.length,'case')}</span></div></div></div>`).join('')}</div></div>
+  <div><h3>Decisions</h3><div class="bchart">${Object.keys(DEC).map(k=>`<div class="br"><div class="nm">${DECS[k]}</div><div class="bars"><div class="bl s"><div class="track"><div class="fill" style="width:${dd?byDec(k)/dd*100:0}%;background:${k==='cancel'?'#00917F':k==='confirm'?'#B07F12':'#9AA8BC'}"></div></div><span>${byDec(k)}</span></div></div></div>`).join('')}</div></div></div>
+ <h3 style="margin-top:24px">Second-review sample</h3><p class="note">${Math.round(R.sample*100)}% of decided cases are picked at random for a second reviewer${B(9)}.</p>
+ ${smp.length?`<ul class="smp">${smp.map(x=>{const ok=E.RIGHT[x.c.truth].includes(x.s.dec);return `<li><b>${x.c.id} · ${esc(x.c.n)}</b>: ${DECS[x.s.dec]} · second reviewer ${ok?'<span class="okt">agrees</span>':'<span class="not">disagrees</span>'}</li>`}).join('')}</ul>`:'<p class="note">No case has been sampled yet.</p>'}
+ <h3 style="margin-top:24px">Which record sources produced wrong flags</h3>
+ <div class="scroll"><table class="gap stack srct"><thead><tr><th>Record source</th><th class="r">Flags</th><th class="r">Decided</th><th class="r">Wrong</th><th>Main type of error</th><th>Sent back to Tool 1 as</th></tr></thead><tbody>${srcs.map(x=>`<tr><td data-l="Source"><b>${esc(x.a.h)}</b></td><td data-l="Flags" class="r">${x.all}</td><td data-l="Decided" class="r">${x.dec}</td><td data-l="Wrong" class="r">${x.wrong}</td><td data-l="Main type">${x.main?TYPE[x.main]:'—'}</td><td data-l="To Tool 1">${!x.main?'—':x.main==='stale'?'Records update too slowly':x.main==='wrong'?'Records are hard to correct':'A rule problem, not a record problem'}</td></tr>`).join('')}</tbody></table></div>
+ <h3 style="margin-top:24px">Workload passed to Tool 3</h3>
+ <div class="scroll"><table class="gap stack"><thead><tr><th>Route</th><th class="r">Share of cases</th><th class="r">Average minutes per case</th><th>Payment during review</th></tr></thead><tbody>${routes.map(x=>{const dm=x.dec.length?x.dec.reduce((s,y)=>s+E.minutesFor(y.c,y.s.dec),0)/x.dec.length:0;return `<tr><td data-l="Route"><span class="rchip ${x.r.k}">${x.r.t}</span></td><td data-l="Share" class="r">${Math.round(x.all.length/n*100)}%</td><td data-l="Minutes" class="r">${dm?Math.round(dm):'—'}</td><td data-l="Payment">${x.r.k==='con'?'Until the notice ends':x.r.k==='rev'&&!R.hold?'Stops':'Continues'}</td></tr>`}).join('')}</tbody></table></div>
+ <p class="note">Minutes come from our time model: ${E.MIN.read} to read a case, ${E.MIN.check} per check, ${E.MIN.notice} for a notice, ${E.MIN.corr} for a correction request and ${E.MIN.esc} for an escalation <span class="assume">Our estimate</span>.</p>
+ <div class="exportrow">
+  <button class="btn gold" type="button" id="t2pdf">Download shift report (PDF)</button>
+  <button class="btn line" type="button" id="t2save">Save shift file</button>
+  <label class="btn line" for="t2load" style="cursor:pointer">Open a saved shift<input type="file" id="t2load" accept="application/json,.json" hidden></label>
+  <button class="btn" type="button" id="t2to3">Send workload to Tool 3 →</button>
+  <button class="btn line" type="button" id="t2to1">Send error patterns to Tool 1</button>
+  <button class="btn line" type="button" id="t2reset">Start a new shift</button>
+  <p>The report holds the summary and every decided case with its checks, decision, reason, notice and log. Nothing leaves your device.</p></div>`;
+}
+
+/* ---------- live chip ---------- */
+function renderLive(){const st=stats(),n=CASES.length,d=st.dec.length;$('#t2live').innerHTML=`<span class="lv ${st.warn.length?'lvIII':'lvI'}" style="min-width:58px">${d}/${n}</span><span class="txt">Cases decided<small>${st.warn.length?'Monitor: check decisions':'Monitor: no warnings'}</small></span>`}
+
+/* ---------- update ---------- */
+function update(o){o=o||{};renderRules();renderQueue();if(!o.keepCase)renderCase();renderSummary();renderLive();save()}
+window.T2={get S(){return S},set S(v){S=v},update,fresh,stats,byId,DEC,DECS,toast,P,sorted,blankCase};
+
+/* ---------- actions ---------- */
+function stopTimer(){if(S.sel&&activeAt){const s=S.cs[S.sel];if(!s.dec)s.secs+=(Date.now()-activeAt)/1000}activeAt=null}
+function openCase(id){stopTimer();S.sel=id;const s=S.cs[id];S.step=s.dec?3:(s.marks.every(m=>m)&&s.view?2:1);if(!s.log.length){const c=byId(id),r=E.route(c,S.R);log(id,'Case opened. Route: '+r.r.t+'. '+(r.pay?'Hold notice sent; payment continues.':'Notice of the proposed change sent.'))}activeAt=s.dec?null:Date.now();update();const cw=$('#cw');if(cw&&innerWidth<1000)go2('cw')}
+function demoFill(){let k=0;CASES.forEach(c=>{const s=S.cs[c.id];if(s.dec)return;s.looked=[1,1,1];s.marks=c.ev.map(e=>e[1]);const pr=E.proposal(c,s.marks);s.view=pr==='cancel'?'wrong':pr==='confirm'?'right':'unsure';s.revealed=true;s.dec=pr;s.reason='Demo: decided by the model reviewer from the three checks.';s.demo=true;s.sent=true;s.corr=pr==='cancel'&&c.et!=='misread'?1:0;log(c.id,'Demo: model reviewer completed checks, decision ('+DECS[pr]+'), notice sent.');k++});update();toast(pl(k,'case')+' filled by the model reviewer.')}
+const OFF=()=>64+($('#t2bar')?$('#t2bar').offsetHeight:0)+10;
+function go2(id){const el=document.getElementById(id);if(!el)return;window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-OFF(),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+root.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go2]');if(g){e.preventDefault();go2(g.dataset.go2);return}
+ const al=e.target.closest('a[href^="#t2-"]');if(al){e.preventDefault();go2(al.getAttribute('href').slice(1));return}
+ const f=e.target.closest('[data-f2]');if(f){S.filter=f.dataset.f2;renderQueue();save();return}
+ const cb=e.target.closest('[data-case]');if(cb){openCase(cb.dataset.case);return}
+ if(!S.sel){if(e.target.closest('#demoFill'))demoFill();}
+ if(e.target.closest('#demoFill2')){demoFill();return}
+ const c=S.sel?byId(S.sel):null,s=c?S.cs[c.id]:null;
+ const st=e.target.closest('[data-step]');if(st&&!st.disabled&&c){const n=+st.dataset.step;if(n===2&&!s.revealed){s.revealed=true;log(c.id,'System recommendation revealed after the reviewer recorded a view ('+s.view+').')}S.step=n;renderCase();save();return}
+ const lk=e.target.closest('[data-look]');if(lk&&c){const i=+lk.dataset.look;s.looked[i]=1;log(c.id,`Check ${i+1} looked up: ${AG[c.k].checks[i]}.`);renderCase();save();return}
+ const mk=e.target.closest('[data-mark]');if(mk&&c){const i=+mk.dataset.mark;s.marks[i]=mk.dataset.v;log(c.id,`Check ${i+1} marked: ${{C:'supports the flag',X:'contradicts the flag',U:'unclear'}[mk.dataset.v]}.`);renderCase();renderQueue();save();const b=root.querySelector(`[data-mark="${i}"][data-v="${mk.dataset.v}"]`);if(b)b.focus();return}
+ const vw=e.target.closest('[data-view]');if(vw&&c){s.view=vw.dataset.view;log(c.id,'Reviewer’s own view recorded: '+vw.textContent+'.');renderCase();save();return}
+ const dc=e.target.closest('[data-dec]');if(dc&&c){s.pending=dc.dataset.dec;$$('[data-dec]').forEach(b=>b.setAttribute('aria-checked',b===dc));return}
+ if(e.target.closest('#recordDec')&&c){const ta=$('#reasonIn'),r=(ta?ta.value:'').trim(),d=s.pending||s.dec;
+  if(!d){toast('Choose a decision first.');return}if(r.length<20){toast('Write a reason of at least 20 characters. It is required whether you agree with the system or not.');if(ta)ta.focus();return}
+  const prev=s.dec;if(activeAt){s.secs+=(Date.now()-activeAt)/1000;activeAt=null}s.dec=d;s.reason=r;s.pending=null;s.sent=false;if(d!=='cancel')s.corr=0;
+  log(c.id,(prev?'Decision changed from “'+DECS[prev]+'” to “':'Decision recorded: “')+DECS[d]+'”. '+(d==='confirm'?'Agrees':'Differs from')+' the system. Reason: '+r);
+  S.step=3;update();toast('Decision recorded. The notice is ready.');return}
+ if(e.target.closest('#sendNotice')&&c&&!s.sent){s.sent=true;log(c.id,'Notice sent to the family in Arabic and English.');renderCase();save();return}
+ if(e.target.closest('#corrNext')&&c){s.corr=Math.min(3,s.corr+1);log(c.id,'Correction request: '+CST[s.corr]+'.');renderCase();save();return}
+ if(e.target.closest('#nextCase')){const nx=sorted().find(x=>!x.s.dec&&x.c.id!==S.sel);if(nx)openCase(nx.c.id);else{toast('All cases are decided. See the shift summary.');go2('t2-summary')}return}
+ if(e.target.closest('#caseFile')&&c){if(window.T2Print)window.T2Print([c.id]);return}
+});
+root.addEventListener('input',e=>{if(e.target.id==='reasonIn'&&S.sel){const s=S.cs[S.sel];s.reason=e.target.value;const rc=$('#reasonCount');if(rc)rc.textContent=e.target.value.trim().length+' / 20 characters minimum';save()}});
+root.addEventListener('change',e=>{const t=e.target,R=S.R;
+ if(t.id==='r-level')R.level=+t.value;else if(t.id==='r-rt')R.rt=+t.value;else if(t.id==='r-pt')R.protectT=+t.value;else if(t.id==='r-hold')R.hold=t.value==='1';else if(t.id==='r-sample')R.sample=+t.value;else return;
+ update();toast('Rules updated. The queue has been re-routed.')});
+document.addEventListener('currency',()=>{try{update()}catch(e){}});
+window.addEventListener('hashchange',()=>{if(location.hash==='#review'){const h=E.readHandoff();if(h&&h.at&&h.at!==S.R.at){const keep={protectT:S.R.protectT,sample:S.R.sample};S.R=Object.assign(rulesFromHandoff(),keep);toast('New assessment received from Tool 1. Cases re-routed.')}update()}else stopTimer()});
+const secs=PARTS.map(p=>document.getElementById(p[0]));
+addEventListener('scroll',()=>requestAnimationFrame(()=>{if(!root.classList.contains('on'))return;const y=OFF()+40;let k=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<y)k=i});$$('#t2nav button').forEach((b,i)=>b.classList.toggle('on',i===k))}),{passive:true});
+window.T2go=go2;
+update();
+})();
+
+</script>
+<script>
+/* ===== Tool 2 · Review — PDF report, files, hand-offs ===== */
+(function(){
+'use strict';
+const D=window.T2D,E=window.T2E,N=window.T2N,T=window.T2;if(!D||!E||!N||!T)return;
+const {AG,CASES,SRC}=D;
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n0=v=>Math.round(v).toLocaleString('en-US');
+const mt=v=>window.CUR==='USD'?'US$'+n0(v/3.75):'SAR '+n0(v);
+const pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+const MK={C:'Supports the flag',X:'Contradicts the flag',U:'Unclear'};
+const VIEW={wrong:'The record looks wrong',right:'The record looks right',unsure:'Not sure yet'};
+const CST=['Drafted','Sent through the National Information Center','Acknowledged by the record holder','Record corrected'];
+const root=document.getElementById('v-review');
+
+function caseBlock(c){
+ const S=T.S,s=S.cs[c.id],p=T.P(c),a=AG[c.k];
+ const ctx={docs:s.marks.map((m,i)=>m==='U'?a.checks[i].toLowerCase():null).filter(Boolean)};
+ const nt=s.dec?N.build(c,s.dec,ctx):null;
+ const smp=s.dec&&E.hash(c.id+'|'+S.seed)<S.R.sample,ok=s.dec&&E.RIGHT[c.truth].includes(s.dec);
+ return `<div class="pcase"><h3>Case ${c.id} · ${esc(c.n)} <span class="mut" style="font-weight:500">· ${esc(c.t)}, ${esc(c.place)}</span></h3>
+ <table><tbody><tr><td style="width:28%"><b>System flag</b></td><td>${esc(c.flag)} Proposed: ${c.ch==='stop'?`payment stops (${mt(c.amt)} → ${mt(0)})`:`cut from ${mt(c.amt)} to ${mt(c.after)}`}.</td></tr>
+ <tr><td><b>Route and priority</b></td><td>${p.rt.r.t} (rule ${p.rt.i+1}) · priority ${p.score} (${p.band}) · flagged ${E.fmtGl(E.flagDate(c))}, due ${E.fmtGl(p.due)} (${esc(E.fmtH(p.due,false))}) · payment ${p.rt.pay?'continues during review':'stops during review'}</td></tr>
+ <tr><td><b>Record</b></td><td>${esc(c.rec)} <span class="sm">(${esc(a.h)})</span></td></tr><tr><td><b>Family</b></td><td>${esc(c.fam)}</td></tr>
+ ${a.checks.map((t,i)=>`<tr><td><b>Check ${i+1}</b><br><span class="sm">${esc(t)}</span></td><td>${s.looked[i]?esc(c.ev[i][0]):'<span class="sm">Not looked up</span>'}${s.marks[i]?` <span class="st ${s.marks[i]==='X'?'met':s.marks[i]==='C'?'missing':'part'}">${MK[s.marks[i]]}</span>`:''}</td></tr>`).join('')}
+ <tr><td><b>Reviewer’s own view</b></td><td>${s.view?VIEW[s.view]:'—'} <span class="sm">(recorded before the system’s recommendation was shown)</span></td></tr>
+ <tr><td><b>Decision</b></td><td>${s.dec?`<b>${T.DECS[s.dec]}</b>${s.demo?' <span class="sm">(demo: model reviewer)</span>':''} · ${s.dec==='confirm'?'agrees with':'differs from'} the system`:'Not decided'}</td></tr>
+ ${s.dec?`<tr><td><b>Reason</b></td><td>${esc(s.reason)}</td></tr>`:''}
+ ${smp?`<tr><td><b>Second review</b></td><td>Sampled. The second reviewer ${ok?'agrees':'disagrees'}.</td></tr>`:''}
+ ${s.dec==='cancel'&&c.et!=='misread'?`<tr><td><b>Correction request</b></td><td>To ${esc(a.h)} through the National Information Center, under PDPL Article 4(4) [B12]. Status: ${CST[s.corr]}.</td></tr>`:''}
+ ${s.dec==='cancel'&&c.et==='misread'?`<tr><td><b>Rule note</b></td><td>The record is accurate; the rule read it the wrong way. Sent to the policy team.</td></tr>`:''}</tbody></table>
+ ${nt?`<div class="two"><div class="nbox"><b>Notice (English)</b>${s.sent?' · sent':' · not yet sent'}<p class="sm">${esc(nt.head.en.sub)} · ${esc(nt.head.en.date)}</p><p>${esc(nt.head.en.greet)} ${nt.en.map(x=>esc(x[1])).join(' ')}</p></div><div class="nbox" lang="ar" dir="rtl"><b>الإشعار (العربية)</b><p class="sm">${esc(nt.head.ar.sub)} · ${esc(nt.head.ar.date)}</p><p>${esc(nt.head.ar.greet)} ${nt.ar.map(x=>esc(x[1])).join(' ')}</p></div></div>
+ <p class="sm">Plain language: ${nt.metrics.words} words, ${nt.metrics.avg} words per sentence on average, longest ${nt.metrics.longest}. Required contents present: ${nt.present.filter(e=>e.n).length} of ${nt.present.length}.</p>`:''}
+ ${s.log.length?`<p class="sm"><b>Log:</b> ${s.log.map(l=>`${new Date(l.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})} ${esc(l.e)}`).join(' · ')}</p>`:''}</div>`;
+}
+
+function build(ids){
+ const S=T.S,st=T.stats(),R=S.R,n=CASES.length,dd=st.dec.length;
+ const ds=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+ const one=ids&&ids.length===1;
+ const list=(ids?ids.map(T.byId):st.dec.map(x=>x.c));
+ const byDec=k=>st.dec.filter(x=>x.s.dec===k).length;
+ const rh=t=>`<div class="rh"><span>Tabayyun · Tool 2 · ${one?'Case file':'Shift report'}</span><span>${esc(t)} · ${ds}</span></div>`;
+ const routes=E.ROUTES.map((r,i)=>({r,all:st.all.filter(x=>x.p.rt.i===i),dec:st.dec.filter(x=>x.p.rt.i===i)}));
+ const srcs=Object.keys(AG).map(k=>{const all=st.all.filter(x=>x.c.k===k),dec=st.dec.filter(x=>x.c.k===k);return {a:AG[k],all:all.length,dec:dec.length,wrong:dec.filter(x=>x.s.dec==='cancel').length}}).filter(x=>x.all);
+ let html=`<div class="pg cover"><div class="cv-top"><span class="brandp">Tabay<span>yun</span></span><span class="sm">Verify before harm · tabayyun.org</span></div>
+ <div class="cv-mid"><div class="cv-k">Tool 2 · Adverse decision review</div><h1>${one?'Case file':'Review shift report'}</h1><div class="sys">${one?`Case ${list[0].id} · ${esc(list[0].n)}`:esc(R.name)}<br><span style="font-size:11pt">Ministry of Human Resources and Social Development (HRSD)</span></div>
+ <div class="cv-res"><div class="lvp lv${['','I','II','III','IV'][R.level]}">${['','I','II','III','IV'][R.level]}</div><div><b>${one?T.DECS[S.cs[list[0].id].dec]||'Not decided':`${dd} of ${n} cases decided`}</b><span>Rules from Tool 1: Level ${['','I','II','III','IV'][R.level]} · review target ${R.rt} working days · protect target ${R.protectT} · payment during review ${R.hold?'continues':'stops'}</span><span>${one?'':`${byDec('cancel')} flags found wrong and cancelled · agreement with the system ${dd?Math.round(st.agreeRate*100):0}%`}</span></div></div></div>
+ <div class="cv-meta"><div><b>Prepared with</b>Tabayyun Tool 2, an independent academic project by Mohammed A. for PUBPOL 302: Policy Choice as Value Conflict, Duke University</div><div><b>Date</b>${ds}</div><div><b>Method</b>Harm-first queue; four routing rules; source checks; reviewer’s view recorded before the system’s recommendation; notices with required contents [B2]; correction requests under PDPL Article 4 [B12]</div><div><b>Status</b>Fictional cases. Not an official document. Tabayyun is not affiliated with HRSD, SDAIA or any government body.</div></div></div>`;
+ if(!one){
+  html+=`<div class="pg">${rh('Summary')}<h2>Shift summary</h2>
+  <div class="kp"><div><b>${dd} / ${n}</b><span>cases decided${st.dec.some(x=>x.s.demo)?` (${st.dec.filter(x=>x.s.demo).length} demo)`:''}</span></div><div><b>${dd?Math.round(byDec('cancel')/dd*100):0}%</b><span>of decided flags were wrong</span></div><div><b>${dd?Math.round(st.agreeRate*100):0}%</b><span>agreement with the system</span></div><div><b>${dd?Math.round(st.dec.reduce((s,x)=>s+E.minutesFor(x.c,x.s.dec),0)/dd):0} min</b><span>average work per case (time model)</span></div></div>
+  <div class="box ${st.warn.length?'gold':''}"><b>Rubber-stamp monitor [B8][B10]:</b> ${st.warn.length?st.warn.join('; ')+'.':'no warning signs. The reviewer’s own view was recorded before the system’s recommendation on every case, and every decision has a written reason.'}</div>
+  <h3>Routes and decisions</h3><table><thead><tr><th>Route</th><th class="r">Cases</th><th class="r">Decided</th><th>Payment during review</th></tr></thead><tbody>${routes.map(x=>`<tr><td>${x.r.t}</td><td class="r">${x.all.length}</td><td class="r">${x.dec.length}</td><td>${x.r.k==='con'?'Until the notice ends':x.r.k==='rev'&&!R.hold?'Stops':'Continues'}</td></tr>`).join('')}</tbody></table>
+  <table><thead><tr><th>Decision</th><th class="r">Cases</th></tr></thead><tbody>${Object.keys(T.DECS).map(k=>`<tr><td>${T.DECS[k]}</td><td class="r">${byDec(k)}</td></tr>`).join('')}</tbody></table>
+  <h3>Second-review sample (${Math.round(R.sample*100)}%) [B9]</h3>${st.sample.length?`<ul>${st.sample.map(x=>`<li>${x.c.id} · ${esc(x.c.n)}: ${T.DECS[x.s.dec]}; second reviewer ${E.RIGHT[x.c.truth].includes(x.s.dec)?'agrees':'disagrees'}.</li>`).join('')}</ul>`:'<p class="sm">No case sampled.</p>'}
+  <h3>Wrong flags by record source</h3><table><thead><tr><th>Record source</th><th class="r">Flags</th><th class="r">Decided</th><th class="r">Wrong</th></tr></thead><tbody>${srcs.map(x=>`<tr><td>${esc(x.a.h)}</td><td class="r">${x.all}</td><td class="r">${x.dec}</td><td class="r">${x.wrong}</td></tr>`).join('')}</tbody></table></div>`;
+ }
+ html+=`${list.length?list.map(c=>`<div class="pg">${rh('Case '+c.id)}${caseBlock(c)}</div>`).join(''):`<div class="pg">${rh('Cases')}<p>No decided cases yet.</p></div>`}
+ <div class="pg">${rh('Sources')}<h2>Sources</h2><ol style="list-style:none;padding:0;font-size:8.5pt">${SRC.map(s=>`<li><b>B${s[0]}.</b> ${esc(s[1])} <span class="sm">${esc(s[2])}</span></li>`).join('')}</ol>
+ <p class="sm">Cases, names and amounts are fictional. Agency reply times, minutes per task, the protect target, the sample rate and the monitor thresholds are Tabayyun’s settings. Arabic notices were drafted by Tabayyun and should be reviewed by the program before use.</p></div>`;
+ let box=document.getElementById('t1Print');if(!box){box=document.createElement('div');box.id='t1Print';document.body.appendChild(box)}
+ box.innerHTML=html;return box;
+}
+function print(ids){
+ try{build(ids);const old=document.title;document.title=ids&&ids.length===1?'Tabayyun Tool 2 case file - '+ids[0]:'Tabayyun Tool 2 shift report';
+  document.documentElement.classList.add('print-t1');const done=()=>{document.documentElement.classList.remove('print-t1');document.title=old};
+  window.addEventListener('afterprint',done,{once:true});setTimeout(()=>{try{window.print()}catch(e){done();T.toast('Printing is blocked here. Open the site in a browser tab to save the PDF.')}},60)}
+ catch(e){console.error(e);T.toast('The report could not be built: '+e.message)}
+}
+window.T2Print=print;window.T2Report=build;
+
+function handoff3(){const st=T.stats(),n=CASES.length,R=T.S.R;
+ const by={};E.ROUTES.forEach((r,i)=>{const all=st.all.filter(x=>x.p.rt.i===i),dec=st.dec.filter(x=>x.p.rt.i===i);by[r.k]={share:all.length/n,minutes:dec.length?Math.round(dec.reduce((s,x)=>s+E.minutesFor(x.c,x.s.dec),0)/dec.length):null}});
+ const dd=st.dec.length;
+ return {from:'tool2',at:new Date().toISOString(),cases:n,decided:dd,routes:by,avgMinutes:dd?Math.round(st.dec.reduce((s,x)=>s+E.minutesFor(x.c,x.s.dec),0)/dd):null,
+  overturn:dd?st.dec.filter(x=>x.s.dec==='cancel').length/dd:null,heldShare:st.all.filter(x=>x.p.rt.pay&&x.p.rt.r.k!=='con').length/n,rt:R.rt,protectT:R.protectT,sample:R.sample,level:R.level}}
+function feedback1(){const st=T.stats(),src={};
+ Object.keys(AG).forEach(k=>{const dec=st.dec.filter(x=>x.c.k===k);if(!dec.length)return;const wrong=dec.filter(x=>x.s.dec==='cancel');const types={};wrong.forEach(x=>{const t=x.c.et||'stale';types[t]=(types[t]||0)+1});const main=Object.entries(types).sort((a,b)=>b[1]-a[1])[0];src[k]={dec:dec.length,wrong:wrong.length,main:main?main[0]:null}});
+ return {from:'tool2',at:new Date().toISOString(),src}}
+root.addEventListener('click',e=>{
+ if(e.target.closest('#t2pdf')){if(!T.stats().dec.length){T.toast('Decide at least one case first, or fill the shift with the model reviewer.');return}print(null);return}
+ if(e.target.closest('#t2save')){const blob=new Blob([JSON.stringify({tabayyun:'tool2',saved:new Date().toISOString(),state:T.S},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='tabayyun-tool2-shift-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);T.toast('Shift file saved.');return}
+ if(e.target.closest('#t2to3')){const st=T.stats();if(!st.dec.length){T.toast('Decide at least one case first, so Tool 3 has real minutes per case.');return}const h=handoff3();try{localStorage.setItem('tab-t2-handoff',JSON.stringify(h))}catch(x){}window.T2HANDOFF=h;location.hash='#resource';return}
+ if(e.target.closest('#t2to1')){const f=feedback1();if(!Object.keys(f.src).length){T.toast('Decide at least one case first.');return}try{localStorage.setItem('tab-t2-feedback',JSON.stringify(f))}catch(x){}window.T2FEEDBACK=f;location.hash='#t1-xp';return}
+ if(e.target.closest('#t2reset')){if(!confirmReset())return;const R=T.S.R;T.S=T.fresh();T.S.R=R;T.update();T.toast('New shift started. The rules were kept.');return}
+});
+let resetArm=0;function confirmReset(){if(Date.now()-resetArm<4000){resetArm=0;return true}resetArm=Date.now();T.toast('Press “Start a new shift” again within 4 seconds to clear all decisions.');return false}
+root.addEventListener('change',e=>{if(e.target.id!=='t2load')return;const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;const rd=new FileReader();
+ rd.onload=()=>{try{const o=JSON.parse(rd.result);if(!o||o.tabayyun!=='tool2'||!o.state||o.state.v!==1||!o.state.cs)throw new Error('This is not a Tabayyun Tool 2 shift file.');const s=Object.assign(T.fresh(),o.state);CASES.forEach(c=>{const x=s.cs[c.id];if(!x||!Array.isArray(x.marks))s.cs[c.id]=T.blankCase()});T.S=s;T.update();T.toast('Opened the shift saved on '+String(o.saved||'').slice(0,10)+'.')}catch(x){T.toast('Could not open the file: '+x.message)}};rd.readAsText(f)});
+
+// banner on Tool 3 when a hand-off exists
+function banner3(){const v=document.getElementById('v-resource');if(!v||!v.classList.contains('on'))return;let h=window.T2HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t2-handoff')||'null')}catch(e){}if(!h)return;const sh=v.querySelector('.sheet');if(!sh)return;let b=v.querySelector('.handoff');if(!b){b=document.createElement('div');b.className='handoff';sh.insertBefore(b,sh.firstChild)}
+ b.innerHTML=`<b>Received from Tool 2</b> (${esc(new Date(h.at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}): ${h.decided} of ${h.cases} cases decided, ${h.avgMinutes} minutes per case on average, ${Math.round(h.overturn*100)}% of flags found wrong, ${Math.round(h.heldShare*100)}% of cases held with payment continuing. Tool 3 sizes the review team from these figures.`}
+window.addEventListener('hashchange',()=>setTimeout(banner3,0));banner3();
+})();
+
+</script>
+<script>if(!window.T2){var e2=document.getElementById('t2Err');if(e2){e2.hidden=false;e2.textContent='Tool 2 could not start in this browser. Please reload the page.'}}</script>
 <script>if(!window.T1){var e=document.getElementById('t1Err');if(e){e.hidden=false;e.textContent='Tool 1 could not start in this browser. Please reload the page.'}}</script>
 </body>
 </html>
