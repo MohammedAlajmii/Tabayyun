@@ -745,6 +745,54 @@ footer p{max-width:90ch}
 @media(max-width:600px){.srct.stack tr{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:10px}.srct.stack td:first-child,.srct.stack td:nth-child(5),.srct.stack td:nth-child(6){grid-column:1/-1}.srct.stack td.r,.rtab.stack td.r{text-align:left!important}
 .steps button{padding:10px 8px;font-size:13.5px;white-space:nowrap;gap:5px}}
 
+/* ================= TOOL 3 · RESOURCE ================= */
+.t3 .handoffbox{margin:0 0 18px;padding:14px 18px;border-radius:14px;background:#EEF7F5;border:1px solid #BFE0D9;font-size:15px;color:var(--muted)}
+.t3 .handoffbox b{color:var(--ink)}
+.scards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
+.scard{all:unset;box-sizing:border-box;cursor:pointer;border:1px solid var(--line);border-radius:18px;padding:16px 18px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.scard .k{font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.scard b{font-size:17px;color:var(--ink)}.scard span:last-child{font-size:14px;color:var(--muted)}
+.scard[aria-checked=true]{border-color:#00917F;box-shadow:0 0 0 2px #00917F inset;background:#F3FAF8}
+.scard:focus-visible{outline:2px solid #3BA69A;outline-offset:2px}
+.sliders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 30px;margin-top:22px}
+.more{margin-top:18px}.more summary{cursor:pointer;color:#1F776D;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+.ptag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;margin-right:4px;white-space:nowrap}
+.ptag.lk{background:#E4EFF8;color:#2A6C9F}.ptag.sc{background:#E3F3F0;color:#1F776D}.ptag.dv{background:#EDE3F7;color:#5B2E8C}.ptag.as{background:#F7EFD9;color:#7D611B}
+.dvtag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:99px;background:#EDE3F7;color:#5B2E8C}
+.prov td{font-size:14px}
+.two3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(18px,3vw,36px);margin-top:22px}
+.calc{width:100%;font-size:14px;margin-top:10px}.calc td{padding:7px 8px;border-bottom:1px solid var(--line)}.calc tr.tt td{font-weight:700;background:#F3F6FA}
+.sb{display:grid;grid-template-columns:170px minmax(0,1fr) 60px;gap:10px;align-items:center;margin-top:12px;font-size:14px}
+.sbl{color:var(--muted)}.sbt{height:16px;background:#EEF2F6;border-radius:0 6px 6px 0}.sbt i{display:block;height:100%;border-radius:0 6px 6px 0}
+.sbt i.a{background:#9AB8D8}.sbt i.s{background:#B07F12}.sbt i.p{background:#00917F}
+.sb b{font:700 18px "Inter Tight",Inter;text-align:right}
+.ctx2{margin-top:16px;padding:14px 16px;border-radius:14px;background:#EEF7F5;border:1px solid #BFE0D9;font-size:14.5px;color:var(--muted)}
+.ctx2 b{color:var(--ink)}.ctx2.warn{background:#FFFDF7;border-color:#D9C188}
+.xcheck{margin-top:18px;padding:16px 18px;border-radius:14px;background:#F3F6FA}
+.xcheck .k{display:block;font-size:11.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+.xcheck p{margin:6px 0 0;font-size:14.5px;color:var(--muted)}.xcheck b{color:var(--ink)}
+.simctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin-top:18px}
+.mcgrid.light{grid-template-columns:repeat(4,minmax(0,1fr))}
+.mcgrid.light>div{background:#F3F6FA;border:0}.mcgrid.light b{color:var(--ink)}.mcgrid.light span{color:var(--muted)}
+.comp{display:flex;height:22px;border-radius:8px;overflow:hidden;margin-top:18px;gap:2px;background:#fff}
+.comp i{display:block;height:100%}
+.torn{margin-top:16px}
+.trow{display:grid;grid-template-columns:220px minmax(0,1fr) 190px;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.tt2{position:relative;height:18px}.tt2 u{position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:#15233A}
+.tt2 i{position:absolute;top:0;bottom:0}.tt2 i.neg{background:#00917F;border-radius:4px 0 0 4px}.tt2 i.pos{background:#B07F12;border-radius:0 4px 4px 0}
+.tval{font-weight:600;white-space:nowrap}.tval small{display:block;font-weight:500;color:var(--faint);font-size:12px}
+.sct th.on,.sct td.on{background:#F3FAF8}.sct td.on{font-weight:700}
+@media(max-width:900px){.scards,.sliders,.two3{grid-template-columns:1fr}.mcgrid.light{grid-template-columns:repeat(2,minmax(0,1fr))}.trow{grid-template-columns:1fr;gap:4px}.tval{white-space:normal}.sb{grid-template-columns:120px minmax(0,1fr) 50px}}
+@media(max-width:600px){.sct.stack tr{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:10px}.sct.stack td:first-child{grid-column:1/-1}.sct.stack td.r{text-align:left!important}}
+
+.t3 .btot b .money{display:block;font-size:inherit;color:inherit}.t3 .btot b .money small{font:500 12px/1.3 Inter;color:var(--muted)}
+@media(max-width:600px){.sct.stack .money{white-space:normal}.sct.stack .money small{display:block;margin:0}.sct.stack td:first-child::before{display:none!important}}
+.t3 .knob label output{flex:none}
+.simwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}@media(max-width:600px){.simwrap svg{min-width:640px}}
+#t1Print .t3in td{padding:.9mm 1.6mm;font-size:7.8pt;line-height:1.3}#t1Print .t3in th{padding:1mm 1.6mm}
+#t1Print a.sm{color:#1F776D;text-decoration:none}
+.t3 .swipe{display:none}@media(max-width:600px){.t3 .swipe{display:block;margin-top:4px}}
+
 </style>
 </head>
 <body>
@@ -1298,6 +1346,95 @@ footer p{max-width:90ch}
   </div>
 </section>
 
+<!-- TOOL 3 · RESOURCE -->
+<section class="view t1 t3" id="v-resource">
+  <div class="intro"><div class="layers"></div>
+    <div class="wrap intro-body">
+      <div class="kick">Toolkit · Tool 3 of 3</div>
+      <h1>Resource: staff it and pay for it</h1>
+      <p>A safeguard that has no staff is only a promise. This tool works out how many reviewers the Citizen's Account would need to check cuts before they land, what that would cost each year, and what it would protect. It uses the level from Tool 1, the minutes per case from Tool 2, and Saudi civil service hours and pay.</p>
+      <div class="status"><i style="background:var(--gold)"></i>Every number is tagged: linked from Tools 1 and 2, sourced, derived, or our assumption.</div>
+      <div class="t1-actions"><button class="btn" type="button" data-go3="t3-plan">Start planning</button><button class="btn ghost" type="button" data-go3="t3-scen">Compare the three scenarios</button></div>
+    </div>
+  </div>
+
+  <div class="t1bar" id="t3bar">
+    <div class="wrap">
+      <nav class="t1nav" id="t3nav" aria-label="Tool 3 parts"></nav>
+      <button class="t1live" type="button" id="t3live" data-go3="t3-budget" aria-label="Current result"></button>
+    </div>
+  </div>
+
+  <div class="wrap" style="margin-top:28px">
+  <div class="err" id="t3Err" hidden></div>
+  <div class="sheet reveal" id="t3-plan">
+    <div class="handoffbox" id="t3handoff"></div>
+    <span class="tag g">Plan</span>
+    <h2 style="margin-top:14px">Choose a scenario, then set the main numbers</h2>
+    <p class="lede">The three scenarios differ in which cuts a person checks before they take effect. Six sliders cover the numbers that matter most; everything else is under “More settings”.</p>
+    <div class="scards" role="radiogroup" aria-label="Scenario" id="t3scards"></div>
+    <div class="sliders" id="t3sliders"></div>
+    <details class="more" id="t3more"><summary>More settings</summary><div class="sliders" id="t3more2"></div></details>
+    <details class="more" id="t3provbox"><summary>Where every input comes from</summary>
+    <div class="scroll"><table class="gap stack prov" style="margin-top:10px" id="t3prov"></table></div></details>
+  </div>
+  </div>
+
+  <section class="pband" id="t3-p1"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Demand and staffing</div>
+      <h2 class="bh reveal">Staff for the spike, not the average</h2>
+      <p class="blead reveal">Eligibility is checked once a month, after each payment, so flagged cases arrive all at once. A team sized on the monthly average falls behind every month. A team sized to clear the spike within the review target is idle for part of the month, unless the checks are spread across the month.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="t3-staff"></div>
+  </div>
+
+  <section class="pband" id="t3-p2"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">12-month backlog simulator</div>
+      <h2 class="bh reveal">Run a year, one working day at a time</h2>
+      <p class="blead reveal">Set a team size and the simulator plays out twelve months of Saudi working days. Urgent cases are taken first. It counts how many cases are decided within their target, how long families wait, and what that waiting costs.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="t3-sim"></div>
+  </div>
+
+  <section class="pband" id="t3-p3"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Budget and benefit</div>
+      <h2 class="bh reveal">What it costs, and what it protects</h2>
+      <p class="blead reveal">Two costs matter: the people who review, and the payments that keep flowing while a correct cut is checked. Against them stand the riyals and months of support that wrongly cut families would otherwise lose.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="t3-budget"></div>
+  <div class="sheet reveal" id="t3-sens"></div>
+  </div>
+
+  <section class="pband" id="t3-p4"><div class="layers"></div>
+    <div class="wrap">
+      <div class="kick reveal">Three scenarios</div>
+      <h2 class="bh reveal">Today, protect first, or full Tabayyun</h2>
+      <p class="blead reveal">The same numbers run through all three scenarios side by side. The comparison goes to the Recommendation tab as the budget for the proposal.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+  <div class="sheet reveal" id="t3-scen"></div>
+
+  <div class="sheet reveal" id="t3-sources">
+    <h3>Sources and assumptions for this tool</h3>
+    <ol class="srcs" id="t3src"></ol>
+  </div>
+  </div>
+</section>
+
 <!-- OTHER TABS: filled from the plan below -->
 <div id="otherViews"></div>
 </main>
@@ -1320,7 +1457,7 @@ const views=[
  {kick:'Toolkit · Tool 2 of 3',id:'review',name:'2 · Review',group:'Toolkit',sub:'Check a flagged case before it lands',title:'Tool 2 · Adverse Decision Review Console',
   lead:'For Citizen Account Program caseworkers. Enter a flagged case and get a routing decision with its reason, a verification checklist, a ready-to-send decision notice and a case record.',
   ready:'Mon 30 Nov',plan:['Samples: sold vehicle · stale salary record · dependent wrongly flagged abroad','Routes: Confirm · Review first · Protect and prioritise · Escalate','Checklists for each trigger; plain-language notice; case export','Data-correction requests routed through SDAIA’s National Information Center','Batch log that sends review workload to Tool 3']},
- {kick:'Toolkit · Tool 3 of 3',id:'resource',name:'3 · Resource',group:'Toolkit',sub:'Staff and budget the reviews',title:'Tool 3 · Review Capacity & Budget Planner',
+ {kick:'Toolkit · Tool 3 of 3',id:'resource',name:'3 · Resource',group:'Toolkit',sub:'Size the team and the budget',title:'Tool 3 · Review Capacity & Budget Planner',
   lead:'For managers and finance. Turns the review rules into reviewers, riyals and a 12-month backlog, and shows the support protected from wrongful cuts.',
   ready:'Tue 1 Dec',plan:['Inputs pre-filled from Tool 2, each tagged linked, sourced, derived or assumption','Reviewers needed, annual cost, cost per wrongful cut avoided','Backlog chart: current team vs required team','Budget table export that feeds the Recommendation']},
  {kick:'The proposal',id:'recommendation',name:'Recommendation',group:'Proposal',sub:'The plan, ready to execute',title:'Policy Recommendation',
@@ -1358,7 +1495,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 $('#stats').innerHTML=stats.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]} <a class="src" href="#status-quo">[${s[2]}]</a></span></div>`).join('');
 $('#chain').innerHTML=chain.map((c,i)=>`${i?'<div class="arrow" aria-hidden="true">→</div>':''}<a class="card tool" href="#${c[0]}"><span class="tag ${c[2]}">${c[1]}</span><span>${c[3]}</span><span class="pass">${c[4]}</span></a>`).join('');
 $('#valuesRows').innerHTML=values.map(v=>`<tr><td data-l="Value"><b>${v[0]}</b></td><td data-l="The question it asks">${v[1]}</td><td data-l="Where it shows up">${v[2]}</td></tr>`).join('');
-const pages=views.filter(v=>v.plan&&v.id!=='assess'&&v.id!=='review');
+const pages=views.filter(v=>v.plan&&v.id!=='assess'&&v.id!=='review'&&v.id!=='resource');
 $('#otherViews').innerHTML=pages.map(v=>`<section class="view" id="v-${v.id}"><div class="intro"><div class="layers"></div><div class="wrap intro-body"><div class="kick">${esc(v.kick||'Tabayyun')}</div><h1>${esc(v.title)}</h1><p>${esc(v.lead)}</p><div class="status"><i></i>In build · ready ${esc(v.ready)}</div><div class="cue"><span></span>Scroll</div></div></div>
  <div class="wrap rise"><div class="sheet reveal"><h3>What this page will contain</h3><ul class="plan">${v.plan.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>
  ${v.id==='method'?sourcesHTML():''}</div></div></section>`).join('');
@@ -3154,12 +3291,392 @@ root.addEventListener('change',e=>{if(e.target.id!=='t2load')return;const f=e.ta
  rd.onload=()=>{try{const o=JSON.parse(rd.result);if(!o||o.tabayyun!=='tool2'||!o.state||o.state.v!==1||!o.state.cs)throw new Error('This is not a Tabayyun Tool 2 shift file.');const s=Object.assign(T.fresh(),o.state);CASES.forEach(c=>{const x=s.cs[c.id];if(!x||!Array.isArray(x.marks))s.cs[c.id]=T.blankCase()});T.S=s;T.update();T.toast('Opened the shift saved on '+String(o.saved||'').slice(0,10)+'.')}catch(x){T.toast('Could not open the file: '+x.message)}};rd.readAsText(f)});
 
 // banner on Tool 3 when a hand-off exists
-function banner3(){const v=document.getElementById('v-resource');if(!v||!v.classList.contains('on'))return;let h=window.T2HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t2-handoff')||'null')}catch(e){}if(!h)return;const sh=v.querySelector('.sheet');if(!sh)return;let b=v.querySelector('.handoff');if(!b){b=document.createElement('div');b.className='handoff';sh.insertBefore(b,sh.firstChild)}
+function banner3(){if(window.T3)return;const v=document.getElementById('v-resource');if(!v||!v.classList.contains('on'))return;let h=window.T2HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t2-handoff')||'null')}catch(e){}if(!h)return;const sh=v.querySelector('.sheet');if(!sh)return;let b=v.querySelector('.handoff');if(!b){b=document.createElement('div');b.className='handoff';sh.insertBefore(b,sh.firstChild)}
  b.innerHTML=`<b>Received from Tool 2</b> (${esc(new Date(h.at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}): ${h.decided} of ${h.cases} cases decided, ${h.avgMinutes} minutes per case on average, ${Math.round(h.overturn*100)}% of flags found wrong, ${Math.round(h.heldShare*100)}% of cases held with payment continuing. Tool 3 sizes the review team from these figures.`}
 window.addEventListener('hashchange',()=>setTimeout(banner3,0));banner3();
 })();
 
 </script>
+<script>
+/* ===== Tool 3 · Resource — data and engine ===== */
+(function(){
+'use strict';
+if(!document.getElementById('v-resource'))return;
+const C=(...n)=>n.map(i=>`<a class="src" href="#t3-sources">[C${i}]</a>`).join('');
+const SRC=[
+ [1,'Al-Jazirah Online (10 Nov 2026). Citizen’s Account November payment: SAR 3bn; 2M+ heads of household; average SAR 1,469; SAR 2.9bn back pay since launch.','https://www.al-jazirahonline.com/2026/11/10/549938/'],
+ [2,'HRSD. Implementing Regulation for Human Resources in the Civil Service: working days Sunday to Thursday; seven working hours a day.','https://hrsd.gov.sa/sites/default/files/2023-04/Implementing%20Regulation%20for%20Human.pdf'],
+ [3,'HRSD. Regulations on Leaves (civil service): 36 days of annual leave for each year of service.','https://prod.hrsd.gov.sa/sites/default/files/2023-03/Regulations%20on%20Leaves.pdf'],
+ [4,'StylingCV (2026). Saudi government salary scale: grade 7 basic salary SAR 7,010 to 9,510 (salary guide, not an official source).','https://stylingcv.com/%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A/'],
+ [5,'Capsulaa (2026). Civil service salary guide: fixed transport allowance of SAR 700 a month (salary guide, not an official source).','https://www.capsulaa.sa/saudi-arabia-services/%D8%B3%D9%84%D9%85-%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D9%85%D9%88%D8%B8%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A/'],
+ [6,'Argaam (2025), citing GASTAT. Average monthly wage of Saudi workers: SAR 11,034.','https://www.argaam.com/en/article/articledetail/id/1847820'],
+ [7,'GOSI. Contributor FAQ: annuities contribution of 18% of the contributory wage, 9% paid by the employer.','https://www.gosi.gov.sa/GOSIOnline/FAQ_Contributor&locale=en_US'],
+ [8,'Little, J.D.C. & Graves, S.C. (2008). Little’s Law. In Building Intuition: Insights from Basic Operations Management Models and Principles. Springer.','https://www.ic.unicamp.br/~nfonseca/MO648/doc/Little%27s%20Law-Published.pdf'],
+ [9,'NICE. Shrinkage in workforce management: definition and formula.','https://www.nice.com/glossary/shrinkage'],
+ [10,'Retell AI. Call-centre shrinkage: divide required staff by one minus the shrinkage rate.','https://www.retellai.com/glossary/call-center-shrinkage'],
+ [11,'HiveDesk. Shrinkage benchmarks: internal 15–20% and external 10–15% of paid hours.','https://www.hivedesk.com/glossary/shrinkage'],
+ [12,'Gladly. Understating shrinkage by five points on a 100-person requirement leaves about eleven people short.','https://www.gladly.ai/glossary/call-center-shrinkage/'],
+ [13,'Center on Budget and Policy Priorities (Mar 2026). Social Security hearings backlog rose by more than 73,000 after staffing cuts.','https://www.cbpp.org/sites/default/files/3-23-26socsec.pdf'],
+ [14,'US Government Accountability Office (2022), GAO-22-104191. Critical disability cases waited longest before being assigned to a case worker.','https://www.gao.gov/products/gao-22-104191'],
+ [15,'US Code of Federal Regulations, 42 CFR § 431.230: benefits continued pending a hearing may be recovered if the action is upheld.','https://www.law.cornell.edu/cfr/text/42/431.230'],
+ [16,'Ajel guide. Eligibility is studied monthly after each payment.','https://ajel.sa/guide/citizen-account'],
+ [17,'Ajel. The program announces eligibility results for a payment shortly before it is made.','https://ajel.sa/thehour/32om0u9yzj']];
+
+/* defaults, with provenance: tag = linked | sourced | derived | assume */
+function linkedDefaults(){
+ const o={};let h1=null,h2=null;
+ try{h1=window.T1HANDOFF||JSON.parse(localStorage.getItem('tab-t1-handoff')||'null')}catch(e){}
+ try{h2=window.T2HANDOFF||JSON.parse(localStorage.getItem('tab-t2-handoff')||'null')}catch(e){}
+ o.level=h2&&h2.level?h2.level:h1?(h1.critical?4:h1.level):4;
+ o.rt=h2&&h2.rt?h2.rt:h1&&h1.reviewTarget?h1.reviewTarget:10;
+ o.pt=h2&&h2.protectT?h2.protectT:3;
+ o.minutes=h2&&h2.avgMinutes?h2.avgMinutes:27;
+ o.proShare=h2&&h2.routes&&h2.routes.pro?Math.round(h2.routes.pro.share*100)/100:.35;
+ try{const cs=window.T2D.CASES;o.stopShare=Math.round(cs.filter(c=>c.ch==='stop').length/cs.length*100)/100}catch(e){o.stopShare=.85}
+ o.wrong=.10;try{if(window.T1&&window.T1.S&&window.T1.S.p)o.wrong=window.T1.S.p}catch(e){}
+ o.lostMonths=2.0;o.gapMonths=2.3;
+ try{const c=window.T1.compute(),err=c.B.filter(r=>!r.h.control);const amt=err.reduce((s,r)=>s+r.x.amt,0);o.lostMonths=Math.round(err.reduce((s,r)=>s+r.a.lost,0)/amt*100)/100;o.gapMonths=Math.round(err.reduce((s,r)=>s+r.a.gap,0)/err.length*100)/100}catch(e){}
+ o.from={t1:!!h1,t2:!!h2,t2at:h2?h2.at:null,t1at:h1?h1.at:null};
+ return o;
+}
+function defaults(){const L=linkedDefaults();return Object.assign({v:1,scen:'full',households:2000000,rate:.02,spread:false,hoursDay:7,holidays:12,leaveDays:36,shrink:.20,basic:8260,transport:700,pension:.09,supRatio:10,supMult:1.35,trainPer:5000,system:10e6,avgPay:1469,objRate:.30,partialFrac:.30,recover:0,lead:5,team:null,monthly:3e9},L)}
+
+/* ---------- engine ---------- */
+const WDY=261,WDM=21;
+function capacity(P){
+ const leaveWD=Math.round(P.leaveDays*5/7),avail=WDY-P.holidays-leaveWD,daily=P.hoursDay*(1-P.shrink),att=avail/WDY;
+ return {leaveWD,avail,daily,att,year:avail*daily,month:avail*daily/12,perDay:daily*att};
+}
+function demand(P,scen){
+ const F=P.households*P.rate,stops=F*P.stopShare,partial=F-stops;
+ let held=0,obj=0;
+ if(scen==='today'){obj=F*P.objRate}
+ else if(scen==='protect'){held=stops;obj=partial*P.objRate}
+ else{held=F}
+ const pro=held*P.proShare;
+ return {F,stops,partial,held,obj,pro,reviewed:held+obj,hours:(held+obj)*P.minutes/60,hoursHeld:held*P.minutes/60,hoursPro:pro*P.minutes/60,hoursObj:obj*P.minutes/60};
+}
+function staffing(P,scen){
+ const cap=capacity(P),d=demand(P,scen);
+ const avg=d.hours/cap.month;
+ const sPro=d.hoursPro/(P.pt*cap.perDay),sHeld=d.hoursHeld/(P.rt*cap.perDay);
+ const sObj=d.hoursObj/(WDM*cap.perDay); // objections arrive spread across the month
+ const spike=Math.max(sPro,sHeld)+sObj;
+ const req=Math.max(1,Math.ceil(P.spread?avg*1.05:Math.max(spike,avg)));
+ return {cap,d,avg,spike,sPro,sHeld,req,sup:Math.ceil(req/P.supRatio)};
+}
+/* day-by-day simulation over 12 months of working days; urgent cases first */
+function simulate(P,scen,N){
+ const cap=capacity(P),d=demand(P,scen),days=12*WDM;
+ const perCase=P.minutes/60,capCases=N*cap.perDay/perCase;
+ const q=[];let served=0,within=0,waitSum=0,maxW=0,payN=0,heldServed=0,blSum=0;const series=[];const crossed=w=>w>P.lead?1+Math.floor((w-P.lead-1)/WDM):0;
+ for(let t=0;t<days;t++){
+  // arrivals
+  if(d.held>0){if(P.spread){q.push({t,pro:1,n:d.pro/WDM},{t,pro:0,n:(d.held-d.pro)/WDM})}else if(t%WDM===0){q.push({t,pro:1,n:d.pro},{t,pro:0,n:d.held-d.pro})}}
+  if(d.obj>0)q.push({t,pro:0,obj:1,n:d.obj/WDM});
+  q.sort((a,b)=>(b.pro-a.pro)||(a.t-b.t));
+  let c=capCases;
+  while(c>1e-9&&q.length){const b=q[0],k=Math.min(b.n,c);const w=t-b.t+1;served+=k;waitSum+=k*w;if(w>maxW)maxW=w;if(w<=(b.pro?P.pt:P.rt))within+=k;if(!b.obj){heldServed+=k;payN+=k*crossed(w)}b.n-=k;c-=k;if(b.n<=1e-9)q.shift()}
+  const bl=q.reduce((s,b)=>s+b.n,0);blSum+=bl;series.push(bl);
+ }
+ const arrivals=(d.held+d.obj)*12,avgW=served?waitSum/served:0,avgBL=blSum/days,lam=arrivals/days;
+ return {series,served,within,share:served?within/served:0,avgW,maxW,endBL:series[series.length-1],avgBL,lam,little:lam*Math.max(0,avgW-1),payPerHeld:heldServed>0?payN/heldServed:0,arrivals,N,capCases};
+}
+function budget(P,scen,N,sim){
+ const st=staffing(P,scen),sup=Math.ceil(N/P.supRatio);
+ const per=(P.basic+P.transport)*12+P.basic*12*P.pension;
+ const staff=N*per,supv=sup*per*P.supMult,train=N*P.trainPer;
+ const d=st.d,correctHeld=d.held*(1-P.wrong)*12;
+ const interim=correctHeld*P.avgPay*(sim?sim.payPerHeld:0)*(1-P.recover);
+ const ongoing=staff+supv+train+interim,year1=ongoing+(scen==='today'?0:P.system);
+ // benefit: riyals and months of support kept, compared with today
+ const wrongPerYear=d.F*P.wrong*12;
+ const lossToday=wrongPerYear*P.lostMonths*P.avgPay;
+ let loss=lossToday,kept=0;
+ if(scen==='protect'){const wp=d.partial*P.wrong*12;loss=wp*P.lostMonths*P.avgPay*P.partialFrac;kept=d.stops*P.wrong*12*P.gapMonths}
+ if(scen==='full'){loss=0;kept=wrongPerYear*P.gapMonths}
+ const protectedR=lossToday-loss;
+ const program=P.monthly*12;
+ return {N,sup,per,staff,supv,train,interim,system:scen==='today'?0:P.system,ongoing,year1,lossToday,loss,protectedR,kept,program,pct:ongoing/program,perCase:(staff+supv+train)/((d.reviewed||1)*12),perRiyal:ongoing?protectedR/ongoing:0,wrongPerYear};
+}
+function run(P,scen,team){
+ const st=staffing(P,scen),N=team||st.req,sim=simulate(P,scen,N),simReq=N===st.req?sim:simulate(P,scen,st.req);
+ return {scen,st,N,sim,simReq,bud:budget(P,scen,N,sim),budReq:budget(P,scen,st.req,simReq)};
+}
+const SENS=[['rate','Monthly rate of flagged cuts'],['minutes','Minutes per case'],['shrink','Shrinkage'],['wrong','Share of flags that are wrong'],['rt','Review target (working days)'],['basic','Reviewer basic salary']];
+function sensitivity(P,scen){
+ const base=run(P,scen);const out=SENS.map(([k,t])=>{const lo=Object.assign({},P),hi=Object.assign({},P);
+  if(k==='rt'){lo.rt=Math.max(3,Math.round(P.rt*.75));hi.rt=Math.round(P.rt*1.25)}else if(k==='shrink'){lo.shrink=P.shrink*.75;hi.shrink=Math.min(.6,P.shrink*1.25)}else{lo[k]=P[k]*.75;hi[k]=P[k]*1.25}
+  const a=run(lo,scen),b=run(hi,scen);return {k,t,lo:a,hi:b,loC:a.budReq.ongoing,hiC:b.budReq.ongoing,loN:a.st.req,hiN:b.st.req}});
+ out.sort((x,y)=>Math.abs(y.hiC-y.loC)-Math.abs(x.hiC-x.loC));return {base,out};
+}
+const SCN={today:{t:'Today',d:'A person looks at a cut only after the family objects. Payments stop first.'},protect:{t:'Protect first',d:'Full stops are held for a person before they take effect; partial cuts go ahead with notice.'},full:{t:'Full Tabayyun',d:'Every cut is held for a person, and the payment continues until the review ends.'}};
+window.T3D={SRC,C,defaults,linkedDefaults,capacity,demand,staffing,simulate,budget,run,sensitivity,SENS,SCN,WDY,WDM};
+})();
+
+</script>
+<script>
+/* ===== Tool 3 · Resource — interface ===== */
+(function(){
+'use strict';
+const D=window.T3D;if(!D)return;
+const root=document.getElementById('v-resource');
+const {SRC,C,SCN}=D;
+const $=s=>root.querySelector(s),$$=s=>[...root.querySelectorAll(s)];
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const n0=v=>Math.round(v).toLocaleString('en-US');
+const n1=v=>(Math.round(v*10)/10).toLocaleString('en-US');
+const M=v=>window.moneyHTML?window.moneyHTML(v,true):'SAR '+n0(v);
+const mt=v=>{const u=window.CUR==='USD',x=u?v/3.75:v,a=Math.abs(x),p=u?'US$':'SAR ';return p+(a>=1e9?n1(x/1e9)+' bn':a>=1e6?n1(x/1e6)+' M':n0(x))};
+const pct=v=>v>0&&v<.001?'under 0.1%':(Math.round(v*1000)/10)+'%';
+const pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+function toast(t){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)}
+
+/* ---------- state ---------- */
+let P=D.defaults();
+try{const raw=localStorage.getItem('tab-t3');if(raw){const o=JSON.parse(raw);if(o&&o.v===1){const L=D.linkedDefaults();P=Object.assign(D.defaults(),o,{from:L.from})}}}catch(e){}
+function save(){try{localStorage.setItem('tab-t3',JSON.stringify(P))}catch(e){}}
+
+/* ---------- inputs ---------- */
+// key, label, min, max, step, format, tag, note, refs
+const TAG={linked:['Linked','lk'],sourced:['Sourced','sc'],derived:['Derived','dv'],assume:['Assumption','as']};
+const fP=v=>pct(v),fN=v=>n0(v),fD=v=>pl(v,'working day'),fM=v=>n0(v)+' min',fS=v=>'SAR '+n0(v),fMo=v=>n1(v)+' months';
+const MAIN=[
+ ['rate','Monthly rate of flagged cuts',.005,.06,.0025,fP,'assume','Share of households whose payment the monthly check would cut or stop. Not published.',[]],
+ ['minutes','Minutes of work per case',10,60,1,fM,'linked','From Tool 2’s time model and shift.',[]],
+ ['shrink','Shrinkage (time not spent on cases)',.1,.4,.01,fP,'sourced','Training, meetings, breaks and sickness. Benchmarks: 15–20% internal.',[9,11]],
+ ['wrong','Share of flagged cuts that are wrong',.02,.6,.01,fP,'assume','No public figure; Tool 1 uses the same setting. Tool 2’s practice cases are not a real-world rate.',[]],
+ ['rt','Review target',3,20,1,fD,'linked','From Tool 1 and Tool 2. Published objection target: 10 working days.',[]],
+ ['lead','Working days between the monthly check and the payment it affects',0,15,1,fD,'assume','Results are announced shortly before each payment. More lead time means fewer payments made while checking.',[17]]];
+const MORE=[
+ ['households','Heads of household',1e6,3e6,50000,fN,'sourced','More than 2 million in November 2026.',[1]],
+ ['stopShare','Share of flagged cuts that stop the payment',.3,1,.01,fP,'linked','From Tool 2’s case mix.',[]],
+ ['proShare','Share of held cases that are urgent (protect target)',0,1,.01,fP,'linked','From Tool 2’s routes.',[]],
+ ['pt','Protect target for urgent cases',1,10,1,fD,'linked','From Tool 2.',[]],
+ ['objRate','Share of cut families who object (today)',.05,.8,.01,fP,'assume','Not published.',[]],
+ ['hoursDay','Working hours a day',5,8,.5,v=>n1(v)+' h','sourced','Civil service: 7 hours, Sunday to Thursday.',[2]],
+ ['holidays','Public holidays on working days, per year',0,25,1,fN,'assume','Eid holidays, Founding Day and National Day.',[]],
+ ['leaveDays','Annual leave, days a year',0,45,1,fN,'sourced','36 days; counted here as about 26 working days.',[3]],
+ ['basic','Reviewer basic salary a month',5000,14000,50,fS,'sourced','Grade 7 midpoint (SAR 7,010–9,510). GASTAT average Saudi wage: SAR 11,034.',[4,6]],
+ ['transport','Transport allowance a month',0,1500,50,fS,'sourced','Fixed allowance.',[5]],
+ ['pension','Employer pension contribution',0,.15,.005,fP,'sourced','9% of the wage.',[7]],
+ ['supRatio','Reviewers per supervisor',5,20,1,fN,'assume','',[]],
+ ['supMult','Supervisor cost compared with a reviewer',1,2,.05,v=>(Math.round(v*100)/100)+'×','assume','',[]],
+ ['trainPer','Training per reviewer a year',0,20000,500,fS,'assume','',[]],
+ ['system','One-off case system (year 1)',0,50e6,1e6,fS,'assume','A case-management system for queues, notices and logs.',[]],
+ ['avgPay','Average monthly payment',800,2500,1,fS,'sourced','November 2026 average.',[1]],
+ ['lostMonths','Months of support lost for good per wrong cut, today',0,6,.05,fMo,'linked','From Tool 1’s household stress test.',[]],
+ ['gapMonths','Months without support per wrong cut, today',0,6,.05,fMo,'linked','From Tool 1’s household stress test.',[]],
+ ['partialFrac','Size of a partial cut (share of the payment)',.1,.9,.05,fP,'assume','',[]],
+ ['recover','Share of payments-while-checking recovered later',0,1,.05,fP,'assume','US Medicaid lets agencies recover benefits continued during an appeal that is lost.',[15]],
+ ['monthly','Program payments a month',2e9,4e9,1e8,v=>'SAR '+n1(v/1e9)+' bn','sourced','November 2026: SAR 3bn.',[1]]];
+const ALL=[...MAIN,...MORE];
+function sliderHTML(x){const [k,l,mn,mx,st,f,tag,note,refs]=x;const v=P[k];return `<div class="knob"><label for="s3-${k}">${l} <output id="o3-${k}">${f(v)}</output></label><input type="range" id="s3-${k}" data-k="${k}" min="${mn}" max="${mx}" step="${st}" value="${v}"><p><span class="ptag ${TAG[tag][1]}">${TAG[tag][0]}</span> ${esc(note)}${refs.length?C(...refs):''}</p></div>`}
+function renderInputs(){
+ $('#t3scards').innerHTML=Object.entries(SCN).map(([k,s])=>`<button type="button" role="radio" class="scard" data-scen="${k}" aria-checked="${P.scen===k}"><span class="k">${k==='full'?'Tabayyun’s proposal':k==='protect'?'Middle option':'Status quo'}</span><b>${s.t}</b><span>${s.d}</span></button>`).join('');
+ $('#t3sliders').innerHTML=MAIN.map(sliderHTML).join('')+`<div class="knob"><label class="tog" style="margin-top:6px"><input type="checkbox" id="s3-spread" ${P.spread?'checked':''}><span>Spread the monthly check across the month<small>Instead of checking everyone at once, check a share of households each working day. Cases then arrive evenly.</small></span></label></div>`;
+ $('#t3more2').innerHTML=`<div class="knob"><label for="s3-level">Level from Tool 1 <output>${['','I','II','III','IV'][P.level]}</output></label><select id="s3-level" style="height:40px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:600 14px Inter">${[4,3,2,1].map(l=>`<option value="${l}"${P.level===l?' selected':''}>Level ${['','I','II','III','IV'][l]}</option>`).join('')}</select><p><span class="ptag lk">Linked</span> Shown for reference; the scenario decides which cuts are held.</p></div>`+MORE.map(sliderHTML).join('');
+ renderProv();
+}
+function renderProv(){
+ $('#t3prov').innerHTML=`<thead><tr><th>Input</th><th>Value</th><th>Type</th><th>Where it comes from</th></tr></thead><tbody>${ALL.map(x=>`<tr><td data-l="Input">${x[1]}</td><td data-l="Value"><b>${x[5](P[x[0]])}</b></td><td data-l="Type"><span class="ptag ${TAG[x[6]][1]}">${TAG[x[6]][0]}</span></td><td data-l="Source">${esc(x[7])||'Tabayyun’s setting.'}${x[8].length?C(...x[8]):''}</td></tr>`).join('')}</tbody>`;
+ const f=P.from||{};
+ $('#t3handoff').innerHTML=f.t2?`<b>Received from Tool 2</b> (${new Date(f.t2at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}): ${(()=>{let h=null;try{h=window.T2HANDOFF||JSON.parse(localStorage.getItem('tab-t2-handoff')||'null')}catch(e){}const L=D.linkedDefaults();return `${n0(L.minutes)} minutes per case${h&&h.decided?` (average of the ${n0(h.decided)} cases you decided)`:''}, ${pct(L.proShare)} of held cases urgent, a ${n0(L.rt)}-working-day review target and a ${n0(L.pt)}-day urgent target.`})()} ${f.t1?'Tool 1’s level and stress-test results are linked too.':''}`:`<b>Nothing received from Tool 2 yet.</b> Linked inputs use Tool 2’s time model and the Citizen’s Account as assessed in Tool 1. <a href="#review">Open Tool 2</a> and press “Send workload to Tool 3” to use your own shift.`;
+}
+
+/* ---------- results ---------- */
+let R={};
+function compute(){R={cur:D.run(P,P.scen,P.team),all:{today:D.run(P,'today'),protect:D.run(P,'protect'),full:D.run(P,'full')}};R.sens=D.sensitivity(P,P.scen);return R}
+function renderStaff(){
+ const r=R.cur,st=r.st,d=st.d,cap=st.cap;
+ const wrongM=d.F*P.wrong,proxy=2.9e9/108/P.avgPay;
+ const mx=Math.max(st.avg,st.spike,st.avg*1.05)*1.08;
+ const bar=(v,cls,lbl)=>`<div class="sb"><span class="sbl">${lbl}</span><div class="sbt"><i class="${cls}" style="width:${v/mx*100}%"></i></div><b>${n0(Math.ceil(v))}</b></div>`;
+ $('#t3-staff').innerHTML=`<h2>Demand and staffing · ${SCN[P.scen].t}</h2>
+ <div class="btot"><div><b>${n0(d.F)}</b><span>cuts flagged a month (${n0(P.households)} households × ${pct(P.rate)})</span></div><div><b>${n0(d.reviewed)}</b><span>cases a person reviews a month${d.held?` (${n0(d.held)} held before the cut${d.obj?`, ${n0(d.obj)} objections`:''})`:' (objections only)'}</span></div><div><b>${n0(d.hours)} h</b><span>of review work a month (${n0(P.minutes)} minutes per case)</span></div><div><b>${n0(st.req)} + ${n0(st.sup)}</b><span>reviewers needed, plus supervisors (1 per ${P.supRatio})</span></div></div>
+ <div class="two3"><div><h3>How many hours one reviewer gives</h3>
+  <table class="calc"><tr><td>Working days a year (Sunday to Thursday)</td><td class="r">${D.WDY}</td></tr><tr><td>− public holidays on working days</td><td class="r">${P.holidays}</td></tr><tr><td>− annual leave (${P.leaveDays} days ≈ working days)${C(3)}</td><td class="r">${cap.leaveWD}</td></tr><tr class="tt"><td>Days at work</td><td class="r">${cap.avail}</td></tr><tr><td>× hours a day${C(2)}</td><td class="r">${P.hoursDay}</td></tr><tr><td>× (1 − shrinkage ${pct(P.shrink)})${C(9,10)}</td><td class="r">${n1(1-P.shrink)}</td></tr><tr class="tt"><td>Productive hours a year</td><td class="r">${n0(cap.year)}</td></tr><tr><td>Productive hours a month</td><td class="r">${n1(cap.month)}</td></tr></table></div>
+ <div><h3>Three ways to count the team</h3>${bar(st.avg,'a','Monthly average')}${bar(st.spike,'s','Clear the spike in time')}${bar(st.avg*1.05,'p','Checks spread across the month')}
+  <p class="note" style="margin-top:10px">Average: ${n0(d.hours)} h ÷ ${n1(cap.month)} h per reviewer. Spike: urgent cases (${pct(P.proShare)}) cleared within ${pl(P.pt,'working day')} and all held cases within ${pl(P.rt,'working day')}, with ${pct(cap.att)} of staff at work on a given day. Spread: the average plus 5% for day-to-day variation <span class="assume">Our margin</span>.</p>
+  <div class="ctx2"><b>${P.spread?'You have spread the checks across the month.':(Math.max(st.spike,st.avg)/(st.avg||1)>=1.15?`The spike makes the team ${n1(Math.max(st.spike,st.avg)/(st.avg||1))} times the average.`:'The spike adds little here.')}</b> ${P.spread?`The team can be sized near the average: ${n0(st.req)} instead of ${n0(Math.ceil(Math.max(st.spike,st.avg)))}.`:`Sizing on the average would leave cases waiting past the target every month. Spreading the monthly check across the month would cut the team from ${n0(st.req)} to about ${n0(Math.ceil(st.avg*1.05))}.`}</div></div></div>
+ <div class="xcheck"><span class="k">Cross-check with published figures</span><p>The program has paid SAR 2.9bn in back pay over 108 payments${C(1)}. At the average payment that is about <b>${n0(proxy)}</b> family-months of support repaid every month, after the harm. At 2 to 5 months per family, that is roughly ${n0(proxy/5)} to ${n0(proxy/2)} families a month whose cut was reversed <span class="dvtag">Derived</span>. Your settings imply <b>${n0(wrongM)}</b> wrong cuts a month. ${wrongM<proxy/5?'That is below what back pay alone suggests, so your settings may be too low.':wrongM>proxy*1.5?'That is well above what back pay suggests; many wrong cuts may never be objected to, or your settings may be high.':'That is in line with what back pay suggests.'}</p></div>`;
+}
+function niceStep(x){const p=Math.pow(10,Math.floor(Math.log10(Math.max(x,1e-9)))),f=x/p;return (f<=1?1:f<=2?2:f<=2.5?2.5:f<=5?5:10)*p}
+window.T3nice=niceStep;
+function simChart(a,b){
+ const W=900,H=260,m={l:56,r:12,t:16,b:30},n=a.series.length;const top=Math.max(1,...a.series,...(b?b.series:[])),stp=niceStep(top/4),mx=Math.ceil(top/stp)*stp;
+ const X=i=>m.l+i/(n-1)*(W-m.l-m.r),Y=v=>H-m.b-v/mx*(H-m.t-m.b);
+ const path=s=>s.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ');
+ let g='';for(let v=0;v<=mx+1e-9;v+=stp){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E8EF"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="#66758C">${v>=1000?n1(v/1000)+'k':n0(v)}</text>`}
+ for(let k=0;k<12;k++){g+=`<text x="${X(k*D.WDM)+18}" y="${H-10}" font-size="11" fill="#66758C">M${k+1}</text>`}
+ if(b&&b!==a)g+=`<path d="${path(b.series)}" fill="none" stroke="#00917F" stroke-width="2"/>`;
+ g+=`<path d="${path(a.series)}" fill="none" stroke="#B07F12" stroke-width="2"/>`;
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Cases waiting each working day over twelve months">${g}</svg>`;
+}
+function renderSim(){
+ const r=R.cur,st=r.st,N=r.N,maxN=Math.max(20,Math.ceil(Math.max(st.req,st.spike)*1.6));
+ $('#t3-sim').innerHTML=`<h2>12-month backlog · ${SCN[P.scen].t}</h2>
+ <div class="simctl"><div class="knob" style="flex:1;min-width:240px"><label for="s3-team">Your team size <output id="o3-team">${n0(N)} reviewers</output></label><input type="range" id="s3-team" min="1" max="${maxN}" step="1" value="${N}"></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn line sm" type="button" data-team="req">Required (${n0(st.req)})</button><button class="btn line sm" type="button" data-team="avg">Average-based (${n0(Math.ceil(st.avg))})</button></div></div><div id="simOut"></div>`;
+ renderSimOut();
+}
+function renderSimOut(){
+ const r=R.cur,st=r.st,s=r.sim,q=r.simReq,N=r.N,box=$('#simOut');if(!box)return renderSim();
+ box.innerHTML=`<div class="mcgrid light"><div><b>${pct(s.share)}</b><span>of cases decided within target (required team: ${pct(q.share)})</span></div><div><b>${n1(s.avgW)} ${Math.round(s.avgW*10)===10?'day':'days'}</b><span>average working days to a decision; longest ${n0(s.maxW)}</span></div><div><b>${n0(s.endBL)}</b><span>cases still waiting at the end of the year</span></div><div><b>${n1(s.payPerHeld)}</b><span>payments made while checking, per held case</span></div></div>
+ <div class="legend"><span><i style="background:#B07F12"></i>Your team (${n0(N)})</span>${N!==st.req?`<span><i style="background:#00917F"></i>Required team (${n0(st.req)})</span>`:''}</div>
+ <div class="simwrap">${simChart(s,N!==st.req?q:null)}</div>
+ <p class="note swipe">Swipe the chart sideways to see all twelve months.</p><p class="note">Cases waiting at the end of each working day. Urgent cases are decided first; within each group, first in, first out. ${P.spread?'Checks are spread evenly across the month.':'All checks happen on the first working day of each month.'}</p>
+ <div class="ctx2"><b>Little’s Law check${C(8)}.</b> Average cases waiting (${n0(s.avgBL)}) should be close to arrivals per working day (${n0(s.lam)}) × average days a case is still waiting at the end of a day (${n1(Math.max(0,s.avgW-1))}; the day of the decision is not counted) = ${n0(s.little)}. ${Math.abs(s.little-s.avgBL)<=Math.max(50,s.avgBL*.25)?'They agree, so the simulation is consistent.':'They differ because the year ends with a backlog or the monthly spikes are uneven; the law holds over long, steady periods.'}</div>`;
+}
+function renderBudget(){
+ const r=R.cur,b=r.bud,base=R.all.today.bud;
+ const parts=[['Reviewers',b.staff,'#2A6C9F'],['Supervisors',b.supv,'#5B8FC0'],['Training',b.train,'#9AB8D8'],['Payments while checking',b.interim,'#B07F12']];
+ const tot=parts.reduce((s,p)=>s+p[1],0)||1;
+ const leadFix=Object.assign({},P,{lead:Math.max(P.lead,P.rt)}),lf=D.run(leadFix,P.scen,P.team);
+ $('#t3-budget').innerHTML=`<h2>Budget · ${SCN[P.scen].t}</h2>
+ <div class="comp" role="img" aria-label="Composition of the yearly cost">${parts.map(p=>`<i style="width:${p[1]/tot*100}%;background:${p[2]}" title="${p[0]}: ${mt(p[1])}"></i>`).join('')}</div>
+ <div class="legend">${parts.map(p=>`<span><i style="background:${p[2]}"></i>${p[0]} ${mt(p[1])}</span>`).join('')}</div>
+ <div class="scroll"><table class="gap stack" style="margin-top:12px"><thead><tr><th>Cost line</th><th>How it is worked out</th><th class="r">A year</th></tr></thead><tbody>
+  <tr><td data-l=""><b>Reviewers</b></td><td data-l="How">${n0(r.N)} × (salary ${mt(P.basic)} + transport ${mt(P.transport)}) × 12 + ${pct(P.pension)} employer pension${C(4,5,7)}</td><td data-l="A year" class="r">${M(b.staff)}</td></tr>
+  <tr><td data-l=""><b>Supervisors</b></td><td data-l="How">${n0(b.sup)} at ${Math.round(P.supMult*100)/100}× a reviewer’s cost</td><td data-l="A year" class="r">${M(b.supv)}</td></tr>
+  <tr><td data-l=""><b>Training</b></td><td data-l="How">${mt(P.trainPer)} per reviewer</td><td data-l="A year" class="r">${M(b.train)}</td></tr>
+  <tr><td data-l=""><b>Payments while checking</b></td><td data-l="How">${n0(r.st.d.held*(1-P.wrong)*12)} correct cuts held a year × ${mt(P.avgPay)} × ${(Math.round(r.sim.payPerHeld*100)/100)} payments each${P.recover?` × (1 − ${pct(P.recover)} recovered)${C(15)}`:''}</td><td data-l="A year" class="r">${M(b.interim)}</td></tr>
+  <tr class="tt"><td data-l=""><b>Yearly cost</b></td><td data-l="How">${pct(b.pct)} of the ${mt(b.program)} the program pays a year${C(1)}</td><td data-l="A year" class="r"><b>${M(b.ongoing)}</b></td></tr>
+  <tr><td data-l=""><b>Year one only</b></td><td data-l="How">Adds the one-off case system</td><td data-l="A year" class="r">${M(b.year1)}</td></tr></tbody></table></div>
+ <div class="btot" style="margin-top:18px"><div><b>${M(b.protectedR)}</b><span>a year in support no longer lost by wrongly cut families</span></div><div><b>${n0(b.kept)}</b><span>family-months of support kept a year</span></div><div><b>${n1(b.perRiyal)}</b><span>riyals protected per riyal spent</span></div><div><b>${M(b.perCase)}</b><span>staff cost per case reviewed</span></div></div>
+ ${b.interim>0?`<div class="ctx2 warn"><b>The biggest cost is not the reviewers.</b> Payments made while a correct cut is checked are ${pct(b.interim/(b.ongoing||1))} of the yearly cost. They happen because the check runs ${pl(P.lead,'working day')} before the payment, which is less than the ${pl(P.rt,'working day')} review target. If the check ran at least ${pl(P.rt,'working day')} before the payment, those payments would fall to ${mt(lf.bud.interim)} and the yearly cost to ${mt(lf.bud.ongoing)}. These payments also go to families who were eligible the month before, not out of the economy.</div>`:''}
+ ${P.scen!=='today'?`<p class="note">Compared with today (${mt(base.ongoing)} a year for objection reviews only), this scenario adds ${mt(b.ongoing-base.ongoing)} a year.</p>`:''}`;
+}
+function renderSens(){
+ const S=R.sens,base=S.base.budReq.ongoing,mx=Math.max(...S.out.map(x=>Math.max(Math.abs(x.loC-base),Math.abs(x.hiC-base))))||1;
+ $('#t3-sens').innerHTML=`<h2>Which assumption matters most</h2><p class="lede" style="font-size:15px">Each input moved 25% down and 25% up, with the required team re-sized each time. The longest bars are where better data would change the plan most.</p>
+ <div class="torn">${S.out.map(x=>{const lo=x.loC-base,hi=x.hiC-base;const L=Math.min(lo,hi),Hh=Math.max(lo,hi);return `<div class="trow"><span class="tlab">${x.t}</span><div class="tt2"><u></u><i class="neg" style="width:${Math.max(0,-L)/mx*50}%;right:50%"></i><i class="pos" style="width:${Math.max(0,Hh)/mx*50}%;left:50%"></i></div><span class="tval">${mt(x.loC)} to ${mt(x.hiC)}<small>${n0(x.loN)} to ${n0(x.hiN)} reviewers</small></span></div>`}).join('')}</div>
+ <p class="note">Centre line: ${mt(base)} a year with ${n0(S.base.st.req)} reviewers. Teal: the cost falls; gold: it rises.</p>`;
+}
+function renderScen(){
+ const A=R.all,ks=['today','protect','full'];
+ const row=(l,f,b)=>`<tr><td data-l="">${b?'<b>'+l+'</b>':l}</td>${ks.map(k=>`<td data-l="${SCN[k].t}" class="r${P.scen===k?' on':''}">${f(A[k])}</td>`).join('')}</tr>`;
+ $('#t3-scen').innerHTML=`<h2>Three scenarios side by side</h2>
+ <div class="scroll"><table class="gap stack sct"><thead><tr><th>Measure</th>${ks.map(k=>`<th class="r${P.scen===k?' on':''}">${SCN[k].t}</th>`).join('')}</tr></thead><tbody>
+ ${row('Cases a person reviews a month',x=>n0(x.st.d.reviewed))}${row('Reviewed before the cut',x=>n0(x.st.d.held))}${row('Reviewers + supervisors',x=>n0(x.st.req)+' + '+n0(x.st.sup))}
+ ${row('Staff cost a year',x=>M(x.budReq.staff+x.budReq.supv+x.budReq.train))}${row('Payments while checking',x=>M(x.budReq.interim))}${row('Yearly cost',x=>M(x.budReq.ongoing),1)}${row('Share of program spending',x=>pct(x.budReq.pct))}
+ ${row('Support protected a year',x=>M(x.budReq.protectedR),1)}${row('Family-months of support kept',x=>n0(x.budReq.kept))}${row('Riyals protected per riyal spent',x=>n1(x.budReq.perRiyal))}</tbody></table></div>
+ <div class="ctx2"><b>Reading the comparison.</b> At a ${pct(P.wrong)} share of wrong flags, full Tabayyun costs ${mt(A.full.budReq.ongoing)} a year, or ${pct(A.full.budReq.pct)} of program spending, and keeps ${n0(A.full.budReq.kept)} family-months of support for families cut by mistake. ${A.full.budReq.perRiyal<1?'In riyals alone it costs more than it protects. Whether that is worth paying is a values question, which the Recommendation takes up: the harm falls on the families least able to absorb it, and most of the cost is payments to families who were eligible a month earlier.':'It protects more than it costs, even in riyals alone.'} Protect first costs ${mt(A.protect.budReq.ongoing)} a year and keeps ${n0(A.protect.budReq.kept)} family-months.</div>
+ <div class="exportrow">
+  <button class="btn gold" type="button" id="t3pdf">Download budget report (PDF)</button>
+  <button class="btn line" type="button" id="t3csv">Download budget table (CSV)</button>
+  <button class="btn line" type="button" id="t3save">Save plan</button>
+  <label class="btn line" for="t3load" style="cursor:pointer">Open a saved plan<input type="file" id="t3load" accept="application/json,.json" hidden></label>
+  <button class="btn" type="button" id="t3send">Send to Recommendation →</button>
+  <button class="btn line" type="button" id="t3reset">Reset to linked values</button>
+  <p>The report holds the inputs with their sources, staffing, the 12-month simulation, the budget, the sensitivity chart and the three scenarios.</p></div>`;
+}
+function renderLive(){const r=R.cur;$('#t3live').innerHTML=`<span class="lv lvIII" style="min-width:64px">${n0(r.st.req)}</span><span class="txt">Reviewers needed<small>${mt(r.bud.ongoing)} a year</small></span>`}
+$('#t3src').innerHTML=SRC.map(s=>`<li value="${s[0]}"><b>C${s[0]}.</b> ${esc(s[1])} <a href="${s[2]}" target="_blank" rel="noopener">Link</a></li>`).join('');$('#t3src').style.listStyle='none';
+const PARTS=[['t3-plan','Plan'],['t3-staff','Staffing'],['t3-sim','Backlog'],['t3-budget','Budget'],['t3-scen','Scenarios']];
+$('#t3nav').innerHTML=PARTS.map((p,i)=>`<button type="button" data-go3="${p[0]}">${i?`<b>${i}</b>`:''}${p[1]}</button>`).join('');
+
+function update(o){o=o||{};compute();if(!o.keepInputs)renderInputs();else renderProv();renderStaff();if(!o.keepSim)renderSim();else renderSimOut();renderBudget();renderSens();renderScen();renderLive();save()}
+window.T3={get P(){return P},set P(v){P=v},update,compute,get R(){return R},toast,mt,n0,n1,pct,ALL,TAG,SCN};
+
+/* ---------- events ---------- */
+const OFF=()=>64+($('#t3bar')?$('#t3bar').offsetHeight:0)+10;
+function go3(id){const el=document.getElementById(id);if(!el)return;window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-OFF(),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+root.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go3]');if(g){e.preventDefault();go3(g.dataset.go3);return}
+ const al=e.target.closest('a[href^="#t3-"]');if(al){e.preventDefault();go3(al.getAttribute('href').slice(1));return}
+ const sc=e.target.closest('[data-scen]');if(sc){P.scen=sc.dataset.scen;P.team=null;update();return}
+ const tm=e.target.closest('[data-team]');if(tm){const st=R.cur.st;P.team=tm.dataset.team==='req'?null:Math.ceil(st.avg);update({keepInputs:true});return}
+});
+root.addEventListener('input',e=>{const t=e.target;
+ if(t.dataset.k){const x=ALL.find(a=>a[0]===t.dataset.k);P[x[0]]=+t.value;const o=document.getElementById('o3-'+x[0]);if(o)o.textContent=x[5](P[x[0]]);P.team=null;update({keepInputs:true});return}
+ if(t.id==='s3-team'){P.team=+t.value;const o=$('#o3-team');if(o)o.textContent=n0(P.team)+' reviewers';update({keepInputs:true,keepSim:true});return}
+});
+root.addEventListener('change',e=>{const t=e.target;
+ if(t.id==='s3-spread'){P.spread=t.checked;P.team=null;update({keepInputs:true})}
+ else if(t.id==='s3-level'){P.level=+t.value;update({keepInputs:true})}});
+document.addEventListener('currency',()=>{try{update()}catch(e){}});
+window.addEventListener('hashchange',()=>{if(location.hash==='#resource'){const L=D.linkedDefaults();if(L.from.t2at&&L.from.t2at!==(P.from&&P.from.t2at)){['level','rt','pt','minutes','proShare','stopShare','lostMonths','gapMonths'].forEach(k=>P[k]=L[k]);P.from=L.from;P.team=null;toast('New figures received from Tool 2. Linked inputs updated.')}update()}});
+const secs=PARTS.map(p=>document.getElementById(p[0]));
+addEventListener('scroll',()=>requestAnimationFrame(()=>{if(!root.classList.contains('on'))return;const y=OFF()+40;let k=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<y)k=i});$$('#t3nav button').forEach((b,i)=>b.classList.toggle('on',i===k))}),{passive:true});
+window.T3go=go3;
+update();
+})();
+
+</script>
+<script>
+/* ===== Tool 3 · Resource — PDF report, CSV, files, hand-off ===== */
+(function(){
+'use strict';
+const D=window.T3D,T=window.T3;if(!D||!T)return;
+const root=document.getElementById('v-resource');
+const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const {mt,n0,n1,pct,SCN}=T;
+
+function chartP(s,q){
+ const W=640,H=200,m={l:46,r:8,t:10,b:22},n=s.series.length,top=Math.max(1,...s.series,...(q?q.series:[])),stp=window.T3nice(top/4),mx=Math.ceil(top/stp)*stp;
+ const X=i=>m.l+i/(n-1)*(W-m.l-m.r),Y=v=>H-m.b-v/mx*(H-m.t-m.b),path=a=>a.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ');
+ let g='';for(let v=0;v<=mx+1e-9;v+=stp){g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E8EF"/><text x="${m.l-6}" y="${Y(v)+3}" text-anchor="end" font-size="9" fill="#66758C">${v>=1000?n1(v/1000)+'k':n0(v)}</text>`}
+ for(let k=0;k<12;k++)g+=`<text x="${X(k*D.WDM)+10}" y="${H-6}" font-size="9" fill="#66758C">M${k+1}</text>`;
+ if(q)g+=`<path d="${path(q.series)}" fill="none" stroke="#00917F" stroke-width="1.6"/>`;
+ g+=`<path d="${path(s.series)}" fill="none" stroke="#B07F12" stroke-width="1.6"/>`;
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%">${g}</svg>`}
+
+function build(){
+ const P=T.P,R=T.compute(),r=R.cur,st=r.st,b=r.bud,A=R.all,ks=['today','protect','full'];
+ const ds=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+ const rh=t=>`<div class="rh"><span>Tabayyun · Tool 3 · Review capacity and budget</span><span>${esc(t)} · ${ds}</span></div>`;
+ const S=R.sens,base=S.base.budReq.ongoing;
+ const html=`<div class="pg cover"><div class="cv-top"><span class="brandp">Tabay<span>yun</span></span><span class="sm">Verify before harm · tabayyun.org</span></div>
+ <div class="cv-mid"><div class="cv-k">Tool 3 · Review capacity and budget</div><h1>Staffing and budget plan</h1><div class="sys">Citizen’s Account · ${esc(SCN[P.scen].t)}<br><span style="font-size:11pt">Ministry of Human Resources and Social Development (HRSD)</span></div>
+ <div class="cv-res"><div class="lvp lvIII" style="font-size:20pt">${n0(st.req)}</div><div><b>${n0(st.req)} reviewers and ${n0(st.sup)} supervisors</b><span>Yearly cost ${mt(b.ongoing)} (${pct(b.pct)} of program spending); year one ${mt(b.year1)}</span><span>Support protected ${mt(b.protectedR)} a year · ${n0(b.kept)} family-months kept</span></div></div></div>
+ <div class="cv-meta"><div><b>Prepared with</b>Tabayyun Tool 3, an independent academic project by Mohammed A. for PUBPOL 302: Policy Choice as Value Conflict, Duke University</div><div><b>Date</b>${ds}</div><div><b>Method</b>Demand × minutes per case; civil service hours and leave [C2][C3]; shrinkage [C9][C10]; spike staffing; day-by-day simulation with a Little’s Law check [C8]; civil service pay [C4][C5][C7]</div><div><b>Status</b>Not an official plan. Inputs marked as assumptions are Tabayyun’s. Tabayyun is not affiliated with HRSD, SDAIA or any government body.</div></div></div>
+ <div class="pg">${rh('Summary')}<h2>Summary</h2>
+ <div class="kp"><div><b>${n0(st.d.reviewed)}</b><span>cases a person reviews a month</span></div><div><b>${n0(st.req)} + ${n0(st.sup)}</b><span>reviewers + supervisors</span></div><div><b>${mt(b.ongoing)}</b><span>yearly cost (${pct(b.pct)} of program spending)</span></div><div><b>${n1(b.perRiyal)}</b><span>riyals protected per riyal spent</span></div></div>
+ <div class="box"><b>Staffing.</b> ${n0(st.d.hours)} hours of review a month. Sized on the monthly average, the team would be ${n0(Math.ceil(st.avg))}; to clear the monthly spike within the targets it needs ${n0(Math.ceil(Math.max(st.spike,st.avg)))}. ${P.spread?'Checks are spread across the month, so the team is sized near the average.':'Spreading the monthly check across the month would reduce the team to about '+n0(Math.ceil(st.avg*1.05))+'.'}</div>
+ <div class="box gold"><b>Cost drivers.</b> Payments made while correct cuts are checked: ${mt(b.interim)} a year, ${pct(b.interim/(b.ongoing||1))} of the cost. They arise because the check runs ${P.lead} working days before the payment, less than the ${P.rt}-day review target.</div>
+ <h3>Three scenarios</h3><table><thead><tr><th>Measure</th>${ks.map(k=>`<th class="r">${SCN[k].t}</th>`).join('')}</tr></thead><tbody>
+ ${[['Cases reviewed a month',x=>n0(x.st.d.reviewed)],['Reviewed before the cut',x=>n0(x.st.d.held)],['Reviewers + supervisors',x=>n0(x.st.req)+' + '+n0(x.st.sup)],['Staff cost a year',x=>mt(x.budReq.staff+x.budReq.supv+x.budReq.train)],['Payments while checking',x=>mt(x.budReq.interim)],['Yearly cost',x=>mt(x.budReq.ongoing)],['Share of program spending',x=>pct(x.budReq.pct)],['Support protected a year',x=>mt(x.budReq.protectedR)],['Family-months kept',x=>n0(x.budReq.kept)],['Protected per riyal spent',x=>n1(x.budReq.perRiyal)]].map(rw=>`<tr><td>${rw[0]}</td>${ks.map(k=>`<td class="r">${rw[1](A[k])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+ <div class="pg">${rh('Inputs')}<h2>Inputs and where they come from</h2><table class="t3in"><thead><tr><th>Input</th><th class="r">Value</th><th>Type</th><th>Source</th></tr></thead><tbody>${T.ALL.map(x=>`<tr><td>${x[1]}</td><td class="r">${x[5](P[x[0]])}</td><td>${T.TAG[x[6]][0]}</td><td class="sm">${esc(x[7]||'Tabayyun’s setting.')}${x[8].length?' '+x[8].map(n=>'[C'+n+']').join(''):''}</td></tr>`).join('')}</tbody></table></div>
+ <div class="pg">${rh('Staffing and backlog')}<h2>Staffing</h2>
+ <table><tbody><tr><td>Cuts flagged a month</td><td class="r">${n0(st.d.F)}</td></tr><tr><td>Held for review before the cut</td><td class="r">${n0(st.d.held)}</td></tr><tr><td>Objections reviewed</td><td class="r">${n0(st.d.obj)}</td></tr><tr><td>Hours of review a month</td><td class="r">${n0(st.d.hours)}</td></tr><tr><td>Productive hours per reviewer a month</td><td class="r">${n1(st.cap.month)}</td></tr><tr><td>Reviewers on the monthly average</td><td class="r">${n1(st.avg)}</td></tr><tr><td>Reviewers to clear the spike in time</td><td class="r">${n1(st.spike)}</td></tr><tr><td><b>Required team</b></td><td class="r"><b>${n0(st.req)}</b></td></tr></tbody></table>
+ <h2 style="margin-top:6mm">12-month backlog (team of ${n0(r.N)})</h2>${chartP(r.sim,r.N!==st.req?r.simReq:null)}
+ <p class="sm">Gold: the chosen team${r.N!==st.req?'; teal: the required team':''}. Cases waiting at the end of each working day.</p>
+ <table><tbody><tr><td>Decided within target</td><td class="r">${pct(r.sim.share)}</td></tr><tr><td>Average working days to a decision</td><td class="r">${n1(r.sim.avgW)}</td></tr><tr><td>Longest wait (working days)</td><td class="r">${n0(r.sim.maxW)}</td></tr><tr><td>Cases waiting at year end</td><td class="r">${n0(r.sim.endBL)}</td></tr><tr><td>Little’s Law check: average waiting vs arrivals × wait</td><td class="r">${n0(r.sim.avgBL)} vs ${n0(r.sim.little)}</td></tr></tbody></table></div>
+ <div class="pg">${rh('Budget')}<h2>Budget</h2><table><thead><tr><th>Cost line</th><th class="r">A year</th></tr></thead><tbody>
+ <tr><td>Reviewers (${n0(r.N)})</td><td class="r">${mt(b.staff)}</td></tr><tr><td>Supervisors (${n0(b.sup)})</td><td class="r">${mt(b.supv)}</td></tr><tr><td>Training</td><td class="r">${mt(b.train)}</td></tr><tr><td>Payments while checking</td><td class="r">${mt(b.interim)}</td></tr><tr><td><b>Yearly cost</b></td><td class="r"><b>${mt(b.ongoing)}</b></td></tr><tr><td>One-off case system (year one)</td><td class="r">${mt(b.system)}</td></tr><tr><td><b>Year one</b></td><td class="r"><b>${mt(b.year1)}</b></td></tr></tbody></table>
+ <h3>What it protects</h3><table><tbody><tr><td>Support no longer lost by wrongly cut families, a year</td><td class="r">${mt(b.protectedR)}</td></tr><tr><td>Family-months of support kept, a year</td><td class="r">${n0(b.kept)}</td></tr><tr><td>Riyals protected per riyal spent</td><td class="r">${n1(b.perRiyal)}</td></tr><tr><td>Staff cost per case reviewed</td><td class="r">${mt(b.perCase)}</td></tr></tbody></table>
+ <h3>Which assumption matters most (±25%)</h3><table><thead><tr><th>Input</th><th class="r">Yearly cost, low to high</th><th class="r">Reviewers</th></tr></thead><tbody>${S.out.map(x=>`<tr><td>${x.t}</td><td class="r">${mt(x.loC)} to ${mt(x.hiC)}</td><td class="r">${n0(x.loN)} to ${n0(x.hiN)}</td></tr>`).join('')}<tr><td><b>Base</b></td><td class="r"><b>${mt(base)}</b></td><td class="r"><b>${n0(S.base.st.req)}</b></td></tr></tbody></table></div>
+ <div class="pg">${rh('Sources')}<h2>Sources</h2><ol style="list-style:none;padding:0;font-size:8.5pt">${D.SRC.map(s=>`<li><b>C${s[0]}.</b> ${esc(s[1])} <a class="sm" href="${esc(s[2])}">${esc((()=>{try{return new URL(s[2]).hostname.replace(/^www\./,'')}catch(e){return s[2]}})())}</a></li>`).join('')}</ol>
+ <p class="sm">The monthly rate of flagged cuts, the share that are wrong, the share of families who object, holidays, supervisor and training costs, the case-system cost and the lead time before payment are Tabayyun’s assumptions. Salary figures come from salary guides and are cross-checked with GASTAT’s average wage.</p></div>`;
+ let box=document.getElementById('t1Print');if(!box){box=document.createElement('div');box.id='t1Print';document.body.appendChild(box)}
+ box.innerHTML=html;return box;
+}
+function print(){try{build();const old=document.title;document.title='Tabayyun Tool 3 budget report';document.documentElement.classList.add('print-t1');const done=()=>{document.documentElement.classList.remove('print-t1');document.title=old};window.addEventListener('afterprint',done,{once:true});setTimeout(()=>{try{window.print()}catch(e){done();T.toast('Printing is blocked here. Open the site in a browser tab to save the PDF.')}},60)}catch(e){console.error(e);T.toast('The report could not be built: '+e.message)}}
+window.T3Report=build;
+function csv(){const R=T.compute(),A=R.all,ks=['today','protect','full'],P=T.P;
+ const rows=[['Measure',...ks.map(k=>SCN[k].t)],['Cases reviewed a month',...ks.map(k=>Math.round(A[k].st.d.reviewed))],['Reviewed before the cut',...ks.map(k=>Math.round(A[k].st.d.held))],['Reviewers',...ks.map(k=>A[k].st.req)],['Supervisors',...ks.map(k=>A[k].st.sup)],['Reviewer cost (SAR a year)',...ks.map(k=>Math.round(A[k].budReq.staff))],['Supervisor cost (SAR a year)',...ks.map(k=>Math.round(A[k].budReq.supv))],['Training (SAR a year)',...ks.map(k=>Math.round(A[k].budReq.train))],['Payments while checking (SAR a year)',...ks.map(k=>Math.round(A[k].budReq.interim))],['Yearly cost (SAR)',...ks.map(k=>Math.round(A[k].budReq.ongoing))],['Year one cost (SAR)',...ks.map(k=>Math.round(A[k].budReq.year1))],['Share of program spending',...ks.map(k=>(A[k].budReq.pct*100).toFixed(2)+'%')],['Support protected (SAR a year)',...ks.map(k=>Math.round(A[k].budReq.protectedR))],['Family-months of support kept a year',...ks.map(k=>Math.round(A[k].budReq.kept))],[],['Input','Value']].concat(T.ALL.map(x=>[x[1],P[x[0]]]));
+ const txt=rows.map(r=>r.map(v=>{const s=String(v);return /[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}).join(',')).join('\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+txt],{type:'text/csv'}));a.download='tabayyun-tool3-budget.csv';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);T.toast('Budget table downloaded.')}
+root.addEventListener('click',e=>{
+ if(e.target.closest('#t3pdf')){print();return}
+ if(e.target.closest('#t3csv')){csv();return}
+ if(e.target.closest('#t3save')){const blob=new Blob([JSON.stringify({tabayyun:'tool3',saved:new Date().toISOString(),state:T.P},null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='tabayyun-tool3-plan-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);T.toast('Plan saved.');return}
+ if(e.target.closest('#t3reset')){T.P=D.defaults();T.update();T.toast('Reset to the linked and default values.');return}
+ if(e.target.closest('#t3send')){const R=T.compute(),A=R.all,P=T.P;const pack=k=>({reviewed:Math.round(A[k].st.d.reviewed),held:Math.round(A[k].st.d.held),reviewers:A[k].st.req,supervisors:A[k].st.sup,yearly:Math.round(A[k].budReq.ongoing),year1:Math.round(A[k].budReq.year1),pct:A[k].budReq.pct,protected:Math.round(A[k].budReq.protectedR),kept:Math.round(A[k].budReq.kept),interim:Math.round(A[k].budReq.interim)});
+  const h={from:'tool3',at:new Date().toISOString(),chosen:P.scen,spread:P.spread,lead:P.lead,rt:P.rt,wrong:P.wrong,rate:P.rate,scenarios:{today:pack('today'),protect:pack('protect'),full:pack('full')}};
+  try{localStorage.setItem('tab-t3-handoff',JSON.stringify(h))}catch(x){}window.T3HANDOFF=h;location.hash='#recommendation';return}
+});
+root.addEventListener('change',e=>{if(e.target.id!=='t3load')return;const f=e.target.files&&e.target.files[0];e.target.value='';if(!f)return;const rd=new FileReader();
+ rd.onload=()=>{try{const o=JSON.parse(rd.result);if(!o||o.tabayyun!=='tool3'||!o.state||o.state.v!==1)throw new Error('This is not a Tabayyun Tool 3 plan.');const s=Object.assign(D.defaults(),o.state);T.ALL.forEach(x=>{if(typeof s[x[0]]!=='number'||!isFinite(s[x[0]]))s[x[0]]=D.defaults()[x[0]]});T.P=s;T.update();T.toast('Opened the plan saved on '+String(o.saved||'').slice(0,10)+'.')}catch(x){T.toast('Could not open the file: '+x.message)}};rd.readAsText(f)});
+// banner on the Recommendation placeholder
+function bannerR(){const v=document.getElementById('v-recommendation');if(!v||!v.classList.contains('on'))return;let h=window.T3HANDOFF;if(!h)try{h=JSON.parse(localStorage.getItem('tab-t3-handoff')||'null')}catch(e){}if(!h)return;const sh=v.querySelector('.sheet');if(!sh)return;let b=v.querySelector('.handoff');if(!b){b=document.createElement('div');b.className='handoff';sh.insertBefore(b,sh.firstChild)}
+ const f=h.scenarios.full,p=h.scenarios.protect;b.innerHTML=`<b>Received from Tool 3</b> (${esc(new Date(h.at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))}): full Tabayyun needs ${n0(f.reviewers)} reviewers and costs ${mt(f.yearly)} a year (${pct(f.pct)} of program spending); protect first needs ${n0(p.reviewers)} and costs ${mt(p.yearly)}. The Recommendation uses these figures as its budget.`}
+window.addEventListener('hashchange',()=>setTimeout(bannerR,0));bannerR();
+})();
+
+</script>
+<script>if(!window.T3){var e3=document.getElementById('t3Err');if(e3){e3.hidden=false;e3.textContent='Tool 3 could not start in this browser. Please reload the page.'}}</script>
 <script>if(!window.T2){var e2=document.getElementById('t2Err');if(e2){e2.hidden=false;e2.textContent='Tool 2 could not start in this browser. Please reload the page.'}}</script>
 <script>if(!window.T1){var e=document.getElementById('t1Err');if(e){e.hidden=false;e.textContent='Tool 1 could not start in this browser. Please reload the page.'}}</script>
 </body>
