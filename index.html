@@ -629,6 +629,17 @@ footer p{max-width:90ch}
 
 .fb{margin-top:6px;font-size:12px;color:#2A6C9F;max-width:20em;line-height:1.35}.fb b{color:#2A6C9F}
 
+/* system picker: sits after "How it works"; hover (or keyboard focus) shows a short explanation */
+.syspick{border-bottom:0;padding-bottom:0;margin:30px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+.syspick .popt{position:relative;display:inline-flex}
+.syspick .popt button[data-tip]::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 10px);transform:translate(-50%,4px);width:max-content;max-width:min(280px,80vw);background:#15233A;color:#F2F5F9;font:400 13px/1.45 Inter,sans-serif;text-align:left;white-space:normal;padding:9px 12px;border-radius:8px;box-shadow:0 8px 24px rgba(21,35,58,.25);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s,transform .15s,visibility .15s;z-index:30}
+.syspick .popt button[data-tip]::before{content:"";position:absolute;left:50%;bottom:calc(100% + 4px);transform:translateX(-50%);border:6px solid transparent;border-top-color:#15233A;opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s;z-index:30}
+.syspick .popt button[data-tip]:hover::after,.syspick .popt button[data-tip]:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.syspick .popt button[data-tip]:hover::before,.syspick .popt button[data-tip]:focus-visible::before{opacity:1;visibility:visible}
+@media (hover:none){.syspick .popt button[data-tip]:focus::after,.syspick .popt button[data-tip]:focus::before{opacity:1;visibility:visible;transform:translate(-50%,0)}}
+.syspick .popt:first-child button[data-tip]::after{left:0;transform:translate(0,4px)}.syspick .popt:first-child button[data-tip]:hover::after,.syspick .popt:first-child button[data-tip]:focus-visible::after{transform:translate(0,0)}
+.syspick .popt:last-child button[data-tip]::after{left:auto;right:0;transform:translate(0,4px)}.syspick .popt:last-child button[data-tip]:hover::after,.syspick .popt:last-child button[data-tip]:focus-visible::after{transform:translate(0,0)}
+
 /* ================= TOOL 2 · REVIEW ================= */
 .t2 .handoffbox{margin:0 0 18px;padding:14px 18px;border-radius:14px;background:#EEF7F5;border:1px solid #BFE0D9;font-size:15px;color:var(--muted)}
 .t2 .handoffbox b{color:var(--ink)}
@@ -1560,11 +1571,6 @@ html.print-deck #t1Print{font:16px/1.4 Inter,Arial,sans-serif}
   <div class="wrap" style="margin-top:28px">
   <div class="err" id="t1Err" hidden></div>
   <div class="sheet reveal" id="t1-how">
-    <div class="syspick">
-      <b>Which system are you assessing?</b>
-      <div class="seg2" role="radiogroup" aria-label="Which system are you assessing?" id="t1preset"></div>
-      <p class="infobox" id="t1info" hidden></p>
-    </div>
     <span class="tag t">How it works</span>
     <h2 style="margin-top:14px">Six parts, one result</h2>
     <p class="lede">Each part feeds the next. The stress test shows what happens to real-looking families. Their results feed the group view, the data-source map feeds the score, and the score sets the level, the SDAIA tier and the safeguards required. Change anything and every part updates.</p>
@@ -1572,6 +1578,10 @@ html.print-deck #t1Print{font:16px/1.4 Inter,Arial,sans-serif}
     <h3 style="margin-top:30px">What we learned from six existing assessment tools</h3>
     <p class="lede" style="font-size:15px">Nothing here is invented from scratch. Each feature is adapted from a tool or method already in use, then fitted to Saudi institutions.</p>
     <div class="t1res" id="t1research"></div>
+    <div class="syspick">
+      <b>Which system are you assessing?</b>
+      <div class="seg2" role="radiogroup" aria-label="Which system are you assessing?" id="t1preset"></div>
+    </div>
   </div>
   </div>
 
@@ -3317,8 +3327,8 @@ $('#t1assume').innerHTML=`<thead><tr><th>Setting</th><th>What we used</th><th>Wh
 function renderLive(sc){const lvc=sc.critical?'lvC':'lv'+E.LV[sc.level];$('#t1live').innerHTML=`<span class="lv ${lvc}">${sc.critical?'!':E.LV[sc.level]}</span><span class="txt">${sc.critical?'Critical':'Level '+E.LV[sc.level]}<small>SDAIA: ${E.TIER[sc.tier]}</small></span>`}
 let infoK=null;
 function renderPresets(){const box=$('#t1preset');box.setAttribute('role','group');
- box.innerHTML=Object.entries(PRESETS).map(([k,p])=>`<span class="popt"><button type="button" data-pre="${k}" aria-pressed="${S.preset===k}">${p.l}</button><button type="button" class="info" data-info="${k}" aria-expanded="${infoK===k}" aria-controls="t1info" aria-label="What is “${p.l}”?">i</button></span>`).join('');
- const ib=$('#t1info');if(infoK){ib.hidden=false;ib.innerHTML=`<b>${PRESETS[infoK].l}:</b> ${PRESETS[infoK].n}`}else ib.hidden=true}
+ const at=t=>String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+ box.innerHTML=Object.entries(PRESETS).map(([k,p])=>`<span class="popt"><button type="button" data-pre="${k}" aria-pressed="${S.preset===k}" data-tip="${at(p.n)}" aria-describedby="tip-${k}">${p.l}</button><span class="sr-only" id="tip-${k}">${at(p.n)}</span></span>`).join('')}
 
 /* ---------- update ---------- */
 let CUR={};
@@ -4868,7 +4878,7 @@ const G={
   one:'The Citizen’s Account uses a computer system to check families’ records every month. Tool 1 asks: if that system makes a mistake, how badly could families be hurt? It gives the system a level from I (low) to IV (very high) and lists the protections it needs.',
   time:'About 10 minutes',
   steps:[
-   ['Pick the system to check','At the top of “How it works”, choose one of four options. Start with “Citizen’s Account today”. Tap the (i) next to an option for a one-line explanation.','“With Tabayyun’s safeguards” shows the same system after the recommendation, so you can compare.'],
+   ['Pick the system to check','Under “How it works”, choose one of four options. Start with “Citizen’s Account today”. Hover over an option to see a one-line explanation.','“With Tabayyun’s safeguards” shows the same system after the recommendation, so you can compare.'],
    ['Run the stress test','Part 1. Pick a family. The tool puts one wrong record into their file and shows what happens to their money, month by month. “Compare all 14 households” shows everyone at once.','Two families are “controls”: their record is right. They show the cost of checking.'],
    ['Repeat it 1,000 times','Press “1,000 what-if runs”. The test is repeated with small random changes, so you can see how sure the result is.','“Try a new set of 1,000” gives a fresh set of runs.'],
    ['See where errors come from','Part 2. Each record source, such as vehicle or property records, gets a score for how likely it is to be wrong and how much harm a mistake does. Red means high.','You can move the ratings if you disagree.'],
