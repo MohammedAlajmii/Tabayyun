@@ -1188,7 +1188,34 @@ html.print-deck #t1Print{font:16px/1.4 Inter,Arial,sans-serif}
 @media(max-width:600px){.pgx-grid{grid-template-columns:1fr}.pgx-focus{grid-template-columns:1fr}}
 @media print{.pgx-focus,.pgx-card{break-inside:avoid}}
 
-.brand{font-weight:600!important;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:9px}.brand .bm{width:22px;height:22px;flex:none}.brand .bw span{color:#3FC1AE}.brand .bw{white-space:nowrap;color:var(--ink)}
+.intro .px,.pband .px{opacity:.72}.brand{font-weight:600!important;letter-spacing:-.02em;display:inline-flex;align-items:center;gap:9px}.brand .bm{width:22px;height:22px;flex:none}.brand .bw span{color:#3FC1AE}.brand .bw{white-space:nowrap;color:var(--ink)}
+/* sleek menu */
+.menu-btn{border:0;background:transparent;padding:0 10px 0 0}
+.menu-btn:hover{color:var(--teal2)}
+.menu{top:0;left:0;bottom:0;border-radius:0;border:0;border-right:1px solid var(--line);padding:16px 0 0;display:flex;flex-direction:column}
+.menu-head{padding:0 16px 12px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.menu .close{border-radius:6px}
+.menu .grp{margin:16px 18px 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.menu a{border-radius:0;padding:9px 18px;border-left:2px solid transparent}
+.menu a:hover{background:rgba(255,255,255,.03)}
+.menu a.on{background:rgba(59,166,154,.08);border-left-color:var(--teal);color:var(--ink)}
+.menu .mlegal{margin-top:auto;display:flex;gap:18px;padding:14px 18px 18px;border-top:1px solid var(--line)}
+.menu .mlegal a{display:inline;min-height:0;padding:0;border:0;background:none;font-size:13px;color:var(--faint);text-decoration:none}
+.menu .mlegal a:hover,.menu .mlegal a.on{color:var(--teal2);background:none;text-decoration:underline}
+/* legal pages: quiet, plain */
+.lg{max-width:760px;padding-block:28px 8px}
+.lg .lgback{display:inline-block;font-size:14px;color:var(--faint);text-decoration:none;margin-bottom:14px;cursor:pointer;background:none;border:0;padding:0;font-family:inherit}
+.lg .lgback:hover{color:var(--teal2)}
+.lg .sheet{padding:clamp(22px,4vw,40px)}
+.lg h1{font-size:clamp(26px,3.4vw,34px)}
+.lg .lgdate{font-size:14px;color:var(--faint);margin:6px 0 18px}
+.lg .lgsum{background:#EEF7F5;border-left:3px solid #1F776D;padding:12px 16px;margin:0 0 8px;color:var(--ink);font-size:15.5px}
+.lg h2{font-size:18px;margin:26px 0 6px}
+.lg p,.lg li{color:var(--muted);font-size:15.5px;line-height:1.65}
+.lg p{margin:0 0 10px}
+.lg ul{margin:4px 0 10px;padding-left:20px}
+.lg code{font-size:13.5px;background:var(--card);padding:1px 5px;border-radius:3px}
+
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 22 22%27%3E%3Crect width=%2722%27 height=%2722%27 rx=%275%27 fill=%27%230F1B2D%27/%3E%3Crect x=%273%27 y=%273%27 width=%2716%27 height=%2716%27 rx=%272%27 fill=%27none%27 stroke=%27%233FC1AE%27 stroke-width=%271.8%27/%3E%3Cpath d=%27M7 8h8M11 8v7%27 stroke=%27%23ffffff%27 stroke-width=%272.2%27/%3E%3C/svg%3E">
 </head>
@@ -1208,6 +1235,7 @@ html.print-deck #t1Print{font:16px/1.4 Inter,Arial,sans-serif}
 <nav class="menu" id="menu" aria-label="Site menu" aria-hidden="true">
   <div class="menu-head"><span class="brand"><svg class="bm" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="20" height="20" rx="3" fill="none" stroke="#3FC1AE" stroke-width="2"/><path d="M6 7h10M11 7v9" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span class="bw">Tabay<span>yun</span></span></span><button class="close" id="closeBtn" aria-label="Close menu">✕</button></div>
   <div id="menuLinks"></div>
+  <div class="mlegal"><a href="#privacy" data-id="privacy">Privacy Policy</a><a href="#terms" data-id="terms">Terms of Use</a></div>
 </nav>
 
 <main>
@@ -2177,6 +2205,92 @@ html.print-deck #t1Print{font:16px/1.4 Inter,Arial,sans-serif}
   </div>
 </section>
 
+<section class="view" id="v-privacy">
+ <div class="wrap lg">
+  <button class="lgback" type="button" data-lgback>← Back</button>
+  <div class="sheet">
+   <h1>Privacy Policy</h1>
+   <p class="lgdate">Last updated 28 November 2026</p>
+   <p class="lgsum"><b>In short:</b> no accounts, no cookies, no tracking. What you type into the tools stays in your own browser.</p>
+
+   <h2>Who runs this site</h2>
+   <p>Tabayyun (tabayyun.org) is a student policy project by Mohammed A. for PUBPOL 302 at Duke University. It is not a government website.</p>
+
+   <h2>What we collect</h2>
+   <p>Nothing. The site has no sign-up, no forms that send data to us, no analytics, no advertising and no tracking. It does not set cookies.</p>
+
+   <h2>What stays in your browser</h2>
+   <p>So your work survives a reload and can pass from one tool to the next, the site saves a few items in your browser's local storage on your own device:</p>
+   <ul>
+    <li>your currency choice (SAR or US$);</li>
+    <li>your inputs in Tools 1, 2 and 3, and the results passed between them;</li>
+    <li>feedback you send from Tool 2 back to Tool 1.</li>
+   </ul>
+   <p>This information is never sent to us or anyone else. PDFs and CSV files you download are created in your browser. To delete everything, clear this site's data in your browser settings.</p>
+
+   <h2>Please don't enter real personal data</h2>
+   <p>The tools are for illustration and planning. Use sample or made-up cases, not real names, ID numbers, income or family details.</p>
+
+   <h2>Services that see basic technical data</h2>
+   <p>Like any website, loading these pages involves a few outside services. They can see technical details such as your IP address and browser type, under their own privacy policies:</p>
+   <ul>
+    <li><b>GitHub Pages</b> hosts the site;</li>
+    <li><b>Google Fonts</b> and <b>jsDelivr</b> supply the fonts.</li>
+   </ul>
+
+   <h2>Links to other sites</h2>
+   <p>Source links open other websites, which have their own privacy policies.</p>
+
+   <h2>Changes</h2>
+   <p>If this policy changes, the new version will be posted here with a new date.</p>
+
+   <h2>Contact</h2>
+   <p>Questions about this policy can be sent to the author, Mohammed A., through the PUBPOL 302 course at Duke University.</p>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="v-terms">
+ <div class="wrap lg">
+  <button class="lgback" type="button" data-lgback>← Back</button>
+  <div class="sheet">
+   <h1>Terms of Use</h1>
+   <p class="lgdate">Last updated 28 November 2026</p>
+   <p class="lgsum"><b>In short:</b> this is a student project for learning and discussion. It is not official, it is not advice, and it comes with no guarantees.</p>
+
+   <h2>1. What this site is</h2>
+   <p>Tabayyun is an educational project by Mohammed A. for PUBPOL 302: Policy Choice as Value Conflict, at Duke University. It sets out a policy proposal. It is not a policy in force.</p>
+
+   <h2>2. Not a government website</h2>
+   <p>Tabayyun is not affiliated with, endorsed by or speaking for HRSD, SDAIA, the Citizen's Account Program or any other agency it names. It does not decide or change anyone's eligibility or payments. For your own Citizen's Account, use the program's official channels.</p>
+
+   <h2>3. Names and logos</h2>
+   <p>Agency names and logos belong to their owners. They appear only to identify the bodies discussed.</p>
+
+   <h2>4. Accuracy</h2>
+   <p>Figures come from the public sources listed on each tab, as of the dates shown. The tools also use estimates and assumptions, which are labelled as ours. Information may be incomplete or out of date, so check the original source before relying on it.</p>
+
+   <h2>5. Not professional advice</h2>
+   <p>Nothing on this site is legal, financial or official policy advice.</p>
+
+   <h2>6. Using the tools</h2>
+   <p>The tools are for illustration and planning. Do not enter real personal data. You are responsible for how you use their results.</p>
+
+   <h2>7. Sharing</h2>
+   <p>You may share, quote and link to this site for educational and non-commercial purposes, with credit to "Tabayyun (tabayyun.org), Mohammed A." Cited sources belong to their own authors.</p>
+
+   <h2>8. No warranty</h2>
+   <p>The site is provided "as is", without warranties of any kind. To the extent the law allows, the author is not liable for any loss arising from its use.</p>
+
+   <h2>9. Changes</h2>
+   <p>These terms may be updated. The new version will be posted here with a new date.</p>
+
+   <h2>10. Contact</h2>
+   <p>Questions about these terms can be sent to the author, Mohammed A., through the PUBPOL 302 course at Duke University.</p>
+  </div>
+ </div>
+</section>
+
 <!-- OTHER TABS: filled from the plan below -->
 <div id="otherViews"></div>
 </main>
@@ -2523,7 +2637,8 @@ if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnim
 const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08}):null;
 document.querySelectorAll('.reveal').forEach(el=>io?io.observe(el):el.classList.add('in'));
 // menu
-let grp=null;$('#menuLinks').innerHTML=views.map(v=>{let h='';if(v.group!==grp){grp=v.group;if(grp)h+=`<div class="grp">${grp}</div>`;}return h+`<a href="#${v.id}" data-id="${v.id}">${v.name}<small>${v.sub}</small></a>`;}).join('');
+views.push({id:'privacy',name:'Privacy Policy',group:'',sub:'',legal:true},{id:'terms',name:'Terms of Use',group:'',sub:'',legal:true});
+let grp=null;$('#menuLinks').innerHTML=views.filter(v=>!v.legal).map(v=>{let h='';if(v.group!==grp){grp=v.group;if(grp)h+=`<div class="grp">${grp}</div>`;}return h+`<a href="#${v.id}" data-id="${v.id}">${v.name}<small>${v.sub}</small></a>`;}).join('');
 const body=document.body,menu=$('#menu'),btn=$('#menuBtn');
 function openMenu(o){body.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);menu.setAttribute('aria-hidden',!o);if(o)menu.querySelector('a.on,a')?.focus();}
 btn.addEventListener('click',()=>openMenu(true));$('#closeBtn').addEventListener('click',()=>openMenu(false));$('#scrim').addEventListener('click',()=>openMenu(false));
@@ -5146,6 +5261,12 @@ const A=[
  ['mewa','Ministry of Environment, Water and Agriculture',[['Reef','support for small farmers and rural families',18]]]];
 gr.innerHTML=A.map(a=>`<div class="pgx-card"><div class="pgx-lg">${L(a[0])}</div><div class="pgx-ag">${a[1]}</div><ul>${a[2].map(p=>`<li><b>${p[0]}</b>: ${p[1]}.${S(p[2])}</li>`).join('')}</ul></div>`).join('');
 window.PGX=1}catch(e){console.error('pgx',e)}})();
+
+</script>
+<script>
+(function(){try{
+document.addEventListener('click',e=>{if(e.target.closest('[data-lgback]')){e.preventDefault();if(history.length>1)history.back();else location.hash='#home'}});
+window.LEGAL=1}catch(e){console.error('legal',e)}})();
 
 </script>
 <script>if(!window.REC){var er=document.getElementById('rErr');if(er){er.hidden=false;er.textContent='The Recommendation could not start in this browser. Please reload the page.'}}</script>
