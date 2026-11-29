@@ -614,6 +614,18 @@ footer p{max-width:90ch}
 #t1Print svg{max-width:100%}
 #t1Print .money small{display:none}
 @media(max-width:600px){.obl.stack tr{grid-template-columns:1fr 1fr;column-gap:12px}.obl.stack td:first-child,.obl.stack td:last-child{grid-column:1/-1}.lcmp.stack tr{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:10px}.lcmp.stack td:first-child{grid-column:1/-1}#lensOut .lcmp.stack:first-of-type tr{grid-template-columns:1fr 1fr}#lensOut .lcmp.stack:first-of-type td:first-child,#lensOut .lcmp.stack:first-of-type td:nth-child(2),#lensOut .lcmp.stack:first-of-type td:last-child{grid-column:1/-1}}
+.syspick{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-bottom:22px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+.syspick>b{font:600 17px "Inter Tight",Inter,sans-serif;color:var(--ink)}
+.syspick .seg2{gap:4px}
+.popt{display:inline-flex;align-items:center;gap:2px}
+.popt [data-pre]{border:0;background:transparent;font:600 13.5px Inter,sans-serif;color:var(--muted);padding:0 10px;min-height:36px;border-radius:8px;cursor:pointer}
+.popt [data-pre][aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(21,35,58,.18)}
+.popt .info{width:22px;height:22px;border-radius:50%;border:1.5px solid #9AA8BC;background:#fff;color:#4D5D75;font:700 12px/1 Georgia,"Times New Roman",serif;font-style:italic;cursor:pointer;display:inline-grid;place-items:center;padding:0;margin-right:4px}
+.popt .info[aria-expanded=true]{background:#15233A;border-color:#15233A;color:#fff}
+.popt .info:focus-visible,.popt [data-pre]:focus-visible{outline:2px solid #3BA69A;outline-offset:2px}
+.infobox{flex-basis:100%;margin:2px 0 0;padding:10px 14px;border-radius:12px;background:#F3F6FA;border:1px solid var(--line);font-size:14px;color:var(--muted);max-width:760px}
+.infobox b{color:var(--ink)}
+.toastbtn{margin-left:10px;border:1px solid #6CC7B9;background:transparent;color:#6CC7B9;font:700 13px Inter,sans-serif;border-radius:8px;padding:4px 12px;cursor:pointer}
 
 </style>
 </head>
@@ -917,7 +929,7 @@ footer p{max-width:90ch}
     <div class="wrap intro-body">
       <div class="kick">Toolkit · Tool 1 of 3</div>
       <h1>Assess: stress‑test the system</h1>
-      <p>Before a ministry trusts an automated benefit system, it should know who that system hurts when a record is wrong, and by how much. This tool runs fourteen realistic Saudi households through the Citizen's Account's published rules, maps where record errors get in, scores the system the way Canada does, and places it in SDAIA's draft risk tiers.</p>
+      <p>Before a ministry trusts an automated benefit system, it should know who that system hurts when a record is wrong, and by how much. This tool runs realistic Saudi households through the Citizen's Account's published rules, maps where record errors get in, scores the system the way Canada does, and places it in SDAIA's draft risk tiers.</p>
       <div class="status"><i style="background:var(--teal)"></i>Opens on the Citizen's Account, filled in from the Status Quo tab. Every setting we chose is labelled as ours.</div>
       <div class="t1-actions"><button class="btn" type="button" data-go="t1-p1">Run the stress test</button><button class="btn ghost" type="button" data-go="t1-how">How the tool works</button></div>
     </div>
@@ -933,6 +945,11 @@ footer p{max-width:90ch}
   <div class="wrap" style="margin-top:28px">
   <div class="err" id="t1Err" hidden></div>
   <div class="sheet reveal" id="t1-how">
+    <div class="syspick">
+      <b>Which system are you assessing?</b>
+      <div class="seg2" role="radiogroup" aria-label="Which system are you assessing?" id="t1preset"></div>
+      <p class="infobox" id="t1info" hidden></p>
+    </div>
     <span class="tag t">How it works</span>
     <h2 style="margin-top:14px">Six parts, one result</h2>
     <p class="lede">Each part feeds the next. The stress test shows what happens to real-looking families. Their results feed the group view, the data-source map feeds the score, and the score sets the level, the SDAIA tier and the safeguards required. Change anything and every part updates.</p>
@@ -940,11 +957,6 @@ footer p{max-width:90ch}
     <h3 style="margin-top:30px">What we learned from six existing assessment tools</h3>
     <p class="lede" style="font-size:15px">Nothing here is invented from scratch. Each feature is adapted from a tool or method already in use, then fitted to Saudi institutions.</p>
     <div class="t1res" id="t1research"></div>
-    <div class="field" style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-      <b style="font-size:14px">Start from:</b>
-      <div class="seg2" role="radiogroup" aria-label="Starting preset" id="t1preset"></div>
-      <span class="note" id="t1presetNote"></span>
-    </div>
   </div>
   </div>
 
@@ -970,8 +982,8 @@ footer p{max-width:90ch}
 
     <div class="runbar">
       <button class="btn dark" type="button" id="runAll">Compare all 14 households ↓</button>
-      <button class="btn line" type="button" id="runMC">1,000 random trials ↓</button>
-      <span class="note">The case above uses the settings you chose. The comparison below runs every household with its own settings, and the trials draw the uncertain settings at random within the ranges given. Both update whenever you change a rule.</span>
+      <button class="btn line" type="button" id="runMC">1,000 what-if runs ↓</button>
+      <span class="note">The case above uses the settings you chose. The comparison below runs every household with its own settings, and the what-if runs replay the test with random timings within realistic ranges. Both update whenever you change a rule.</span>
     </div>
     <div class="batch" id="batch"></div>
     <div id="mcBox"></div>
@@ -1024,7 +1036,7 @@ footer p{max-width:90ch}
     <div class="wrap">
       <div class="kick reveal">Part 4 · Who gets hurt</div>
       <h2 class="bh reveal">The same error does not land equally on every family</h2>
-      <p class="blead reveal">The EU's AI Act requires public bodies to assess, before use, which groups of people a high-risk system could harm and how (Article 27). Here, how likely each group is to be hit comes from the record sources in Part 2, and how badly it is hit comes from its households' losses in Part 1. Nothing on this grid is typed in by hand.</p>
+      <p class="blead reveal">The EU's AI Act requires public bodies to assess, before use, which groups of people a high-risk system could harm and how (Article 27). No group is placed on this grid by hand. Each position is calculated: how likely a group is to be hit comes from your Part 2 ratings of the record sources it depends on, and how badly it is hit comes from its households' results in Part 1. Changing either one moves the groups.</p>
     </div>
   </section>
 
@@ -1058,7 +1070,7 @@ footer p{max-width:90ch}
   <section class="pband" id="t1-p6"><div class="layers"></div>
     <div class="wrap">
       <div class="kick reveal">Part 6 · Result</div>
-      <h2 class="bh reveal">The level, what it requires, and the fastest way down</h2>
+      <h2 class="bh reveal">The level, what it requires, and how to lower it</h2>
       <p class="blead reveal">The result lists the safeguards required at this level and checks each one against the answers in Part 3. It finds the smallest set of changes that would lower the level and writes a public transparency record in the format UK government departments use. Download it all as a PDF report, or send it to Tool 2.</p>
     </div>
   </section>
@@ -1508,28 +1520,28 @@ const holdBy=k=>HOLD.find(h=>h.k===k);
 /* ---------- households (Part 1) ---------- */
 const HH=[
  {id:'widow',t:'Widow with three children',place:'Jazan',comp:{a:1,c:3},holder:'civil',type:'stale',cut:1,amt:1850,access:'low',d:2,f:2,fr:[1,4],groups:['children','change','access'],
-  story:'Umm Khalid lost her husband in the spring. She cares for three children under 12 and has no income of her own.',
+  story:'Noura lost her husband in the spring. She cares for three children under 12 and has no income of her own.',
   err:'The death was registered, but the household file still names her late husband as head of household, so the monthly check finds no eligible applicant.'},
  {id:'laidoff',t:'Laid-off shop worker, wife and two children',place:'Riyadh',comp:{a:2,c:2},holder:'income',type:'stale',cut:1,amt:1600,access:'high',d:0,f:2,fr:[1,3],groups:['children','change'],
-  story:'Abu Saud lost his job at a retail chain. The family now lives on savings and the Citizen’s Account.',
+  story:'Majid lost his job at a retail chain. He, his wife and their two children now live on savings and the Citizen’s Account.',
   err:'His former employer has not yet reported the end of his contract, so the wage record still shows his last salary of SAR 7,500 a month.'},
  {id:'pickup',t:'Farming family with five children',place:'Hail',comp:{a:2,c:5},holder:'traffic',type:'stale',cut:1,amt:2200,access:'med',d:1,f:4,fr:[2,6],groups:['children'],
-  story:'Abu Fahad farms a small plot. He sold the family’s old pickup to a neighbour last year.',
-  err:'The buyer never completed the ownership transfer, so the pickup is still registered in Abu Fahad’s name and counted as his asset.'},
+  story:'Fahad farms a small plot. He sold the family’s old pickup to a neighbour last year.',
+  err:'The buyer never completed the ownership transfer, so the pickup is still registered in Fahad’s name and counted as his asset.'},
  {id:'divorced',t:'Divorced mother of two',place:'Dammam',comp:{a:1,c:2},holder:'civil',type:'stale',cut:1,amt:1300,access:'med',d:1,f:2,fr:[1,3],groups:['children','change'],
-  story:'Umm Reem’s divorce was finalised in court two months ago. She has applied for support as head of her own household.',
+  story:'Reem’s divorce was finalised in court two months ago. She has applied for support as head of her own household, with her two children.',
   err:'Her civil record still lists her as a dependent in her former husband’s household, so her own application is rejected as a duplicate.'},
  {id:'student',t:'Family with a son back from a course abroad',place:'Madinah',comp:{a:2,c:3},holder:'passports',type:'wrong',cut:.18,amt:1750,access:'high',d:0,f:2,fr:[1,3],groups:['children','travel'],
-  story:'The family’s eldest son spent six weeks on a training course in Malaysia and came home in August.',
+  story:'Yousef, the family’s eldest son, spent six weeks on a training course in Malaysia and came home in August.',
   err:'His re-entry was not matched to his exit, so he appears to have been outside the Kingdom for more than 90 days in 12 months and is removed as a dependent.',ref:[7]},
  {id:'elderly',t:'Retired couple in their seventies',place:'Al-Ahsa',comp:{e:2},holder:'rega',type:'wrong',cut:1,amt:1100,access:'low',d:4,f:4,fr:[2,6],groups:['elderly','access'],
-  story:'Abu Ibrahim and his wife live on a small pension. Neither uses the online portal; a grandson checks it for them every few months.',
-  err:'A one-ninth share of his late father’s house is recorded against him as if he owned the whole property.'},
+  story:'Ibrahim and his wife Haila live on a small pension. Neither uses the online portal; a grandson checks it for them every few months.',
+  err:'A one-ninth share of his late father’s house is recorded against Ibrahim as if he owned the whole property.'},
  {id:'worker',t:'Family whose domestic worker went home',place:'Makkah',comp:{a:2,c:3},holder:'musaned',type:'stale',cut:1,amt:1500,access:'med',d:1,f:1,fr:[1,3],groups:['children'],
-  story:'The family’s domestic worker finished her contract and left the Kingdom on final exit in the summer.',
+  story:'Huda’s family employed a domestic worker who finished her contract and left the Kingdom on final exit in the summer.',
   err:'The exit was completed, but the contract on Musaned was never closed, so the household still appears to employ a domestic worker.'},
  {id:'landlord',t:'Young couple with a newborn',place:'Tabuk',comp:{a:2,c:1},holder:'ejar',type:'stale',cut:.48,amt:1250,access:'high',d:0,f:2,fr:[1,4],groups:['children'],
-  story:'Abu Turki sold a small flat he used to rent out, and used the money to pay off debts before the baby arrived.',
+  story:'Turki sold a small flat he used to rent out, and used the money to pay off debts before the baby arrived.',
   err:'An old lease on Ejar still lists him as the landlord, so the rent is counted as his income.'},
  {id:'disability',t:'Man with a disability who lives alone',place:'Buraydah',comp:{a:1,dis:1},holder:'banks',type:'misread',cut:1,amt:950,access:'med',d:1,f:1,fr:[1,2],groups:['disability'],
   story:'Ahmad uses a wheelchair. An insurance payout arrived in October to replace his adapted car.',
@@ -1538,16 +1550,16 @@ const HH=[
   story:'Faisal grew up in a government social-care home and moved into a shared flat when he turned 18.',
   err:'His status record still shows him housed by the state, so he is treated as already supported and found ineligible.'},
  {id:'teacher',t:'Contract teacher, husband and three children',place:'Najran',comp:{a:2,c:3},holder:'income',type:'misread',cut:1,amt:1450,access:'high',d:0,f:1,fr:[1,2],groups:['children','irregular'],
-  story:'Umm Sara teaches on yearly contracts. Her contract ended in June with a final settlement.',
+  story:'Sara teaches on yearly contracts. Her contract ended in June with a final settlement.',
   err:'The settlement was recorded as one month’s wage, so for that month her income appears three times its usual level.'},
  {id:'estate',t:'Retired official caring for a daughter with a disability',place:'Jeddah',comp:{e:2,a:1,dis:1},holder:'edaa',type:'wrong',cut:1,amt:1350,access:'med',d:1,f:4,fr:[3,6],groups:['elderly','disability'],
-  story:'Abu Majed retired from government service. His daughter, 26, has a severe disability and lives with him and his wife.',
+  story:'Abdulrahman retired from government service. His daughter, 26, has a severe disability and lives with him and his wife.',
   err:'Shares left by his late father are frozen in an estate that has not been divided, but the depository lists them in his name.'},
  {id:'newjob',t:'Control: father starts a well-paid job',place:'Riyadh',comp:{a:2,c:2},holder:'income',type:'control',cut:1,amt:1200,access:'high',d:0,f:1,fr:[1,1],groups:[],control:1,
-  story:'Abu Nasser started a new job in October at SAR 14,000 a month.',
+  story:'Nasser started a new job in October at SAR 14,000 a month.',
   err:'No error. The wage record is correct, and under the rules the family is no longer eligible.'},
  {id:'secondhome',t:'Control: family buys a second home',place:'Khobar',comp:{a:2,c:2},holder:'rega',type:'control',cut:1,amt:1000,access:'high',d:0,f:1,fr:[1,1],groups:[],control:1,
-  story:'The family bought a second house as an investment in September.',
+  story:'Hamad’s family bought a second house as an investment in September.',
   err:'No error. The Real Estate Registry is correct, and the purchase puts the family over the asset rules.'}];
 const TYPE={stale:'Out-of-date record',wrong:'Wrong record',misread:'Correct record, misread',control:'Control · record correct'};
 const ACCESS={high:'Uses the online portal',med:'Uses the portal sometimes',low:'Rarely online'};
@@ -1836,7 +1848,8 @@ const M=(v,inl)=>window.moneyHTML?window.moneyHTML(v,inl):'SAR '+Math.round(v);
 const mt=v=>window.CUR==='USD'?'US$'+Math.round(v/3.75).toLocaleString('en-US'):'SAR '+Math.round(v).toLocaleString('en-US');
 const pl=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
 const fmt1=v=>(Math.round(v*10)/10).toString();
-function toast(t){const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)}
+function toast(t){const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)}
+function toastUndo(t,fn){document.querySelectorAll('.toast').forEach(x=>x.remove());const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.innerHTML=`<span>${t}</span> <button type="button" class="toastbtn">Undo</button>`;document.body.appendChild(d);const tm=setTimeout(()=>d.remove(),8000);d.querySelector('button').addEventListener('click',()=>{clearTimeout(tm);d.remove();fn()})}
 window.T1UI={toast};
 
 /* ---------- state ---------- */
@@ -1850,10 +1863,10 @@ let S=fresh();
 try{const raw=localStorage.getItem('tab-t1');if(raw){const o=JSON.parse(raw);if(o&&o.v===1)S=Object.assign(fresh(),o,{mc:null})}}catch(e){}
 function save(){try{const o=Object.assign({},S);delete o.mc;localStorage.setItem('tab-t1',JSON.stringify(o))}catch(e){}}
 const PRESETS={
- ca:{l:'Citizen’s Account today',n:'Answers drawn from the Status Quo tab.',f:s=>{s.ans=caAns();s.name='Citizen’s Account eligibility engine';s.org='Ministry of Human Resources and Social Development (HRSD)'}},
- ai:{l:'+ an AI add-on',n:'Today’s answers, plus a machine-learning anomaly detector of the kind 2026, the Year of AI, invites.',f:s=>{s.ans=caAns();s.ans.B2=2;s.ans.B5='dk';s.name='Citizen’s Account engine with AI anomaly detection';s.org='Ministry of Human Resources and Social Development (HRSD)'}},
- tb:{l:'With Tabayyun’s safeguards',n:'Today’s answers with all five Tabayyun recommendations in place.',f:s=>{s.ans=Object.fromEntries(Q.map(q=>[q.id,q.tb]));s.t=Object.assign(s.t,{hold:true,notice:true,loop:true,full:true});s.name='Citizen’s Account engine with Tabayyun safeguards';s.org='Ministry of Human Resources and Social Development (HRSD)'}},
- blank:{l:'Blank system',n:'Every answer starts as “don’t know”, so the system starts at the worst case.',f:s=>{s.ans=Object.fromEntries(Q.map(q=>[q.id,'dk']));s.screen=0;s.name='New automated decision system';s.org='Your organisation'}}};
+ ca:{l:'Citizen’s Account today',n:'The program as it works today. Every answer comes from the Status Quo tab.',f:s=>{s.ans=caAns();s.name='Citizen’s Account eligibility engine';s.org='Ministry of Human Resources and Social Development (HRSD)'}},
+ ai:{l:'+ an AI add-on',n:'Today’s program plus a machine-learning fraud or anomaly detector, the kind of upgrade the Year of AI invites. Shows how adding AI without safeguards changes the result.',f:s=>{s.ans=caAns();s.ans.B2=2;s.ans.B5='dk';s.name='Citizen’s Account engine with AI anomaly detection';s.org='Ministry of Human Resources and Social Development (HRSD)'}},
+ tb:{l:'With Tabayyun’s safeguards',n:'Today’s program with all five Tabayyun recommendations in place. Compare it with today to see what the proposal changes.',f:s=>{s.ans=Object.fromEntries(Q.map(q=>[q.id,q.tb]));s.t=Object.assign(s.t,{hold:true,notice:true,loop:true,full:true});s.name='Citizen’s Account engine with Tabayyun safeguards';s.org='Ministry of Human Resources and Social Development (HRSD)'}},
+ blank:{l:'Blank system',n:'Every answer starts as “don’t know”, which counts as the worst case. Use it to assess a different system by answering the questions yourself.',f:s=>{s.ans=Object.fromEntries(Q.map(q=>[q.id,'dk']));s.screen=0;s.name='New automated decision system';s.org='Your organisation'}}};
 
 /* ---------- static parts ---------- */
 const PARTS=[['t1-how','How it works'],['t1-p1','Stress test'],['t1-p2','Data sources'],['t1-p3','Score'],['t1-p4','Groups'],['t1-p5','Values lens'],['t1-p6','Result']];
@@ -1945,25 +1958,25 @@ function hist(vals,color,title){
  const c=bins.map(b=>vals.filter(v=>v>=b[0]&&v<=b[1]).length),n=vals.length||1,W=400,H=190,m={l:8,r:8,t:22,b:34},bw=(W-m.l-m.r)/bins.length;
  let g='';c.forEach((v,i)=>{const h=(H-m.t-m.b)*v/n,x=m.l+i*bw+6,y=H-m.b-h,w=bw-12;
   g+=`<path d="M${x} ${H-m.b}V${y+Math.min(4,h)}Q${x} ${y} ${x+4} ${y}H${x+w-4}Q${x+w} ${y} ${x+w} ${y+Math.min(4,h)}V${H-m.b}Z" fill="${color}"/><text x="${x+w/2}" y="${y-6}" text-anchor="middle" font-size="12" font-weight="700" fill="#EEF2F6">${Math.round(v/n*100)}%</text><text x="${x+w/2}" y="${H-m.b+15}" text-anchor="middle" font-size="10.5" fill="#A9B6C8">${lab(bins[i])}</text>`});
- g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="#2B4266"/><text x="${W/2}" y="${H-3}" text-anchor="middle" font-size="10.5" fill="#8494AC">lost for good per trial (${window.CUR==='USD'?'US$':'SAR'})</text>`;
- return `<figure><figcaption>${title}</figcaption><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(title)}: share of trials by riyals lost for good">${g}</svg></figure>`}
+ g+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="#2B4266"/><text x="${W/2}" y="${H-3}" text-anchor="middle" font-size="10.5" fill="#8494AC">lost for good per run (${window.CUR==='USD'?'US$':'SAR'})</text>`;
+ return `<figure><figcaption>${title}</figcaption><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${esc(title)}: share of runs by riyals lost for good">${g}</svg></figure>`}
 function renderMC(){
  const box=$('#mcBox');if(!S.mc)S.mc=E.monteCarlo(S,1000,S.mcpool);const r=S.mc;
  const set=`<div class="mcset"><label>Households <select id="mcpool"><option value="all"${S.mcpool==='all'?' selected':''}>All 14</option><option value="err"${S.mcpool==='err'?' selected':''}>Error households only</option><option value="one"${S.mcpool==='one'?' selected':''}>Only the selected household</option></select></label>
-  <label>Back pay today <select id="mcbp"><option value="rand"${S.mcbp==='rand'?' selected':''}>Random each trial</option><option value="fixed"${S.mcbp==='fixed'?' selected':''}>As set above</option></select></label>
+  <label>Back pay today <select id="mcbp"><option value="rand"${S.mcbp==='rand'?' selected':''}>Random each run</option><option value="fixed"${S.mcbp==='fixed'?' selected':''}>As set above</option></select></label>
   <label>Reviewer misses an error <select id="mcmiss">${[0,.05,.1,.2,.3].map(v=>`<option value="${v}"${S.t.miss===v?' selected':''}>${v*100}% of the time</option>`).join('')}</select></label>
-  <span>Seed ${S.seed}</span><button class="btn line sm" type="button" id="mcSeed">New seed</button><button class="btn sm" type="button" id="mcRun">${r?'Run again':'Run 1,000 trials'}</button></div>`;
- if(!r){box.innerHTML=`<div class="mc"><h3>1,000 random trials</h3><p class="muted" style="margin:6px 0 0;font-size:14px">Each trial picks a household and draws when the family notices, how long the record takes to fix and how long review takes, all within the ranges above. It then runs today’s rules and Tabayyun’s side by side. Same seed, same result.</p>${set}</div>`;return}
+  <span title="The same run code always gives the same 1,000 results">Run code ${S.seed} <span style="opacity:.75">(reuse it to get the same results)</span></span><button class="btn line sm" type="button" id="mcSeed">Try a new set of 1,000</button></div>`;
+ 
  const pc=(a,b)=>Math.round(a/(b||1)*100)+'%';
- box.innerHTML=`<div class="mc"><h3>${r.n.toLocaleString('en-US')} random trials · ${r.err.toLocaleString('en-US')} with a record error, ${r.ctrl} controls</h3>${set}
+ box.innerHTML=`<div class="mc"><h3>${r.n.toLocaleString('en-US')} what-if runs</h3><p class="muted" style="margin:6px 0 0;font-size:14px;max-width:80ch">The comparison above gives each family one fixed story. Real cases vary: a family may notice the cut the same day or months later, and an agency may fix a record in weeks or months. Here the tool replays the test 1,000 times, each time picking a household and picking those timings at random within realistic ranges, then counts how often families end up without support or lose money for good. This set: ${r.err.toLocaleString('en-US')} runs with a record error, ${r.ctrl} with a correct record.</p>${set}
  <div class="mcgrid">
-  <div><div class="two"><span><em class="s">TODAY</em><b>${pc(r.anyGapSQ,r.err)}</b></span><span><em class="t">TABAYYUN</em><b>${pc(r.anyGapTB,r.err)}</b></span></div><span>of error trials leave the family at least one month without support</span></div>
+  <div><div class="two"><span><em class="s">TODAY</em><b>${pc(r.anyGapSQ,r.err)}</b></span><span><em class="t">TABAYYUN</em><b>${pc(r.anyGapTB,r.err)}</b></span></div><span>of runs with a record error leave the family at least one month without support</span></div>
   <div><div class="two"><span><em class="s">TODAY</em><b>${pc(r.anyLostSQ,r.err)}</b></span><span><em class="t">TABAYYUN</em><b>${pc(r.anyLostTB,r.err)}</b></span></div><span>end with money lost for good</span></div>
-  <div><div class="two"><span><em class="s">TODAY</em><b>${M(r.sSQ.p90,true)}</b></span><span><em class="t">TABAYYUN</em><b>${M(r.sTB.p90,true)}</b></span></div><span>lost by the worst-hit 10% of trials (90th percentile)</span></div>
+  <div><div class="two"><span><em class="s">TODAY</em><b>${M(r.sSQ.p90,true)}</b></span><span><em class="t">TABAYYUN</em><b>${M(r.sTB.p90,true)}</b></span></div><span>lost by the worst-hit 10% of runs (90th percentile)</span></div>
   <div><div class="two"><span><em class="s">TODAY</em><b>${pc(r.missSQ,r.err)}</b></span><span><em class="t">TABAYYUN</em><b>${pc(r.missTB,r.err)}</b></span></div><span>miss the objection deadline</span></div>
  </div>
  <div class="hists">${hist(r.lostSQ,'#D2A33A','Today’s rules')}${hist(r.lostTB,'#3BA69A','With Tabayyun’s safeguards')}</div>
- <p class="muted" style="font-size:13px;margin:10px 0 0">Average lost per error trial: ${M(r.sSQ.mean,true)} today, ${M(r.sTB.mean,true)} with Tabayyun. Worst single trial: ${M(r.sSQ.max,true)} today, ${M(r.sTB.max,true)} with Tabayyun. Cost of checking: ${M(r.ctrl?r.costTB/r.ctrl:0,true)} paid on average per control trial while it was reviewed. Average reviews per error trial with Tabayyun: ${fmt1(r.reviewsTB/(r.err||1))}. How quickly families notice is our assumption, by how often they go online <span class="assume">Our assumption</span>.</p></div>`;
+ <p class="muted" style="font-size:13px;margin:10px 0 0">Average lost per run with a record error: ${M(r.sSQ.mean,true)} today, ${M(r.sTB.mean,true)} with Tabayyun. Worst single run: ${M(r.sSQ.max,true)} today, ${M(r.sTB.max,true)} with Tabayyun. Cost of checking: ${M(r.ctrl?r.costTB/r.ctrl:0,true)} paid on average per correct-record run while it was reviewed. Average reviews per error run with Tabayyun: ${fmt1(r.reviewsTB/(r.err||1))}. How quickly families notice is our assumption, by how often they go online <span class="assume">Our assumption</span>.</p></div>`;
 }
 
 /* ---------- Part 2 ---------- */
@@ -2029,7 +2042,7 @@ function renderLens(LE,sc){
  <h3 style="margin-top:22px">Which safeguards each lens supports</h3>
  <div class="scroll"><table class="lcmp stack"><thead><tr><th>Safeguard</th><th>Tabayyun’s framework</th><th>Utilitarian</th><th>Libertarian</th></tr></thead><tbody>${end.map(e=>`<tr><td data-l="Safeguard"><b>${e[0]}</b></td><td data-l="Tabayyun">${e[1]}</td><td data-l="Utilitarian">${e[2]}</td><td data-l="Libertarian">${e[3]}</td></tr>`).join('')}</tbody></table></div>
  <div class="argue"><span class="tag g">Our argument</span><h3 style="margin-top:10px">Why Tabayyun recommends judging by the hardest-hit family</h3><ol>
-  <li><b>Averages hide who pays.</b> ${LE.worstLostSQ>0?`In this test the worst-hit household (${esc(LE.worstSQ.h.t.toLowerCase())}) loses ${M(LE.worstLostSQ,true)} for good`:`Even with back pay switched on, a household in this test`} and goes up to ${pl(LE.worstGapSQ,'month')} without support, while the average per flagged case looks small. Classical Islamic jurisprudence holds that <i>harm must be removed</i> (al-ḍarar yuzāl), and it classes some of its maxims as preventing harm before it happens${A(24)}. A rule that waits for the family to object accepts the harm first.</li>
+  <li><b>Averages hide who pays.</b> ${LE.worstLostSQ>0?`In this test the worst-hit household (${esc(LE.worstSQ.h.t.toLowerCase())}) loses ${M(LE.worstLostSQ,true)} for good`:`Even with back pay switched on, a household in this test`} and goes up to ${pl(LE.worstGapSQ,'month')} without support, while the average per flagged case looks small. Classical Islamic jurisprudence holds that <i>harm must be removed</i>, and it classes some of its maxims as preventing harm before it happens${A(24)}. A rule that waits for the family to object accepts the harm first.</li>
   <li><b>The utilitarian test cannot be run honestly today.</b> Its verdict turns on one number, the share of wrong flags, and that number is not published. Choosing the status quo assumes the share is small, without evidence. Our security value asks a different question: what can fail, and for whom, before we call the system safe.</li>
   <li><b>The costs are not equal.</b> Checking a correct cut costs the state about ${M(LE.C,true)} per case, which a ministry can plan for. A wrong cut costs a family up to ${M(LE.worstLostSQ,true)} it cannot get back. Under the maxim that preventing harm takes precedence over securing a benefit${A(25)}, the larger, irreversible harm to a family outweighs the smaller, recoverable cost to the state.</li>
   <li><b>Even the libertarian agrees on most of it.</b> The notice, the correction loop and full back pay all repair harm caused by the state’s own records, which a limited-state view accepts. The only disagreement is about paying during review, and that is where the family’s harm is largest.</li></ol>
@@ -2038,17 +2051,31 @@ function renderLens(LE,sc){
 
 /* ---------- Part 6 ---------- */
 function obligations(sc){const lvl=sc.critical?4:sc.level;return E.OBL.map(o=>({min:o[0],t:o[1],src:o[2],ref:o[3],st:lvl>=o[0]?o[4](S.ans):'na'}))}
+function routeText(sc,R){
+ const lvl=sc.level,ca=/Citizen/.test(S.name);
+ const facts=ca?'Some answers are facts about the program that no policy can change: it reaches 9.9 million people, decides every month, can stop a payment completely, and combines records from 17 bodies.':'Some answers are facts about the system that no policy can change, such as how many people it reaches and how often it decides.';
+ const n=R.n,fl=R.floor.level,T='Smallest set of changes that lowers the level';
+ const choices=n===1?'The one answer that could still improve is a policy choice.':`The ${n} answers that could still improve are policy choices.`;
+ const hi=(!ca&&sc.gaps)?' Some facts are still “don’t know” and scored as the worst case; answering them could lower it further.':' The facts alone keep it high-risk, so the aim is a well-guarded high-risk system, not a low-risk one.';
+ if(sc.critical)return {title:T,items:[],para:'A prohibited use cannot be made safe with safeguards. The practice itself has to stop.'};
+ if(lvl===1)return {title:T,items:[],para:'Level I is the lowest level. Keep the assessment up to date when the system changes.'};
+ if(R.found){const k=R.found.set.length,to=R.found.s.level;
+  return {title:`${T}: ${pl(k,'change')} ${k===1?'takes':'take'} it from Level ${E.LV[lvl]} to Level ${E.LV[to]}`,items:R.found.set,
+  para:`${facts} ${choices} The tool tried every combination of ${n===1?'it':'those choices'} and found that ${k===1?'this single change is enough':`these ${k===2?'two':k} are the fewest changes needed`} to move the system from Level ${E.LV[lvl]} to Level ${E.LV[to]}. ${fl===to?`Even with ${n===1?'it':`all ${n}`} in place, it would stay at Level ${E.LV[fl]}.`:`With all ${n} in place, it could reach Level ${E.LV[fl]}.`}${fl>=3?hi:''}`}}
+ return {title:T,items:[],
+  para:`${facts} ${n?`${choices} ${n===1?'Changing it':'No combination of them'} does not lower the level below Level ${E.LV[lvl]}.`:`Every policy choice is already at its best answer, so the level cannot go below Level ${E.LV[lvl]}.`}${sc.floored?' The harm floor also keeps any system that can stop a payment at Level III or above.':''}${lvl>=3?hi:''}`};
+}
 function renderResult(sc,R,LE){
  const lvc=sc.critical?'lvC':'lv'+E.LV[sc.level];
  $('#rcard').innerHTML=`<span class="k" style="color:#6CC7B9">${esc(S.name)}</span><div class="lv ${lvc}">${sc.critical?'!':E.LV[sc.level]}</div><h3>${sc.critical?'Critical: prohibited use':'Level '+E.LV[sc.level]+' · '+E.LVNAME[sc.level]}</h3><span class="tier">SDAIA draft tier: ${E.TIER[sc.tier]}</span><p>Lens: ${LENSES.find(l=>l.id===S.lens).t}${sc.floored?' (harm floor applied)':''}</p>
  <div class="nums"><div><b>${Math.round(sc.raw/sc.rawMax*100)}%</b><span>raw impact</span></div><div><b>${Math.round(sc.mitPct*100)}%</b><span>mitigation</span></div><div><b>${Math.round(sc.pct)}%</b><span>current score</span></div><div><b>${sc.gaps}</b><span>“don’t know” gaps</span></div></div>`;
  const imp=sc.parts.filter(p=>p.q.kind==='imp').sort((a,b)=>b.pts-a.pts).slice(0,6),mx=Math.max(...imp.map(p=>qmax(p.q)));
  $('#drivers').innerHTML=imp.map(p=>`<li><span><b>${p.q.id}</b> ${esc(p.q.t)}<br><small class="note">${p.a==='dk'?'Don’t know (worst case)':esc(p.q.o[p.a][0])}</small></span><span style="display:flex;align-items:center;gap:8px"><i class="db" style="width:${p.pts/mx*80}px"></i><b>${p.pts}</b></span></li>`).join('');
- const lvl=sc.level;let rt='';
- if(sc.critical)rt=`<h4>Fastest way down</h4><p class="rr">A prohibited use cannot be made safe with safeguards. The practice itself has to stop.</p>`;
- else if(lvl===1)rt=`<h4>Fastest way down</h4><p class="rr">Level I is the lowest level. Keep the assessment up to date when the system changes.</p>`;
- else if(R.found)rt=`<h4>Fastest way down: ${pl(R.found.set.length,'change')} take it from Level ${E.LV[lvl]} to Level ${E.LV[R.found.s.level]}</h4><ol>${R.found.set.map(c=>`<li><b>${c.q.id}:</b> ${esc(c.q.o[c.to][0])}<br><small class="note">${esc(c.q.rec||'')} · effort ${['','low','medium','high'][c.q.eff||2]}</small></li>`).join('')}</ol><p class="rr">The search tried every combination of the ${R.n} policy answers that could still improve, and picked the smallest set with the least effort. ${R.floor.level>=lvl-1?`With every possible change, the best reachable is Level ${E.LV[R.floor.level]}: facts about the program, not choices, hold it there.`:`With every change, it could reach Level ${E.LV[R.floor.level]}.`}</p><button class="btn dark sm" type="button" id="applyRoute">Try these changes</button>${S.undo?' <button class="btn line sm" type="button" id="undoRoute">Undo</button>':''}`;
- else rt=`<h4>Fastest way down</h4><p class="rr">No combination of policy changes lowers the level below ${E.LV[lvl]}. ${sc.floored?'The harm floor keeps any system that can stop a payment at Level III or above.':'The facts about the program (who it reaches, how often and how much) hold it here.'} ${S.undo?'':''}</p>${S.undo?'<button class="btn line sm" type="button" id="undoRoute">Undo the changes</button>':''}`;
+ const RT=routeText(sc,R);let rt=`<h4>${RT.title}</h4>`;
+ if(RT.items.length)rt+=`<ol>${RT.items.map(c=>`<li><b>${c.q.id}:</b> ${esc(c.q.o[c.to][0])}<br><small class="note">${esc(c.q.rec||'')} · effort ${['','low','medium','high'][c.q.eff||2]}</small></li>`).join('')}</ol>`;
+ rt+=`<p class="rr">${RT.para}</p>`;
+ if(RT.items.length)rt+=`<button class="btn dark sm" type="button" id="applyRoute">Try these changes</button>`;
+ if(S.undo)rt+=` <button class="btn line sm" type="button" id="undoRoute">Undo the changes</button>`;
  $('#route').innerHTML=rt;
  const O=obligations(sc),SL={met:'In place',part:'Partly',missing:'Missing',na:'Not required at this level'};
  const req=O.filter(o=>o.st!=='na');
@@ -2071,12 +2098,15 @@ function renderATRS(sc,O,met,req){
 /* ---------- sources + assumptions ---------- */
 $('#t1src').innerHTML=SRC.map(s=>`<li value="${s[0]}" id="t1s${s[0]}"><b>A${s[0]}.</b> ${esc(s[1])} <a href="${s[2]}" target="_blank" rel="noopener">Link</a></li>`).join('');
 $('#t1src').style.listStyle='none';
-const ASSUME=[['Monthly payment per household','SAR 900 to 2,200, set around the SAR 1,469 average','The formula is not published at household level','Part 1, each household'],['How quickly families notice','From the same day to 4 months, by how often they go online','No public data on when families check their status','Part 1 sliders; drawn at random in the trials'],['How long a record holder takes to fix an error','1 to 6 months, by the type of error','No agency publishes correction times','Part 1 sliders'],['Back pay on eligibility objections','None guaranteed, by default','Published as “case by case”; we score unknowns as the worst case','Part 1 switch'],['Reviewer misses an error','10% of trials','A test of the safeguard failing, not an estimate','Trial settings'],['Exposure ratings of the 10 record sources','Tabayyun’s judgement','No agency publishes update, visibility or correction data','Part 2'],['Question weights','Our points, in Canada’s structure','Canada’s 106 questions do not fit a benefit program one to one; we kept its method and thresholds','Part 3'],['Share of flagged cuts that are wrong','10%','Not published','Part 5 slider']];
+const ASSUME=[['Monthly payment per household','SAR 900 to 2,200, set around the SAR 1,469 average','The formula is not published at household level','Part 1, each household'],['How quickly families notice','From the same day to 4 months, by how often they go online','No public data on when families check their status','Part 1 sliders; drawn at random in the what-if runs'],['How long a record holder takes to fix an error','1 to 6 months, by the type of error','No agency publishes correction times','Part 1 sliders'],['Back pay on eligibility objections','None guaranteed, by default','Published as “case by case”; we score unknowns as the worst case','Part 1 switch'],['Reviewer misses an error','10% of runs','A test of the safeguard failing, not an estimate','What-if run settings'],['Exposure ratings of the 10 record sources','Tabayyun’s judgement','No agency publishes update, visibility or correction data','Part 2'],['Question weights','Our points, in Canada’s structure','Canada’s 106 questions do not fit a benefit program one to one; we kept its method and thresholds','Part 3'],['Share of flagged cuts that are wrong','10%','Not published','Part 5 slider']];
 $('#t1assume').innerHTML=`<thead><tr><th>Setting</th><th>What we used</th><th>Why it is an assumption</th><th>Where to change it</th></tr></thead><tbody>${ASSUME.map(a=>`<tr><td data-l="Setting"><b>${a[0]}</b></td><td data-l="What we used">${a[1]}</td><td data-l="Why">${a[2]}</td><td data-l="Where">${a[3]}</td></tr>`).join('')}</tbody>`;
 
 /* ---------- live chip + presets ---------- */
 function renderLive(sc){const lvc=sc.critical?'lvC':'lv'+E.LV[sc.level];$('#t1live').innerHTML=`<span class="lv ${lvc}">${sc.critical?'!':E.LV[sc.level]}</span><span class="txt">${sc.critical?'Critical':'Level '+E.LV[sc.level]}<small>SDAIA: ${E.TIER[sc.tier]}</small></span>`}
-function renderPresets(){$('#t1preset').innerHTML=Object.entries(PRESETS).map(([k,p])=>`<button type="button" role="radio" data-pre="${k}" aria-checked="${S.preset===k}">${p.l}</button>`).join('');$('#t1presetNote').textContent=PRESETS[S.preset]?PRESETS[S.preset].n:''}
+let infoK=null;
+function renderPresets(){const box=$('#t1preset');box.setAttribute('role','group');
+ box.innerHTML=Object.entries(PRESETS).map(([k,p])=>`<span class="popt"><button type="button" data-pre="${k}" aria-pressed="${S.preset===k}">${p.l}</button><button type="button" class="info" data-info="${k}" aria-expanded="${infoK===k}" aria-controls="t1info" aria-label="What is “${p.l}”?">i</button></span>`).join('');
+ const ib=$('#t1info');if(infoK){ib.hidden=false;ib.innerHTML=`<b>${PRESETS[infoK].l}:</b> ${PRESETS[infoK].n}`}else ib.hidden=true}
 
 /* ---------- update ---------- */
 let CUR={};
@@ -2085,7 +2115,7 @@ function update(o){o=o||{};const c=compute();
  if(!o.keepCase){renderHHList();renderCase()}else renderCaseOut();
  renderBatch(c.B,c.LE);renderMC();if(!o.keepXP)renderXP();renderScreen();if(!o.keepQ)renderQ(o.focus);renderPanel(c.sc);renderGroups(c.G);renderLens(c.LE,c.sc);renderResult(c.sc,c.R,c.LE);renderLive(c.sc);renderPresets();
  save();}
-window.T1={get S(){return S},set S(v){S=v},update,compute,get CUR(){return CUR},fresh,obligations,atrsData,PRESETS,toast};
+window.T1={routeText,get S(){return S},set S(v){S=v},update,compute,get CUR(){return CUR},fresh,obligations,atrsData,PRESETS,toast};
 
 /* ---------- events ---------- */
 const OFF=()=>64+($('#t1bar')?$('#t1bar').offsetHeight:0)+10;
@@ -2098,10 +2128,15 @@ root.addEventListener('click',e=>{
  const sg=e.target.closest('[data-seg] button');if(sg){const name=sg.parentElement.dataset.seg,v=sg.dataset.v;
   if(name==='bp'){S.o.bp=v;update({keepCase:true});$$('[data-seg="bp"] button').forEach(b=>b.setAttribute('aria-checked',b.dataset.v===v))}
   if(name==='atrs'){atrsTab=+v;renderResult(CUR.sc,CUR.R,CUR.LE)}return}
- const pr=e.target.closest('[data-pre]');if(pr){const k=pr.dataset.pre;S.preset=k;S.undo=null;PRESETS[k].f(S);update();toast('Loaded: '+PRESETS[k].l);return}
+ const inf=e.target.closest('[data-info]');if(inf){infoK=infoK===inf.dataset.info?null:inf.dataset.info;renderPresets();const f=root.querySelector(`[data-info="${inf.dataset.info}"]`);if(f)f.focus();return}
+ const pr=e.target.closest('[data-pre]');if(pr){const k=pr.dataset.pre;
+  const snap=S.handEdited?JSON.parse(JSON.stringify({ans:S.ans,screen:S.screen,name:S.name,org:S.org,t:S.t,preset:S.preset})):null;
+  S.preset=k;S.undo=null;S.handEdited=false;PRESETS[k].f(S);update();
+  if(snap)toastUndo('Loaded “'+PRESETS[k].l+'”. Your own answers were replaced.',()=>{Object.assign(S,snap,{handEdited:true});update();toast('Your answers are back.')});
+  else toast('Loaded: '+PRESETS[k].l);return}
  const x=e.target.closest('[data-x]');if(x){S.exp[x.dataset.x][+x.dataset.i]=+x.dataset.n;S.preset='custom';update({keepQ:false});return}
- const qb=e.target.closest('[data-q]');if(qb&&!qb.disabled){const v=qb.dataset.a;S.ans[qb.dataset.q]=v==='dk'?'dk':+v;S.preset='custom';S.undo=null;update({focus:qb.id});return}
- const sc=e.target.closest('[data-scr]');if(sc){S.screen=+sc.dataset.scr;update();return}
+ const qb=e.target.closest('[data-q]');if(qb&&!qb.disabled){const v=qb.dataset.a;S.ans[qb.dataset.q]=v==='dk'?'dk':+v;S.preset='custom';S.undo=null;S.handEdited=true;update({focus:qb.id});return}
+ const sc=e.target.closest('[data-scr]');if(sc){S.screen=+sc.dataset.scr;S.handEdited=true;update();return}
  const qt=e.target.closest('[data-qt]');if(qt){S.qtab=qt.dataset.qt;renderQ();return}
  const gd=e.target.closest('[data-g],[data-gi]');if(gd){S.gsel=gd.dataset.g||gd.dataset.gi;renderGroups(CUR.G);return}
  const ln=e.target.closest('[data-lens]');if(ln){S.lens=ln.dataset.lens;update();return}
@@ -2174,7 +2209,7 @@ function buildReport(){
  const err=B.filter(r=>!r.h.control);
  const cellsP=r=>`<div class="cellsP">${r.cells.map(k=>`<i class="${k}"></i>`).join('')}</div>`;
  const ans=p=>p.a==='dk'?'Don’t know (worst case)':p.q.o[p.a][0];
- const routeTxt=sc.critical?'<p>A prohibited use cannot be made safe with safeguards; the practice itself has to stop.</p>':R.found?`<p><b>${pl(R.found.set.length,'change')}</b> would take the system from Level ${E.LV[sc.level]} to Level ${E.LV[R.found.s.level]}:</p><ol>${R.found.set.map(x=>`<li><b>${x.q.id}</b> ${esc(x.q.o[x.to][0])} <span class="sm">(${esc(x.q.rec||'')})</span></li>`).join('')}</ol><p class="sm">Found by testing every combination of the ${R.n} policy answers that could still improve. With all of them, the best reachable level is ${E.LV[R.floor.level]}.</p>`:`<p>No combination of policy changes lowers the level below ${E.LV[sc.level]}. ${sc.floored?'The harm floor keeps any system that can stop a payment at Level III or above.':'Facts about the program hold it here.'}</p>`;
+ const RT=T.routeText(sc,R);const routeTxt=`<p><b>${esc(RT.title)}</b></p>${RT.items.length?`<ol>${RT.items.map(x=>`<li><b>${x.q.id}</b> ${esc(x.q.o[x.to][0])} <span class="sm">(${esc(x.q.rec||'')})</span></li>`).join('')}</ol>`:''}<p class="sm">${esc(RT.para)}</p>`;
  const verdict=S.lens==='ours'?`Judged by the household hit hardest, today’s rules leave a family ${pl(LE.worstGapSQ,'month')} without support and up to ${mt(LE.worstLostSQ)} lost for good. With Tabayyun’s safeguards the worst case is ${pl(LE.worstGapTB,'month')} and ${mt(LE.worstLostTB)}. The cost is about ${mt(LE.C)} paid per correct cut while it is checked.`:S.lens==='util'?`At an assumed ${Math.round(LE.p*100)}% share of wrong flags, the expected cost per flagged case is ${mt(LE.util.sq)} today and ${mt(LE.util.tb)} with Tabayyun. Checking first pays off above ${Math.round(LE.pStar*100)}%. The real share is not published.`:`Today the state pays nothing to people not entitled; with Tabayyun it pays ${mt(LE.costTB)} to the two control households while they are checked. A limited-state view still supports the notice, the correction loop and full back pay, because they repair harm caused by the state’s own records.`;
  const html=`
 <div class="pg cover">
@@ -2188,12 +2223,12 @@ function buildReport(){
  <h2>Summary</h2>
  <div class="box"><b>${lvT}. SDAIA draft tier: ${E.TIER[sc.tier]}.</b> Raw impact ${Math.round(sc.raw/sc.rawMax*100)}% of the maximum; mitigation ${Math.round(sc.mitPct*100)}% (${sc.deduct?'at least 80%, so 15% is deducted':'below the 80% needed to reduce the score'}); current score ${Math.round(sc.pct)}%.${sc.floored?' Raised to Level III by the harm floor.':''}</div>
  <h3>What the stress test found</h3>
- <div class="kp"><div><b>${LE.gapSQ} → ${LE.gapTB}</b><span>household-months without support across 12 error households, today → with Tabayyun</span></div><div><b>${mt(LE.sumSQ)} → ${mt(LE.sumTB)}</b><span>lost for good across the 12 households</span></div><div><b>${pc(mc.anyLostSQ,mc.err)} → ${pc(mc.anyLostTB,mc.err)}</b><span>of ${mc.err.toLocaleString('en-US')} random error trials end with money lost for good</span></div><div><b>${mt(LE.C)}</b><span>paid per correct cut while it is checked: the cost of checking</span></div></div>
+ <div class="kp"><div><b>${LE.gapSQ} → ${LE.gapTB}</b><span>household-months without support across 12 error households, today → with Tabayyun</span></div><div><b>${mt(LE.sumSQ)} → ${mt(LE.sumTB)}</b><span>lost for good across the 12 households</span></div><div><b>${pc(mc.anyLostSQ,mc.err)} → ${pc(mc.anyLostTB,mc.err)}</b><span>of ${mc.err.toLocaleString('en-US')} what-if runs with a record error end with money lost for good</span></div><div><b>${mt(LE.C)}</b><span>paid per correct cut while it is checked: the cost of checking</span></div></div>
  <h3>Verdict under the chosen lens</h3><p>${verdict}</p>
- <h3>Fastest way to a lower level</h3>${routeTxt}
+ <h3>How to lower the level</h3>${routeTxt}
  <h3>Required safeguards: ${met} of ${req.length} in place</h3>
  <ul>${req.filter(o=>o.st!=='met').map(o=>`<li>${esc(o.t)} <span class="st ${o.st}">${SL[o.st]}</span></li>`).join('')||'<li>All required safeguards are in place.</li>'}</ul>
- <p class="sm" style="margin-top:4mm">How to read this report: Part 1 shows what happens to test households under the published rules. Parts 2 to 4 rate where errors enter, score the system and show which groups are hit. Part 5 compares value frameworks. Part 6 lists the safeguards and the public transparency record. Sources are listed at the end with the code A1–A27.</p>
+
 </div>
 
 <div class="pg">${rh('Part 1 · Household stress test')}
@@ -2209,17 +2244,17 @@ function buildReport(){
  <h3>Twelve months for each household</h3>
  <p class="sm">Teal: paid · striped teal: paid while held for review · gold: missed, repaid later · red: missed, never repaid · grey: stopped correctly.</p>
  <table><thead><tr><th style="width:34%">Household</th><th>Today (months 1–12)</th><th>With Tabayyun</th></tr></thead><tbody>${B.map(r=>`<tr><td>${esc(r.h.t)}</td><td>${cellsP(r.a)}</td><td>${cellsP(r.b)}</td></tr>`).join('')}</tbody></table>
- <h3>${mc.n.toLocaleString('en-US')} random trials</h3>
- <p class="sm">Pool: ${S.mcpool==='all'?'all 14 households':S.mcpool==='err'?'error households only':'the selected household'} · back pay today: ${S.mcbp==='rand'?'random each trial':'as set'} · reviewer misses an error ${Math.round(S.t.miss*100)}% of the time · seed ${S.seed}. When families notice is drawn by how often they go online; fix times within each household’s range; review 10–60 working days.</p>
- <table><thead><tr><th>Measure (error trials: ${mc.err.toLocaleString('en-US')})</th><th class="r">Today</th><th class="r">Tabayyun</th></tr></thead><tbody>
+ <h3>${mc.n.toLocaleString('en-US')} what-if runs</h3>
+ <p class="sm">Pool: ${S.mcpool==='all'?'all 14 households':S.mcpool==='err'?'error households only':'the selected household'} · back pay today: ${S.mcbp==='rand'?'random each run':'as set'} · reviewer misses an error ${Math.round(S.t.miss*100)}% of the time · run code ${S.seed}. When families notice is drawn by how often they go online; fix times within each household’s range; review 10–60 working days.</p>
+ <table><thead><tr><th>Measure (runs with a record error: ${mc.err.toLocaleString('en-US')})</th><th class="r">Today</th><th class="r">Tabayyun</th></tr></thead><tbody>
   <tr><td>At least one month without support</td><td class="r">${pc(mc.anyGapSQ,mc.err)}</td><td class="r">${pc(mc.anyGapTB,mc.err)}</td></tr>
   <tr><td>Money lost for good</td><td class="r">${pc(mc.anyLostSQ,mc.err)}</td><td class="r">${pc(mc.anyLostTB,mc.err)}</td></tr>
   <tr><td>Objection deadline missed</td><td class="r">${pc(mc.missSQ,mc.err)}</td><td class="r">${pc(mc.missTB,mc.err)}</td></tr>
-  <tr><td>Average lost for good per trial</td><td class="r">${mt(mc.sSQ.mean)}</td><td class="r">${mt(mc.sTB.mean)}</td></tr>
+  <tr><td>Average lost for good per run</td><td class="r">${mt(mc.sSQ.mean)}</td><td class="r">${mt(mc.sTB.mean)}</td></tr>
   <tr><td>90th percentile lost</td><td class="r">${mt(mc.sSQ.p90)}</td><td class="r">${mt(mc.sTB.p90)}</td></tr>
-  <tr><td>Worst single trial</td><td class="r">${mt(mc.sSQ.max)}</td><td class="r">${mt(mc.sTB.max)}</td></tr>
-  <tr><td>Paid per control trial while checked</td><td class="r">—</td><td class="r">${mt(mc.ctrl?mc.costTB/mc.ctrl:0)}</td></tr></tbody></table>
- <div class="two avoid">${histP(mc.lostSQ,'#D2A33A','Lost for good per trial · today')}${histP(mc.lostTB,'#3BA69A','Lost for good per trial · Tabayyun')}</div>
+  <tr><td>Worst single run</td><td class="r">${mt(mc.sSQ.max)}</td><td class="r">${mt(mc.sTB.max)}</td></tr>
+  <tr><td>Paid per correct-record run while checked</td><td class="r">—</td><td class="r">${mt(mc.ctrl?mc.costTB/mc.ctrl:0)}</td></tr></tbody></table>
+ <div class="two avoid">${histP(mc.lostSQ,'#D2A33A','Lost for good per run · today')}${histP(mc.lostTB,'#3BA69A','Lost for good per run · Tabayyun')}</div>
 </div>
 
 <div class="sec">
@@ -2249,7 +2284,7 @@ function buildReport(){
   <tr><td><b>Libertarian limited state</b></td><td>Paid without entitlement</td><td>${mt(0)}</td><td>${mt(LE.costTB)}</td><td>${E.LV[E.score(S,S.ans,'lib').level]}</td></tr></tbody></table>
  <p><b>Utilitarian break-even: ${Math.round(LE.pStar*100)}%.</b> Checking first saves money overall only if more than this share of flagged cuts are wrong. The share is not published.</p>
  <div class="box gold"><b>Why Tabayyun recommends judging by the hardest-hit family</b><ol>
-  <li><b>Averages hide who pays.</b> The worst-hit household goes up to ${pl(LE.worstGapSQ,'month')} without support${LE.worstLostSQ>0?` and loses ${mt(LE.worstLostSQ)} for good`:''}. The Islamic legal maxim “harm must be removed” (al-ḍarar yuzāl) includes maxims for preventing harm before it happens [A24].</li>
+  <li><b>Averages hide who pays.</b> The worst-hit household goes up to ${pl(LE.worstGapSQ,'month')} without support${LE.worstLostSQ>0?` and loses ${mt(LE.worstLostSQ)} for good`:''}. The Islamic legal maxim “harm must be removed” includes maxims for preventing harm before it happens [A24].</li>
   <li><b>The utilitarian test cannot be run honestly today</b>, because the share of wrong flags is not published. Choosing the status quo assumes it is small without evidence.</li>
   <li><b>The costs are not equal.</b> Checking a correct cut costs the state about ${mt(LE.C)}, which it can plan for; a wrong cut can cost a family ${mt(LE.worstLostSQ)} it cannot recover. Preventing harm takes precedence over securing a benefit [A25].</li>
   <li><b>Even a limited-state view</b> supports the notice, the correction loop and full back pay, because they repair harm caused by the state’s own records.</li></ol></div>
